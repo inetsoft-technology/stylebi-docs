@@ -312,7 +312,7 @@ The Form control is now linked to the Data Worksheet Variable, and changes the u
 ====
 
 . Click to select the data block that you want to filter.
-. Press the {buttonDefineCondition} button in the bottom panel.
+. Press the {buttonDefineCondition} in the bottom panel.
 +
 image::ConditionButton_Field.png[alt="press Define Condition button in the bottom panel"]
 +
@@ -369,7 +369,7 @@ IMPORTANT: While session-based conditions can be used to control data access, yo
 . Create the data block you want to filter. See xref:CreateNewWorksheet.adoc[]  for information on how to create a data block.
 
 . Click to select the data block that you want to filter.
-. Press the {buttonDefineCondition} button in the bottom panel.
+. Press the {buttonDefineCondition} in the bottom panel.
 +
 image::ConditionButton_Field.png[alt="press Define Condition button in the bottom panel"]
 +
@@ -412,7 +412,7 @@ You can create a filter condition that compares values from two columns (fields)
 . Create the data block you want to filter. See xref:CreateNewWorksheet.adoc[]  for information on how to create a data block.
 
 . Click to select the data block that you want to filter.
-. Press the {buttonDefineCondition} button in the bottom panel.
+. Press the {buttonDefineCondition} in the bottom panel.
 +
 image::ConditionButton_Field.png[alt="press Define Condition button in the bottom panel"]
 +
@@ -449,7 +449,7 @@ To use a SQL or a JavaScript expression in a filtering condition, follow the ste
 . Create the data block you want to filter. See xref:CreateNewWorksheet.adoc[]  for information on how to create a data block.
 
 . Click to select the data block that you want to filter.
-. Press the {buttonDefineCondition} button in the bottom panel.
+. Press the {buttonDefineCondition} in the bottom panel.
 +
 image::ConditionButton_Field.png[alt="press Define Condition button in the bottom panel"]
 +
@@ -505,7 +505,7 @@ You can use a subquery to specify a filter condition that is constructed dynamic
 +
 IMPORTANT: If you do not add an appropriate subquery data block to the Data Worksheet as described above, you will not be able to create the subquery condition.
 . Click to select the data block that you want to filter.
-. Press the {buttonDefineCondition} button in the bottom panel.
+. Press the {buttonDefineCondition} in the bottom panel.
 +
 image::ConditionButton_Field.png[alt="press Define Condition button in the bottom panel"]
 +
@@ -573,7 +573,7 @@ image::twoDWSQueries_3.png[alt="Fast Go Game and Wireless Mouse data blocks adde
 include::ROOT:partial$duplicateNames.adoc[]
 
 . Click the ‘Wireless Mouse1’ data block to select it.
-. Press the {buttonDefineCondition} button in the bottom panel.
+. Press the {buttonDefineCondition} in the bottom panel.
 +
 image::SubQueryConditionButton.png[alt="press Define Condition button for the Wireless Mouse data block"]
 +
@@ -670,7 +670,7 @@ image::SubQueryExampleRowDep4.png[alt="Condition panel showing row-dependent sub
 . Press btn:[OK] in the *Condition* panel. The two data blocks are now shown with a {buttonSubquery}, indicating that the ‘Sales this week’ data block relies on subquery data from the ‘Sales last week’ data block.
 +
 image::TablewithSubQuery.png[alt="two data blocks connected by subquery link in the worksheet canvas"]
-. Preview the data in the ‘Sales this week’ data block. (Select the data block. Then press the {buttonChangeView} button in the bottom panel, and select {buttonLiveDataView}.)
+. Preview the data in the ‘Sales this week’ data block. (Select the data block. Then press the {buttonChangeView} in the bottom panel, and select {buttonLiveDataView}.)
 +
 image::SubQueryExampleRowDep6.png[alt="sales this week data block showing only categories with higher sales than last week"]
 
@@ -687,7 +687,7 @@ You can create conditions for a data block that determine how and when the data 
 To specify the materialized view update conditions for a data block, follow the steps below:
 
 . Click the data block to select it.
-. Press the {buttonDefineCondition} button in the bottom panel. This opens the ‘Condition’ panel.
+. Press the {buttonDefineCondition} in the bottom panel. This opens the ‘Condition’ panel.
 +
 image::ConditionButton.png[alt="press Define Condition button to open the Condition panel"]
 

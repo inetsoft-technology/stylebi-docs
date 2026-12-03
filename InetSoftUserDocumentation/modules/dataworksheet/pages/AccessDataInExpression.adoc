@@ -107,7 +107,7 @@ This creates a new data block named ‘PRODUCTS1’.
 Let’s say that you want to add a column to the ‘PRODUCTS1’ data block that will contain the category name corresponding to each entry in the ‘CAT_ID’ column. The best way to do this is to join the data blocks together (see xref:dataworksheet:JoinData.adoc[]), but to practice using cell references, in this case you will create this new column as a formula column.
 
 . Click the ‘PRODUCTS1’ data block to select it.
-. Press the {buttonFormula} button in bottom panel. This opens the Formula Editor.
+. Press the {buttonFormula} in bottom panel. This opens the Formula Editor.
 . Enter ‘CAT_NAME’ in the ‘Name’ field.
 . In the Formula Editor, enter the following formula:
 [source,javascript]
