@@ -19,6 +19,8 @@ var qscale = new CategoricalScale('State');
 
 You can pass the names of the fields (e.g., ‘State’) for which the scale should be generated to the constructor, or specify these later using the inherited xref:ScaleSetFields.adoc[] method.
 
+CAUTION: Use either the constructor or `setFields` to specify the fields, not both.
+
 The following special methods are provided:
 [square]
 include::ROOT:partial$MINITOC_CategoricalScale.adoc[]
