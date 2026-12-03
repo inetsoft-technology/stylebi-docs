@@ -24,7 +24,7 @@ image::schedulerChooseBookmarks.png[alt="add bookmarks to scheduled Dashboard ac
 The following actions are available:
 
 === Notification of Task Status
-This option sends notifications to the email addresses that you specify in the '`Notify`' field.  The email notification informs the recipient of whether the Dashboard was generated or not. Enter a comma-separated list of emails, or press the {buttonSelectEmails} button next to the email field to open the ‘Select Emails’ dialog box and choose emails from a list.  Select ‘Notify only if failed’ to limit the notification only to the event of a task failure.
+This option sends notifications to the email addresses that you specify in the '`Notify`' field.  The email notification informs the recipient of whether the Dashboard was generated or not. Enter a comma-separated list of emails, or press the {buttonSelectEmails} next to the email field to open the ‘Select Emails’ dialog box and choose emails from a list.  Select ‘Notify only if failed’ to limit the notification only to the event of a task failure.
 
 image::schedulerAdminNotification1.png[alt="configure notification email for scheduled task"]
 
@@ -58,7 +58,7 @@ This option saves a copy of the Dashboard to the server file system or to an FTP
 
 image::schedulerAdminSaveToServer.png[alt="configure save to disk action for scheduled Dashboard"]
 
-To save to the server file system, press the {buttonAddFilePath}  button and specify a valid absolute path including filename.  (The filename extension, e.g., `.pdf`, is added automatically.) The filename can include parameters for automatic insertion of Dashboard name and time/date of  generation (see xref:#InsertParameters[] below).
+To save to the server file system, press the {buttonAddFilePath} and specify a valid absolute path including filename.  (The filename extension, e.g., `.pdf`, is added automatically.) The filename can include parameters for automatic insertion of Dashboard name and time/date of  generation (see xref:#InsertParameters[] below).
 
 
 To save to an FTP server, check  the '`FTP/SFTP`' box and enter a valid '`Path`', '`Username`' and '`Password`'. To *append* rather than *overwrite* using SFTP, add `?append=true` to the end of the URL.  For example:
