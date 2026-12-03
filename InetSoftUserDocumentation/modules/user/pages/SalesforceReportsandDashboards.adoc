@@ -5,7 +5,7 @@ include::ROOT:partial$buttonSnippets.adoc[]
 
 // metadata for AI
 ifdef::ai[]
-Summary: How to connect to Salesforce Reports and Dashboards as a data source in InetSoft. Requires selecting an Account Type and providing the corresponding credentials. After connecting, proceed to define a data set using the Salesforce Reports and Dashboards query page. This connector authenticates using the same underlying Salesforce SOAP login() mechanism as the plain Salesforce data source, so it can hit the same org-level login failures (invalid/mismatched password and security token, IP range restrictions, or SOAP API login() disabled by the org). See xref:user:Salesforce.adoc#Troubleshooting[the Troubleshooting section of the Salesforce data source page] for how to diagnose and resolve these.
+Summary: How to connect to Salesforce Reports and Dashboards as a data source in InetSoft. Requires selecting an Account Type (‘Developer’, ‘Enterprise/Professional’, ‘Unlimited’, or ‘Sandbox’) and an Authentication method. The Account Type selects the Salesforce login endpoint for both methods (‘Sandbox’ uses test.salesforce.com, all others use login.salesforce.com) and sets the request rate used to stay within that edition's API limits; this connector has no ‘Login URL Type’ or ‘Hostname’ field. The ‘Authentication’ field selects ‘OAuth 2.0’ or ‘Username/Password (Legacy)’. OAuth 2.0 is the recommended method because Salesforce is retiring the SOAP login() operation used by the legacy method in the Summer '27 release. OAuth 2.0 uses the Client ID and Client Secret of a Salesforce External Client App, and pressing Authorize populates the Access Token, Refresh Token, and Instance URL fields automatically; the External Client App setup (flow, callback URL, scopes) is the same as for the plain Salesforce data source, see xref:user:Salesforce.adoc#OAuth2Setup[Set Up OAuth 2.0 Authentication]. The legacy method requires a user name, password, and a separate security token, and can hit org-level login failures (invalid/mismatched password and security token, IP range restrictions, or SOAP API login() disabled by the org); see xref:user:Salesforce.adoc#Troubleshooting[the Troubleshooting section of the Salesforce data source page] for how to diagnose and resolve these. After connecting, proceed to define a data set using the Salesforce Reports and Dashboards query page.
 endif::ai[]
 include::partial$dataSourceUserIntro.adoc[]
 
@@ -15,8 +15,30 @@ image::dataSourceNewSalesforceReportsandDashboards2.png[alt="Salesforce Reports 
 
 . In the ‘Name’ field, enter a label for this data source connection.
 
-. Select the ‘Account Type’ and provide the required credentials.
+. Select the ‘Account Type’ that matches your Salesforce org:
 +
+[square]
+* ‘Developer’, ‘Enterprise/Professional’, or ‘Unlimited’ – Logs in against `\https://login.salesforce.com`. Choose the edition of your production org.
+* ‘Sandbox’ – Logs in against `\https://test.salesforce.com`. Use this for a Salesforce sandbox org.
++
+This applies to both authentication methods. With ‘OAuth 2.0’, it determines the Salesforce login page that opens when you press btn:[Authorize], and it must match the org where you registered the application. The account type also sets how fast StyleBI sends requests to Salesforce, to stay within the API request limits of that edition, so choose the type that matches your org.
+
+. *_Optional:_* Change the ‘API Version’ if you need the connector to use a different Salesforce API version.
+
+. Select the ‘Authentication’ method:
++
+[square]
+* ‘OAuth 2.0’ – Authenticates through an External Client App that is registered in your Salesforce org, instead of a user name and password. Use this method for new connections. You must register the app before you can authorize the connection. See xref:Salesforce.adoc#OAuth2Setup[Set Up OAuth 2.0 Authentication] on the xref:Salesforce.adoc[]  data source page. The redirect (callback) URL is `\https://data.inetsoft.com/oauth`.
+* ‘Username/Password (Legacy)’ – Authenticates with your Salesforce username, password, and security token through the SOAP `login()` API. Existing data sources continue to use this method.
++
+IMPORTANT: Salesforce has announced that the SOAP `login()` operation will be fully retired in the Summer '27 release. After that release, data sources that use ‘Username/Password (Legacy)’ can no longer connect and must be changed to ‘OAuth 2.0’.
+
+. *_Username/Password (Legacy) only:_* Enter the ‘User’, ‘Password’, and ‘Security Token’.
+
+. *_OAuth 2.0 only:_* Enter the ‘Client ID’ and ‘Client Secret’ of your External Client App. In Salesforce, these are called the ‘Consumer Key’ and ‘Consumer Secret’.
+
+. *_OAuth 2.0 only:_* Press btn:[Authorize]. In the Salesforce window that opens, log in and approve the requested access. When the window closes, the ‘Access Token’, ‘Refresh Token’, and ‘Instance URL’ fields are populated automatically.
+
 . *_Optional:_* To refresh meta-data for the data source (which may be necessary if the data source's fields or structure have changed), press the btn:[Refresh Metadata] button.
 
 . *_Optional:_* {multiTenantUser}
@@ -35,6 +57,6 @@ image::dataSourceSalesforceReportsandDashboards3.png[alt="connection error icon"
 +
 In this case, check the settings to make sure they are correct for your database. See xref:EditConnection.adoc[] for information on how to change connection settings.
 +
-NOTE: This connector authenticates using the same Salesforce SOAP `login()` mechanism as the xref:Salesforce.adoc[]  data source.  See the xref:Salesforce.adoc#Troubleshooting[Troubleshooting] section on that page if you encounter any errors.
+NOTE: This connector supports the same two authentication methods as the xref:Salesforce.adoc[] data source. See the xref:Salesforce.adoc#Troubleshooting[Troubleshooting] section on that page if you encounter login errors.
 
 After you have created a connection to the database, you can proceed to define a data set. See xref:dataworksheet:QuerySalesforceReportsandDashboards.adoc[].
