@@ -95,7 +95,7 @@ image::agileData21_1.png[alt="multiple joins displayed in the Joins area of the 
 .. To change an existing join, press the {buttonEdit} next to the join.
 +
 image::agileData22_1.png[alt="press Edit button next to an existing join to modify it"]
-.. To delete an existing join, press the {buttonDelete} button next to the join.
+.. To delete an existing join, press the {buttonDelete} next to the join.
 +
 image::agileData23_1.png[alt="press Delete button next to a join to remove it from the query"]
 
@@ -248,7 +248,7 @@ image::advancedQuery9.png[alt="Add Expression dialog with SQL expression entered
 +
 image::advancedQuery10.png[alt="select expression column and type alias in the Field Alias box"]
 
-. *_Optional_*: Select the *Conditions* tab. Use the menus to specify a filtering condition. This condition will restrict the data returned by the query. Press the {buttonChangeValueType} button on the right side to select a method of supplying the right-hand side of the condition.
+. *_Optional_*: Select the *Conditions* tab. Use the menus to specify a filtering condition. This condition will restrict the data returned by the query. Press the {buttonChangeValueType} on the right side to select a method of supplying the right-hand side of the condition.
 +
 image::advancedQuery11.png[alt="Conditions tab with filtering condition menus and Change Value Type button"]
 
@@ -258,7 +258,7 @@ The options are described below:
 ****
 Field:: Select a different column from the same result set.
 Expression:: Enter a regular expression using Perl5 regex syntax.
-Value:: Enter a fixed value. Use the {buttonBrowseData} button to assist the selection.
+Value:: Enter a fixed value. Use the {buttonBrowseData} to assist the selection.
 Subquery:: Specify a distinct query to return the right-side of the condition.
 Variable:: Enter an arbitrary parameter name. The value of the variable will either be provided by the user, by script, or by another sub-query. Check the ‘Selection List’ box to prompt the user with a list of values read from the field.
 ****
