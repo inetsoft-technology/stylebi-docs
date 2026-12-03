@@ -4,7 +4,7 @@ include::ROOT:partial$buttonSnippets.adoc[]
 
 // metadata for AI
 ifdef::ai[]
-Summary: Chart Script API reference for `LinearScale`. This is part of StyleBI's Chart Script (Chart API) scripting layer — a last-resort approach for chart customization/interactivity. See chartAPI:ChartScriptTutorial.adoc for guidance on when to use scripting vs. UI-driven alternatives (built-in toolbar tools, Ad Hoc Editor, Form-driven dynamic properties).
+Summary: Chart Script API reference for `LinearScale`. This is part of StyleBI's Chart Script (Chart API) scripting layer — a last-resort approach for chart customization/interactivity. See chartAPI:ChartScriptTutorial.adoc for guidance on when to use scripting vs. UI-driven alternatives (built-in toolbar tools, Ad Hoc Editor, Form-driven dynamic properties). Field names can be given either to the constructor (`new LinearScale('Quantity')`) or afterwards with `setFields` (`new LinearScale()` followed by `qscale.setFields(['Quantity'])`); use one approach or the other, not both, for the same field.
 endif::ai[]
 
 [CAUTION,caption=inherits from]
@@ -19,6 +19,8 @@ The `LinearScale` object contains a linear scale, i.e., a scale that linearly ma
 var qscale = new LinearScale('Last Year','This Year');
 
 You can pass the names of the fields (e.g., ‘Last Year’, ‘This Year’) for which the scale should be generated to the constructor, or specify these later using the inherited xref:ScaleSetFields.adoc[] property.
+
+CAUTION: Use either the constructor or `setFields` to specify the fields, not both.
 
 The following special methods are provided:
 [square]
@@ -40,7 +42,7 @@ graph.addElement(elem);
 ----
 
 <1> {dataset}
-<2> Create the `LinearScale` object.
+<2> Create the `LinearScale` object. No fields are passed to the constructor here, because the field is specified with `setFields` on the next line.
 <3> Use  xref:EGraphSetScale.adoc[] to add the Scale to the Chart.
 
 
