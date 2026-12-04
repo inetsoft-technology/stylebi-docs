@@ -83,6 +83,7 @@ The following table lists a variety of properties related to format and appearan
 
 barcode.bar.width:: The width (in pixels) of the thinnest bar in a barcode. Other bars will change their size relative to this.
 barcode.resolution:: The output resolution of the barcode when either the barcode is being output to a device other than the screen, or the barcode is being generated on a headless machine and the screen resolution could not be determined. The default resolution is 72 dpi.
+format.auto.downgrade:: When `true` (default), a number format with a “K”, “M”, or “B” suffix uses the largest unit that fits the value, so a value too small for the unit named by the suffix is displayed in a smaller unit, or in no unit at all (for example, `348904.87` with the pattern `pass:[#,##0.00M]` is displayed as `348.90K`). Set this property to `false` to always use the unit named by the suffix. See xref:dashboard:DataFormat.adoc[] for more information.
 format.date:: Format used for all date data. See xref:dashboard:DataFormat.adoc[] for more information.
 format.number.round:: If formatting has not been specified for a number displayed in a Dashboard, this property controls the rounding of the value. Available settings are shown below in xref:#RoundingSettings[].  The default is `ROUND_HALF_EVEN`.
 format.percent.round:: For a percent format, this property controls the rounding of the value. Available settings are shown below in xref:#RoundingSettings[]. The default is `ROUND_HALF_EVEN`.
