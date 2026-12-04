@@ -5,7 +5,7 @@ include::ROOT:partial$buttonSnippets.adoc[]
 
 // metadata for AI
 ifdef::ai[]
-How to apply display format patterns (date, number, currency, text, percent, duration) to values in Dashboard components. Formatting controls how data is presented without changing the underlying values. Number format supports a "K"/"M"/"B" suffix that sets the largest unit used to display large values in thousands/millions/billions (e.g., 10000 as "10K"). A value too small for that unit is displayed in a smaller unit instead (e.g., 348904.87 with the pattern #,##0.00M is displayed as 348.90K, not 0.35M), unless the format.auto.downgrade server property is set to false. Duration format displays elapsed time using placeholder codes (H, m, s, d, etc.) with an optional 'Pad with Zeros' setting. This is accessed via the *same* Format panel in Visual Composer used for visual settings (see VisualFormat.adoc) — it is the "Format" section of that panel, not a separate panel or location. As with Font/Color/Alignment, click a specific region (e.g., a Chart's axis or axis labels) before applying a data format, to apply the format only to that region rather than the whole component. Not to be confused with: VisualFormat.adoc (static visual appearance — colors, fonts, borders) or ConditionalFormat.adoc (conditional highlighting based on data values).
+How to apply display format patterns (date, number, currency, text, percent, duration) to values in Dashboard components. Formatting controls how data is presented without changing the underlying values. Number format supports a "K"/"M"/"B" suffix that sets the largest unit used to display large values in thousands/millions/billions (e.g., 10000 as "10K"). A value smaller than that unit is displayed in the next smaller unit that fits it, or in no unit if it is less than 1000 (e.g., 348904.87 with the pattern #,##0.00M is displayed as 348.90K, not 0.35M), unless the format.auto.downgrade server property is set to false. Duration format displays elapsed time using placeholder codes (H, m, s, d, etc.) with an optional 'Pad with Zeros' setting. This is accessed via the *same* Format panel in Visual Composer used for visual settings (see VisualFormat.adoc) — it is the "Format" section of that panel, not a separate panel or location. As with Font/Color/Alignment, click a specific region (e.g., a Chart's axis or axis labels) before applying a data format, to apply the format only to that region rather than the whole component. Not to be confused with: VisualFormat.adoc (static visual appearance — colors, fonts, borders) or ConditionalFormat.adoc (conditional highlighting based on data values).
 endif::ai[]
 
 [.videotitle]
@@ -90,16 +90,6 @@ include::commonscript:partial$numberFormatTable.adoc[]
 
 For example, to add commas to a number, use a format such as `pass:[#,###,###.00]`. The `#` placeholder will show a digit if needed, while a `0` placeholder will display zero if the digit is _not_ needed. Add a `%` symbol at the end of the format to multiply the value by 100 and display as a percentage. To display a `%` sign *without* multiplying the values, enclose the ‘%’ in quotes.
 
-TIP: Decimal formatting only works if the value is truly a numeric type. If the numeric value you wish to format is actually text, convert the type using JavaScript so that formatting can be applied.
-
-
-Add the suffix “K”, “M”, or “B” (thousands, millions, billions) to the pattern string to display the value in that unit, which divides the numerical value by 10^3^, 10^6^, or 10^9^, respectively. The suffix sets the *largest* unit that will be used. If a value is too small to show meaningful digits in that unit with the number of decimal places in the pattern, it is displayed in a smaller unit (or in no unit) instead. For example, with the pattern `pass:[$#,##0.00M]`, the value 348904.87 is displayed as $348.90K, not $0.35M, and with the pattern `pass:[#,##0.0M]`, the value 1195 is displayed as 1.2K and the value 403 is displayed as 403.0.
-
-To always display the unit named by the suffix, set the `format.auto.downgrade` server property to `false` (see xref:administration:AllProperties.adoc[]). This applies to the entire server. Alternatively, divide the value in a calculated field (for example, by 1000000) and add the unit as a quoted literal suffix, such as `pass:[$#,##0.00'M']`.
-
-image::Format Number KMB.png[alt="number format with K M B suffix options"]
-
-You can insert other text into the format string, for example: `pass:[Total is $#,###.00]`. To insert a literal single-quote in the number  format, use a double single-quote (e.g., `pass:[Dave''s total: $#,###.00]`). To create custom multipliers, see xref:administration:DefineCustomNumberFormats.adoc[] in xref:administration:ManageServer.adoc[].
 
 .Number Format
 [example]
@@ -126,6 +116,30 @@ You can insert other text into the format string, for example: `pass:[Total is $
 <2> Round to tenths by using ‘#’ to right of decimal
 <3> Pad to hundredths by using ‘0’ to right of decimal
 ====
+
+TIP: Decimal formatting only works if the value is truly a numeric type. If the numeric value you wish to format is actually text, convert the type using JavaScript so that formatting can be applied.
+
+[#MultiplierSuffixes]
+=== Multiplier Suffixes
+Add the suffix “K”, “M”, or “B” (thousands, millions, billions) to the pattern string to display the value in that unit, which divides the numerical value by 10^3^, 10^6^, or 10^9^, respectively.
+
+image::Format Number KMB.png[alt="number format with K M B suffix options"]
+
+The suffix sets the *largest* unit that will be used. If a value is smaller than the unit named by the suffix (for example, less than one million for “M”), it is displayed with the next smaller unit that fits the value, or with no unit if the value is less than 1000.
+
+[square]
+
+* *Example:* With the pattern `pass:[$#,##0.00M]` the value 348904.87 is displayed as $348.90K (not $0.35M).
+* *Example:* With the pattern `pass:[#,##0.0M]` the value 1195 is displayed as 1.2K and the value 403 is displayed as 403.0.
+
+To *enforce* display of the unit named by the suffix, set the `format.auto.downgrade` server property to `false` (see xref:administration:AllProperties.adoc[]).  Alternatively, use a
+xref:dataworksheet:CreateNewDataField.adoc#CreateCalcField[Calculated Field] to divide the value  (for example, by 1000000) and add the unit as a quoted literal suffix, such as `pass:[$#,##0.00'M']`.
+
+TIP: To create custom multipliers, see xref:administration:DefineCustomNumberFormats.adoc[] in xref:administration:ManageServer.adoc[].
+
+
+You can insert other text into the format string as well, for example: `pass:[Total is $#,###.00]`. To insert a literal single-quote in the number  format, use a double single-quote (e.g., `pass:[Dave''s total: $#,###.00]`).
+
 
 
 
