@@ -53,6 +53,8 @@ Using the composite value of these two fields, the Range Slider values are the f
 
 Selecting the composite value `(2000,Jan)`, for example, filters the data set based on the constraint (Year=2000, Month=Jan).
 ****
++
+NOTE: When at least one of the composite fields is a string, StyleBI evaluates the selected range in memory, in the order of the slider ticks, instead of sending it to the database. The rows shown then match the values between the selected ends, whatever collation the database uses. While such a Range Slider has a range selected, the other selections on the same data block (Selection Lists, Selection Trees, and other Range Sliders) are also evaluated in memory, because StyleBI sends a data block's selection conditions to the database all together or not at all. In memory, string comparison follows the `string.compare.casesensitive` server property, which is case-insensitive by default (see xref:administration:AllProperties.adoc[]). On a case-sensitive database, a selection that tells `abc` and `ABC` apart when it is sent to the database may therefore treat them as the same value while the Range Slider has a range selected. Composite values made up only of numeric and date fields are still sent to the database.
 
 Compatible Tables:: Lists data blocks with columns compatible for multi-block filtering. To configure this component to filter multiple data blocks simultaneously, see xref:AddFilterComponents.adoc#FilterMultipleDataBlocks[Filter Multiple Data Blocks].
 
