@@ -333,6 +333,38 @@ include::ROOT:partial$duplicateNames.adoc[]
 
 . Press btn:[OK].
 
+[#GroupingCaseAndSpaces]
+== Group Strings That Differ in Case or Trailing Spaces
+When you group a Data Worksheet data block by a string column, whether values such as `'NJ'` and `'nj'`, or `'NJ'` and `'NJ '` (with a trailing space), form one group or two depends on where the grouping runs. This is the same rule that applies to string conditions (see xref:FilterData.adoc[]).
+
+* When the grouping is pushed down to the database, the database's collation decides which values are equal. Databases differ in whether they treat case and trailing spaces as significant.
+* When StyleBI performs the grouping in memory, case follows the `string.compare.casesensitive` server property, which is case-insensitive by default, so `'NJ'` and `'nj'` form one group. Trailing spaces are kept, so `'NJ'` and `'NJ '` form separate groups. See xref:administration:AllProperties.adoc[].
+
+The same data block can therefore return a different number of groups depending on where the grouping runs. In a test with one column that mixes `'NJ'` and `'nj'`, and another that mixes `'NJ'` and `'NJ '`, grouping returned the following numbers of groups:
+
+[cols="2,1,1"]
+|===
+|Where the grouping runs |`'NJ'` and `'nj'` |`'NJ'` and `'NJ '`
+
+|Pushed down to Oracle or PostgreSQL
+|20 (separate groups)
+|20 (separate groups)
+
+|Pushed down to DB2, Derby, or Informix
+|20 (separate groups)
+|14 (one group)
+
+|Pushed down to MySQL or SQL Server (default collation)
+|14 (one group)
+|14 (one group)
+
+|In memory
+|14 (one group), when `string.compare.casesensitive` is `false` (default)
+|20 (separate groups)
+|===
+
+StyleBI groups in memory when the data block has an aggregate that the database cannot compute (such as Median or Mode), when it groups by a script expression column, or when its data source or source table cannot be pushed down, for example embedded or uploaded data, or a join of tables from different data sources.
+
 [id=NamedGrouping]
 == Create a Named Grouping
 The default grouping procedure simply partitions a column based on its distinct values. For example, if a column contains state abbreviations CA, NY, and WA, then the default grouping produces one group for CA, one group for NY, and one group for WA. To create a different partition, use a named grouping. A _named grouping_ is a  user-defined grouping that   partitions the data into the desired groups according to a reusable set of custom conditions (i.e., rules).
