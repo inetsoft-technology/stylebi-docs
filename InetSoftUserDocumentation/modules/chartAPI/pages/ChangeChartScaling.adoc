@@ -146,7 +146,6 @@ Note that in this Chart a linear scale is defined implicitly by the xref:chartAP
 +
 [source,javascript]
 var scale = new LinearScale("Total");
-scale.setFields("Total");
 
 . Set the minimum and maximum values of the new Scale object.
 +
@@ -171,7 +170,6 @@ var frame = new BrightnessColorFrame();
 frame.setField("Total");
 frame.setColor(java.awt.Color(0xff0000));
 var scale = new LinearScale("Total");
-scale.setFields("Total");
 scale.setMax(3000);
 scale.setMin(500);
 frame.setScale(scale);
@@ -189,7 +187,6 @@ var frame = new BrightnessColorFrame();
 frame.setField("Total");
 frame.setColor(java.awt.Color(0xff0000));
 var scale = new LinearScale("Total");
-scale.setFields("Total");
 scale.setMax(3000);
 scale.setMin(500);
 frame.setScale(scale);
