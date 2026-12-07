@@ -3,7 +3,7 @@ include::ROOT:partial$buttonSnippets.adoc[]
 
 // metadata for AI
 ifdef::ai[]
-Summary: How to configure Docker container memory and JVM options using JAVA_MEMORY_OPTS and JAVA_TOOL_OPTIONS environment variables in docker-compose.yaml, including Linux and Windows/WSL memory constraints.
+Summary: How to configure Docker container memory and JVM options using JAVA_MEMORY_OPTS and JAVA_TOOL_OPTIONS environment variables in docker-compose.yaml, including Linux and Windows/WSL memory constraints, and how to set the server time zone (user.timezone), including the known limitation for timestamps in the hour skipped by a daylight saving time change.
 endif::ai[]
 
 The following sections describe how to set certain Docker and JVM options.
@@ -41,4 +41,19 @@ environment:
 
 TIP: {SampleYAML}
 
+== Set the Server Time Zone
+The server uses the time zone of its container unless you set one explicitly. To run the server in a specific time zone, add the `user.timezone` JVM option to the `JAVA_TOOL_OPTIONS` line (see <<Add New JVM Options>>).
 
+.Example:
+[source,yaml]
+----
+environment:
+  JAVA_TOOL_OPTIONS: "-Duser.timezone=UTC"
+----
+
+[IMPORTANT]
+====
+*Known limitation: timestamps in the hour skipped by daylight saving time.* When the server time zone uses daylight saving time, a date-time value that falls in the hour skipped by the spring change does not exist in that time zone. For example, 2021-03-14 02:30 does not exist in America/New_York. StyleBI moves such a value forward one hour (to 03:30). This applies to TIMESTAMP columns without a time zone, both to condition values sent to the database and to column values read into memory. As a result, a condition on such values can return different rows depending on whether it is evaluated by the database or in memory.
+
+If your data contains values in that hour (for example, timestamps stored as UTC wall-clock times), run the server in UTC or in another time zone without daylight saving time. The repeated hour of the autumn change is not affected.
+====
