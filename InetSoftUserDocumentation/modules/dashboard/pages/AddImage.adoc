@@ -1,0 +1,45 @@
+= Add an Image
+%experimental%
+include::ROOT:partial$buttonSnippets.adoc[]
+
+
+// metadata for AI
+ifdef::ai[]
+How to add an image (a picture, logo, icon or photo) to a Dashboard in Visual Composer using the Image component: drag the Image component from the Toolbox onto the Dashboard, choose a server image or upload an image file (JPEG, GIF, SVG, PNG, TIFF) in the Image Properties dialog box, optionally scale the image (Maintain Aspect Ratio or 9-Cell Grid), and position and resize it. This page is only about adding an Image component. To use an Image or a Shape as a background behind other components, see Add Background. For all Image properties, see Image Properties.
+endif::ai[]
+
+[WARNING,caption=see also]
+====
+[square]
+* xref:ImageProperties.adoc[] for all the properties of an Image component.
+* xref:AddBackground.adoc[] to use an Image as a background behind other components.
+* xref:dashboardscript:ChangeImageWithScript.adoc[] to change an Image dynamically.
+====
+
+To add an image to a Dashboard, use an Image component. Follow the steps below:
+
+. Open the Dashboard for editing in Visual Composer. (See xref:EditADashboard.adoc[].)
+
+. Drag an Image component from the *Toolbox* panel onto the Dashboard.
+
+. Right-click the Image component, and select ‘Properties’ from the context menu. {rightClickOptions} This opens the ‘Properties’ dialog box.
+
+. Under the *General* tab, select the image to display:
+* To use an image that is already on the server, expand a folder (such as ‘Skin’) and select the image.
+* To use your own image, press ‘Upload’ and select the image file (JPEG, GIF, SVG, PNG, TIFF).
++
+image::viewsheetExp47.png[alt="select a server image or upload an image file"]
+
+. *_Optional:_* Select the *Advanced* tab and check the ‘Scale Image’ box to make the image fill the component as you resize it. Select one of the following options:
+* ‘Maintain Aspect Ratio’ keeps the original proportions of the image.
+* ‘Scale (9-Cell Grid)’ scales the interior of the image without scaling its border.
++
+image::viewsheetExp48.png[alt="select scale image and aspect ratio option"]
+
+. Press btn:[OK] to exit the dialog box.
+
+. Drag the Image component into the desired position, and resize it as needed.
+
+. Press the {buttonSave} in the toolbar to save the Dashboard.
+
+TIP: When you create a Dashboard with the Wizard, you can also add an image by pressing the {buttonInsertTextImage} and selecting ‘Insert Image’. (See xref:CreateNewDashboard.adoc[].)
