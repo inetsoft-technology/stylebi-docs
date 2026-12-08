@@ -5,7 +5,7 @@ include::ROOT:partial$buttonSnippets.adoc[]
 
 // metadata for AI
 ifdef::ai[]
-Global settings for a Dashboard, accessed via the Options button (or right-click context menu) in Visual Composer. The dialog has five tabs: Options, Filters, Layout, Localization, and Script. The Options tab covers: data source selection (and converting it to a Data Worksheet), Use Metadata mode (suppresses live data during design), Hide INFO Notifications in Composer, Prompt for Parameters (with selective customization), Selection Association (cross-filter interaction), Max Rows Warning, Create MV On-demand (materialized view auto-creation), Design mode sample data size, Snap Grid, Alias, Description, Server-Side Update (auto-refresh interval), and List on Portal Tree visibility. The Filters tab configures how selection elements interact across Dashboards in the Portal. The Layout tab provides Target Screen borders, Scale to Screen, Fit to Width, Balance Padding, and device layout selection. The Localization tab identifies elements for translation. The Script tab adds Dashboard-level initialization scripts. Use this page when you need to change a Dashboard's data source, suppress live data during design, configure parameter prompting, set up server-side refresh, or adjust any other Dashboard-wide behavior.
+Global settings for a Dashboard, accessed via the Options button (or right-click context menu) in Visual Composer. The dialog has five tabs: Options, Filters, Layout, Localization, and Script. The Options tab covers: data source selection (and converting it to a Data Worksheet), Use Metadata mode (suppresses live data during design), Hide INFO Notifications in Composer, Modern Visualization (turns on the modern look for this Dashboard without changing its formatting; creating a modern copy with reset formatting is done from the Modernize Dashboard dialog box, see ModernizeDashboard), Dark Mode and Visualization Density (both available only while Modern Visualization is on; Density can be Default, Dense, Compact, or Comfortable, and Default uses the organization's density), Prompt for Parameters (with selective customization), Selection Association (cross-filter interaction), Max Rows Warning, Create MV On-demand (materialized view auto-creation), Design mode sample data size, Snap Grid, Alias, Description, Server-Side Update (auto-refresh interval), and List on Portal Tree visibility. The Filters tab configures how selection elements interact across Dashboards in the Portal. The Layout tab provides Target Screen borders, Scale to Screen, Fit to Width, Balance Padding, and device layout selection. The Localization tab identifies elements for translation. The Script tab adds Dashboard-level initialization scripts. Use this page when you need to change a Dashboard's data source, suppress live data during design, configure parameter prompting, set up server-side refresh, or adjust any other Dashboard-wide behavior.
 endif::ai[]
 
 You can set global options for a Dashboard from the ‘Dashboard Options’  dialog box in Visual Composer. To open the ‘Dashboard Options’  dialog box, press the {buttonOptions}  in the toolbar.
@@ -21,7 +21,6 @@ The *Options* tab of  the ‘Dashboard Options’ dialog box provides the follow
 
 Data Source:: The Data Worksheet,  data model, or table to which the current Dashboard is linked. Press btn:[Select] to choose a data source. Data Worksheets are listed under the   ‘Data Worksheet’ and ‘Private Data Worksheet’ nodes. The Dashboard will have access to all of the data blocks in the selected Data Worksheet. Queries, data models, and database tables   are listed under the ‘Data Source’ node.  The Dashboard has access to all of the fields in the selected asset.
 +
-+
 CAUTION: If a Dashboard contains components that are already bound to a data source, those components will *stop functioning* when you change the Dashboard  data source. However, the components will remain functional if the tables and columns in the new data source are named identically to the tables and columns in the old data source.
 
 Convert Source to a Data Worksheet:: Converts the existing data source to a new Data Worksheet named “_Dashboard_Name_  Worksheet”. The Dashboard will subsequently use this Data Worksheet as the data source.
@@ -35,6 +34,14 @@ While metadata view can be useful for layout  purposes, Filter components such a
 TIP: If you press the btn:[Cancel] button in the Dashboard loading dialog box, the Dashboard is automatically displayed in meta-data mode.
 
 Hide INFO Notifications in Composer:: When enabled, this suppresses the popup toast alerts for messages that have *Info* level and below. These alerts are instead sent directly to the Console.  (See xref:VisualComposerConsole.adoc[] for more information.) *Warning* and *Error* alerts continue to generate toast messages as normal.
+
+Modern Visualization:: Switches this Dashboard to the modern look. Existing formatting that you configured is retained. See xref:ModernizeDashboard.adoc[] for more details.
++
+image::Dashboard Options Modern.png[alt="dashboard options with modern visualization, dark mode, and visualization density settings"]
+
+Dark Mode:: Displays this Dashboard with dark colors. Available only when ‘Modern Visualization’ is on.
+
+Visualization Density:: Sets the spacing of components in this Dashboard: ‘Dense’, ‘Compact’, or ‘Comfortable’. Select ‘Default’ to use the organization’s density. Available only when ‘Modern Visualization’ is on.
 
 Prompt for parameters:: Enables user prompting for any parameters defined in the linked data source. Disable ‘Prompt for parameters’ to completely suppress prompting. This may be necessary when  parameter values are being supplied from another source (script, hyperlink, session data, etc.) and the user should therefore not be prompted to enter values.
 +

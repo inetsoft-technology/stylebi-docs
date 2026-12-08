@@ -1,0 +1,107 @@
+= Modernize a Dashboard
+%experimental%
+include::ROOT:partial$buttonSnippets.adoc[]
+
+// metadata for AI
+ifdef::ai[]
+Summary: How to give a Dashboard that uses the classic look the modern look in Visual Composer. Covers turning on the Modern Visualization setting for one Dashboard (Dashboard Options), the Dark Mode and Visualization Density settings for one Dashboard, the fact that Modernize is offered only while Modern Visualization is on for the organization (an administrator setting that is on by default, see Look and Feel in Presentation), the Modernize Dashboard dialog and its two options ('Keep my formatting', or 'Reset all look and feel to modern defaults' on a saved copy named '<name> (modern)'), what the reset changes and keeps, the warning about scripts that set formatting, and Revert Dashboard to Classic Look.
+endif::ai[]
+
+A Dashboard can use the classic look or the _modern look_. The modern look is a newer set of visual defaults for components, such as card corners, borders, chart colors, legends, and spacing. You can switch an existing Dashboard to the modern look, create a modern copy of it with the modern defaults applied, and switch it back to the classic look.
+
+.Dashboard in classic look
+image::Classic Look Before.png[alt="dashboard with chart areas in the classic look"]
+
+.Dashboard in modern look
+image::Modern Look After.png[alt="the same dashboard with rounded chart areas in the modern look"]
+
+[WARNING,caption=see also]
+====
+[square]
+* xref:DashboardOptions.adoc[] for the settings of a single Dashboard.
+* xref:administration:Presentation.adoc#LookandFeel[Look and Feel] in xref:administration:Presentation.adoc[], where an administrator turns the modern look on or off for the organization.
+* xref:VisualFormat.adoc[] to format individual components.
+====
+
+== Enable Modern Look for a Dashboard
+To turn the modern look on for a single Dashboard follow the steps below:
+
+. Press the {buttonOptions} in the toolbar to open the ‘Dashboard Options’ dialog box (see xref:DashboardOptions.adoc[]).
+. On the *Options* tab, enable '`Modern Visualization`'.
+. *_Optional:_* Enable *Dark Mode* for a darker color scheme.
+. *_Optional:_* Choose a '`Visualization Density`' for this Dashboard (‘Default’, ‘Dense’, ‘Compact’, or ‘Comfortable’). ‘Default’ uses the organization’s density.
+. Press btn:[OK].
+
+Turning on '`Modern Visualization`' *does not* change your formatting. To reset your formatting to the modern defaults, use the *Modernize Dashboard* dialog box to create a modern copy. See xref:#ModernizeDialog[] below.
+
+[#ModernizeDialog]
+== Modernize Existing Dashboard
+When you open a "`classic look`" Dashboard, Visual Composer presents you with the opportunity to modernize the Dashboard.
+
+image::Modernize Bar.png[alt="modernize bar above a dashboard that uses the classic look"]
+
+NOTE: Modern Visualization must be enabled for the organization. If you do not see a *Modernize* option, ask your administrator. See xref:administration:Presentation.adoc#LookandFeel[Look and Feel] for more information.
+
+To apply a modern look to an existing Dashboard, follow the steps below:
+
+. Open the Dashboard in Visual Composer.
+
+. Press btn:[Modernize] in the box, or right-click an empty area of the Dashboard and select '`Modernize Dashboard`'. (To hide the '`Modernize`' box, press the '`Not now`' link.)
++
+image::Modernize Bar Arrow.png[alt="modernize box with an arrow pointing to the modernize button"]
++
+This opens the '`Modernize Dashboard`' dialog box.
++
+image::Modernize Dialog Keep.png[alt="modernize dashboard dialog box with keep my formatting selected"]
+
+. In the ‘Modernize Dashboard’ dialog box, select one of the two options:
+[square]
+* *Keep my formatting* assigns the modern look for components but keeps every formatting choice you made. NOTE: This option is not available when every component already uses the modern look. Press btn:[Modernize].
+
+* *Reset all look and feel to modern defaults* creates a new copy of the Dashboard on which it overwrites your formatting with the modern defaults. (Original Dashboard must be saved first.) The original Dashboard is not changed. Enter a unique name for the new Dashboard, and press btn:[Create modern copy]. See xref:#ResetLookandFeel[] for more details on what the "`reset`" changes.
++
+TIP: If the original has unsaved changes at the time you press btn:[Create modern copy], these unsaved changes are copied to the new Dashboard. Bookmarks and scheduled tasks defined for the original dashboard are not copied. Links that target the original dashboard are not updated.
++
+If the "`reset`" fails, the copy is deleted and the original Dashboard is left unchanged.
+
+[#ResetLookandFeel]
+=== Reset Look and Feel
+When you press btn:[Create modern copy], Visual Composer saves the copy, resets the look and feel to modern, and opens the copy in the same tab. The original stays as it was last saved.
+
+==== What the reset changes
+
+[square]
+* Text and background colors, borders, border colors, transparency, and rounded corners are reset to modern format.
+* Fonts: Titles, axis labels and titles, and legend titles and items are reset to modern format. For text components, table cells, selection items, calendars, form controls, and chart data labels, the font family is reset but the original font size and style (bold, italic) are kept.
+* Chart plot colors, color palettes, and colors assigned to individual values are reset to modern format.
+* Chart gridlines, legend positions and sizes, bar corner radius, and smooth lines are reset to modern format.
+* Table styles and component padding are reset to modern format.
+
+==== What the reset keeps
+
+* Data bindings, data conditions, and highlights (conditional formats) are kept from your original.
+* Alignment, wrapping, and number and date formats are kept from your original.
+* Component positions and the sizes and title heights you set are kept from your original.
+* Title text and title visibility are kept from your original.
+* Script-based and expression-based formatting are kept from your original. A script that sets formatting, such as a font or color, can still override the new defaults. When the Dashboard contains such scripts, the '`Modernize Dashboard`' dialog box will alert you, for example: "`Scripts set formatting on 3 components`".
+
+[#RevertToClassic]
+== Revert to Classic Look
+To return a Dashboard to the classic look, right-click an empty area of the Dashboard and select '`Revert Dashboard to Classic Look`'.
+
+image::Revert Context Menu.png[alt="right-click menu with the Revert Dashboard to Classic Look menu item"]
+
+Press btn:[Yes] to confirm.
+
+image::Revert Confirm.png[alt="confirmation dialog box for reverting to the classic look"]
+
+If the Dashboard is a modern copy created by the '`Reset all look and feel to modern defaults`', the '`Revert Dashboard to Classic Look`' restores the classic defaults, not your original formatting. Your original dashboard still retains all your original formatting.
+
+== What Modernize Does Not Change
+Neither modernize option changes the following Dashboard features:
+[square]
+* Data, data bindings, conditions, scripts, and highlights
+* The organization’s custom Dashboard CSS file, or a component’s CSS class or ID. These always take priority over the defaults.
+* Shapes (rectangles, ovals, and lines) and images, which are treated as decoration
+* Device and print layouts
+* Embedded Dashboards

@@ -297,7 +297,13 @@ sree.collator:: Specifies a custom collator class for sorting. When set to `inet
 
 viewsheet.chart.adhoc:: When set to `true` (default), configures the ‘Enable Ad Hoc Editing’ property of Dashboard charts to be enabled by default.
 
+viewsheet.darkMode:: When set to `true`, displays Dashboards that use the modern look with dark colors. Requires `viewsheet.modernVisualization` to be `true`. Default is `false`.
+
+viewsheet.density:: Sets the spacing of components that use the modern look: `comfortable`, `compact`, or `dense`. Default is `compact`. An individual Dashboard can override it in its ‘Dashboard Options’ dialog box.
+
 viewsheet.hyperlink.singleClick:: When set to `true`, bypasses the hyperlink menu if the clicked region has only a single associated hyperlink. (Default is `false`.)
+
+viewsheet.modernVisualization:: When set to `true`, turns on the modern look for the organization. It governs newly created Dashboards and whether Visual Composer offers to modernize existing Dashboards. Default is `true`. See xref:dashboard:ModernizeDashboard.adoc[].
 
 visible.datasource.types:: Comma-separated list of datasource names to be displayed in the User Portal data source catalog. If a datasource is included in both the `visible.datasource.types` and `hidden.datasource.types` lists, it will be hidden. If the property is not specified or is empty, it will not be applied.
 +
