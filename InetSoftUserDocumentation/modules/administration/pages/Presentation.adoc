@@ -79,7 +79,7 @@ The following properties are available:
 
 Sort Repository Tree:: Specifies the sort order of items in the Repository listing.
 
-Modern Visualization:: Turns on the modern look for the organization (default). It governs newly created Dashboards and whether Visual Composer offers to modernize  existing Dashboards. Dashboards that already use the modern look keep the modern look when you turn this option off; to return an individual Dashboard to the classic look, use '`Revert Dashboard to Classic Look`' in Visual Composer. See xref:dashboard:ModernizeDashboard.adoc[] for more information.
+Modern Visualization:: Turns on the modern look for the organization (default). It governs newly created Dashboards and whether Visual Composer offers to modernize  existing Dashboards. When you turn this option off, Visual Composer stops offering '`Modernize Dashboard`', and Dashboards that use the modern look are displayed with the classic look. Their modern setting is kept, and they return to the modern look when you turn this option on again. Some modern formatting already saved in a Dashboard, such as its card background and rounded corners, can still appear. To return an individual Dashboard to the classic look, use '`Revert Dashboard to Classic Look`' in Visual Composer. See xref:dashboard:ModernizeDashboard.adoc[] for more information.
 
 Visualization Density:: Sets the spacing of components that use the modern look: ‘Comfortable’, ‘Compact’, or ‘Dense’. An individual Dashboard can override this setting in its ‘Dashboard Options’ dialog box.
 
