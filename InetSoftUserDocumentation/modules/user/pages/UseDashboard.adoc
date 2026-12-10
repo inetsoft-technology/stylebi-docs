@@ -4,7 +4,7 @@ include::ROOT:partial$buttonSnippets.adoc[]
 
 // metadata for AI
 ifdef::ai[]
-How to open and use a Dashboard in the User Portal. Covers two ways to open a Dashboard: via the Dashboard button (Pinboards as tabs) and via the Repository button (browsing a folder tree). Also describes the Dashboard toolbar buttons: undo/redo, edit in Visual Composer, refresh, email, social sharing, schedule, print, export to Excel/PowerPoint/PDF, zoom, bookmarks, full screen, and toggle annotations.
+How to open and use a Dashboard in the User Portal. Covers two ways to open a Dashboard: via the Dashboard button (Pinboards as tabs) and via the Repository button (browsing a folder tree). Also describes the Dashboard toolbar buttons: undo/redo, edit in Visual Composer, refresh, email, social sharing, schedule, print, export to Excel/PowerPoint/PDF, zoom (Zoom In and Zoom Out, Fit to Width, Fit to Screen, preset percentages, and a custom percentage from 20% to 200%), bookmarks, full screen, and toggle annotations.
 endif::ai[]
 
 The following sections explain how to open and use a Dashboard in the Portal. See xref:dashboard:UseFilterComponents.adoc[] to  learn how to  explore your data using Dashboard filters.
@@ -58,9 +58,19 @@ NOTE: Not all buttons may be available at all times.
 {buttonSchedule}:: Configures a Dashboard for automatic generation and delivery. See xref:ScheduleDashboard.adoc[] for more information.
 {buttonPrint}:: Prints the Dashboard on any available printer.
 {buttonExport}:: Exports a copy of the Dashboard to Excel, PowerPoint, or PDF format. See xref:dashboard:ExportDashboard.adoc[]  for detailed instructions.
-{buttonZoomDash}:: Increase or decrease the Dashboard magnification. You should use this {buttonZoomDash}  rather than the *browser's* built-in zoom.  (The browser zoom may not preserve dashboard appearance accurately).
+{buttonZoomDash}:: Changes the Dashboard magnification. You should use this {buttonZoomDash}  rather than the *browser's* built-in zoom.  (The browser zoom may not preserve dashboard appearance accurately).
 +
 TIP: To zoom into data on a  Chart, see xref:dashboard:DrillDownIntoData.adoc#ZoomChart[Zoom a Chart].
++
+Press the {buttonZoomDash} to choose one of the following:
++
+[square]
+* *Zoom In* and *Zoom Out* step the magnification up or down. Each is unavailable at its limit.
+* *Fit to Width* scales the Dashboard so that its full width fits in the viewer. You can still scroll vertically.
+* *Fit to Screen* scales the Dashboard so that both its width and its height fit in the viewer.
+* *Fit to Width* and *Fit to Screen* scale the Dashboard again when you resize the browser window. They are not offered if the Dashboard's designer enabled '`Scale to Screen`'. See xref:dashboard:DashboardOptions.adoc[] for more details.
+* *40%*, *60%*, *100%*, *140%*, or *160%* set a fixed magnification.
+* *Custom* sets any percentage from 20% to 200%. Type the number and press kbd:[Enter], or click outside the field. A value outside the range is changed to the nearest limit.
 {buttonBookmarks}:: Opens the ‘Bookmark’ menu, which allows you to save a bookmark or load a previously-saved bookmark. See xref:BookmarkDashboard.adoc[] for more details.
 
 
