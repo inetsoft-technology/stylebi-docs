@@ -12,6 +12,7 @@ include::ROOT:partial$enterpriseOnly.adoc[]
 To use a custom Java class for authentication (i.e., verifying user credentials), select the ‘Custom’ option from the ‘Provider Type’ menu on the ‘Security Provider’ page. (See xref:SpecifySecurityProvider.adoc[].)
 
 
+[#_multi_tenancy_disabled]
 == Multi-tenancy Disabled
 If multi-tenancy is not enabled (see xref:EnableMultiTenant.adoc[] for more information), follow the steps below:
 
@@ -94,6 +95,7 @@ If multi-tenancy is not enabled (see xref:EnableMultiTenant.adoc[] for more info
 
 
 
+[#_multi_tenancy_enabled]
 == Multi-tenancy Enabled
 If multi-tenancy is  enabled (see xref:EnableMultiTenant.adoc[] for more information), follow the steps below:
 

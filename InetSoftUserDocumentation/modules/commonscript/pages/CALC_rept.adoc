@@ -10,10 +10,12 @@ endif::ai[]
 
 Repeats `string` a given number of times (concatenating the string to itself). {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 string::			String to repeat
 number_times::			Integer number of times to repeat string
 
+[#_example]
 == Example
 [source,javascript]
 ----

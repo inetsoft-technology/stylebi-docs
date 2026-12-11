@@ -15,11 +15,13 @@ xref:commonscript:CALC_floor.adoc[] for the related function in the CALC library
 Returns the floor of the given number, i.e., the number rounded down.
 
 
+[#_parameters]
 == Parameters
 precision:: The total number of digits, including digits before and after the decimal point.
 
 
 
+[#_examples]
 == Examples
 [source,javascript]
 var num = 3.234;

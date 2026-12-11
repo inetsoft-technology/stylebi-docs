@@ -12,9 +12,11 @@ Sets the color of the quadrant lines.
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.quadrantColor = [255,0,0];

@@ -10,9 +10,11 @@ endif::ai[]
 
 Specifies the size (in pixels) of the symbols (color swatches, shapes, textures, size bars, and line indicators) displayed in the legend. Values outside the valid range are clamped to the nearest allowed value. The corresponding “getter” function is `getSymbolSize()`.
 
+[#_parameter]
 == Parameter
 Number::			An integer between `6` and `50`. Default is `12`.
 
+[#_example]
 == Example
 
 

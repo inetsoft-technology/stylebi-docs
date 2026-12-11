@@ -16,15 +16,18 @@ IMPORTANT: To connect to a non-running server, you will need to launch the Admin
 
 
 
+[#_set_a_property]
 == Set a Property
 The `set-property` action sets a specified server property.
 
+[#_parameters]
 === Parameters
 directory:: Path to *inetsoft* directory
 property:: Name of the property to set
 value:: Value of the property
 
 
+[#_examples]
 === Examples
 [source,groovy]
 ----
@@ -48,14 +51,17 @@ inetsoft {
 
 
 
+[#_get_a_property]
 == Get a Property
 The `get-property` action gets a specified server property.
 
+[#_parameters_2]
 === Parameters
 directory:: Path to *inetsoft* directory
 property:: Name of the property to get
 
 
+[#_example]
 === Example
 [source,groovy]
 :setup get-property '/var/lib/inetsoft' 'license.key'
@@ -76,12 +82,14 @@ inetsoft {
 == Upload Files to Storage
 The `upload-file`  action allows you to move files into server storage. (See xref:ManageContent.adoc[] for information about importing to the repository.)
 
+[#_parameters_3]
 === Parameters
 directory:: Path to *inetsoft* directory
 file:: Path to local file
 targetPath:: Desired location of file in server storage. This is the path displayed on the *Storage* page in Enterprise Manager. (See xref:Storage.adoc[] for more information.)
 
 
+[#_example_2]
 === Example
 
 [source,groovy]
@@ -100,15 +108,18 @@ inetsoft {
 
 
 
+[#_download_files_from_storage]
 == Download Files from Storage
 The `download-file`  action allows you to move files out of server storage. (See xref:ManageContent.adoc[] for information about exporting from the repository.)
 
+[#_parameters_4]
 === Parameters
 directory:: Path to *inetsoft* directory
 sourcePath:: Path to file in server storage. This is the path displayed on the *Storage* page in Enterprise Manager. (See xref:Storage.adoc[] for more information.)
 files:: Path to local file to be written
 
 
+[#_example_3]
 === Example
 
 [source,groovy]
@@ -135,11 +146,13 @@ The `backup` action backs up all server storage into a Zip file from a non-runni
 IMPORTANT: The server should not be running during the backup operation.
 
 
+[#_parameters_5]
 === Parameters
 directory:: Path to *inetsoft* directory
 path:: The path to the local Zip file to contain the backed up files.
 
 
+[#_example_4]
 === Example
 Backup server storage into `backup.zip` in _/arbitrary/container/path/_ on the local machine/container.
 
@@ -147,6 +160,7 @@ Backup server storage into `backup.zip` in _/arbitrary/container/path/_ on the l
 [source,groovy]
 :setup backup '/var/lib/inetsoft' '/arbitrary/container/path/backup.zip'
 
+[#_restore_assets_to_server]
 == Restore Assets to Server
 The `restore` action restores backed-up server storage from a Zip file.   To back up assets to Zip file, see xref:#BackupAssetsfromServer[] or xref:ManageContent.adoc[].
 
@@ -159,10 +173,12 @@ The `restore` action restores backed-up server storage from a Zip file.   To bac
 
 ====
 
+[#_parameter]
 === Parameter
 directory:: Path to *inetsoft* directory
 path:: The path to the local Zip file that contains the backed-up files.
 
+[#_example_5]
 === Example
 Restore server storage from _backup.zip_.
 
@@ -170,21 +186,26 @@ Restore server storage from _backup.zip_.
 :setup restore '/var/lib/inetsoft' '/arbitrary/container/path/backup.zip'
 
 
+[#_list_drivers]
 == List Drivers
 The `list-drivers` action returns a list of drivers contained in the specified JAR file, which should be uploaded as described in xref:#UploadFilestoStorage[].
 
+[#_parameter_2]
 === Parameter
 jarFiles:: A JAR file in the bin directory containing drivers.
 
+[#_example_6]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.SetupDelegate
 :setup list-drivers '/arbitrary/container/path/ojdbc6-11.2.0.4.jar'
 
 
+[#_package_drivers_as_a_plugin]
 == Package Drivers as a Plugin
 The `create-driver-plugin` packages database drivers into a plugin Zip file with the specified name.
 
+[#_parameter_3]
 === Parameter
 pluginID:: A unique ID, typically be a namespaced value, such as `com.mycompany.jdbc.dbtype`.
 pluginName:: A desired name for the plugin. The plugin will be listed under this name in Enterprise Manager.
@@ -193,6 +214,7 @@ drivers:: The class name of the driver to package.
 jarFile:: The JAR file containing the driver, which should be located in the _bin_ directory of the installation.
 zipFile:: The Zip file in which the plugin should be saved.
 
+[#_example_7]
 === Example
 [source,groovy]
 :setup create-driver-plugin 'com.mycompany.jdbc.dbtype' 'myDB' '1.1.1' 'oracle.jdbc.OracleDriver' '/arbitrary/container/path/ojdbc6-11.2.0.4.jar' '/arbitrary/container/path/ojdbc6-11.2.0.4.jar.zip'

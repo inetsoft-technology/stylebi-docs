@@ -11,11 +11,13 @@ endif::ai[]
 Enables the Date Comparison feature for the Chart. See xref:dashboard:CompareDataByDate.adoc[] for more details.
 
 
+[#_type]
 == Type
 Boolean:: `true`: Enable the Date Comparison feature +
 `false`: Disable the Date Comparison feature
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.dateComparisonEnabled = false;

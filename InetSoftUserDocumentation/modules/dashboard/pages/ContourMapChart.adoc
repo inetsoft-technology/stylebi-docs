@@ -14,6 +14,7 @@ This chart type combines a xref:MapChart.adoc[] with a xref:ScatterContourChart.
 image::commonscript:contourMapChartExp10.png[alt="contour map chart example"]
 
 
+[#_display_data_by_region]
 == Display Data by Region
 
 To display data on a map by region (state, city, zip code, etc.), follow the steps below:
@@ -84,12 +85,14 @@ image::commonscript:contourMapChartExp4.png[alt="press Pan and Zoom buttons to s
 
 
 
+[#_display_data_by_latitude_and_longitude]
 == Display Data by Latitude and Longitude
 
 To display a contour on a map by latitude and longitude, follow the steps below:
 
 include::partial$chartNewbieTip.adoc[]
 
+[#_choose_the_style_and_background]
 === Choose the Style and Background
 
 . Press the {buttonSelectChartStyle}. Choose the ‘Contour Map’ style.   Press the {buttonApply} (or double-click the ‘Contour Map’ icon).
@@ -118,6 +121,7 @@ image::VS Chart Map4.png[alt="enable use web map as background under Advanced ta
 include::partial$webMapResize.adoc[]
 ====
 
+[#_assign_the_latitude_and_longitude_fields]
 === Assign the Latitude and Longitude Fields
 
 [start=3]
@@ -142,6 +146,7 @@ IMPORTANT: If you are using a Web Map background with latitude and longitude dat
 image::commonscript:contourMapChartExp7.png[alt="drag longitude to X and latitude to Y region"]
 
 
+[#_add_weights_and_labels]
 === Add Weights and Labels
 
 [start=8]
@@ -165,6 +170,7 @@ NOTE: If the labels appear crowded, you can zoom the map to see them more clearl
 
 . {finishEditing}
 
+[#_refine_the_contour_map]
 === Refine the Contour Map
 
 [start=11]
@@ -183,6 +189,7 @@ image::commonscript:contourMapChartExp8.png[alt="selection list filtering points
 +
 image::commonscript:contourMapChartExp4.png[alt="press Pan and Zoom buttons to set initial map view"]
 
+[#_walkthrough_latitude_and_longitude]
 === Walkthrough: Latitude and Longitude
 
 ****
@@ -332,6 +339,7 @@ image::editGeographic2.png[alt="geographic mapping dialog matching unresolved pl
 
 . *_Optional:_* To remove the geographical status of a field, right click the field or press the {buttonActions}, and select ‘Clear Geographic’ from the context menu.
 
+[#_transforming_coordinates_for_alaska_and_hawaii]
 == Transforming Coordinates for Alaska and Hawaii
 
 include::ROOT:partial$alaskaHawaii.adoc[]

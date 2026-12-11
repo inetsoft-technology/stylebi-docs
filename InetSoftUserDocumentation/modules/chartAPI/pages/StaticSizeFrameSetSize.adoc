@@ -20,6 +20,7 @@ Specifies the static size for graphical elements in element script . For xref:Po
 
 For example, if size=50 and max=100, the graphical elements are displayed at one half of the maximum allowable size. If the data in the column set by the inherited xref:VisualFrameSetField.adoc[] function  are positive values, these data values are used instead of the `setSize()` setting. You can also set this using the `bindingInfo.sizeFrame.size`  property syntax in *onRefresh* script . See xref:#Example2[] below. The corresponding “getter” function is `getSize()`.
 
+[#_parameter]
 == Parameter
 value::			Number of pixels, or relative size
 
@@ -30,6 +31,7 @@ value::			Number of pixels, or relative size
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

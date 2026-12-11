@@ -19,6 +19,7 @@ endif::ai[]
 
 The Text component’s ‘Properties’ panel provides *General*, *Data*, and *Script* tabs. The next sections discuss the component-specific properties available under these tabs.
 
+[#_general_tab]
 == General Tab
 In addition to the common properties, the *General* tab in the ‘Text Properties’ panel provides the following properties.
 
@@ -46,8 +47,10 @@ WARNING: Certain websites *do not permit* embedding, and the use of such URLs wi
 Auto Size::	Allows the bottom border of the Text component to expand vertically so that all the text in the component is visible. If ‘Auto Size’ is disabled, text that exceeds the component boundaries is  cropped. However, if the text contains HTML tags, the text is always displayed in its entirety. (See xref:AddTextOrHTML.adoc[] for information about using HTML in a Text component.)
 Scale vertically when scaling to screen::	When enabled, allows the text to scale when the Dashboard is automatically scaled to screen. (See xref:ArrangeComponents.adoc[] for more information about automatic Dashboard sizing.) Disable this option to prevent the text from scaling, which may be appropriate when the text is used as a label for components that do not scale, such as Radio Button.
 
+[#_data_tab]
 == Data Tab
 Only the standard properties are provided. {commonData}
 
+[#_script_tab]
 == Script Tab
 {commonScript}

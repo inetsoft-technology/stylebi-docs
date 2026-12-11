@@ -15,12 +15,14 @@ xref:dashboardscript:ChartBindingInfoSetPercentageType.adoc[]  to set the bindin
 Returns the basis for computing percentages.
 
 
+[#_parameter]
 == Parameter
 col::			Field for which to obtain percentage type
 binding::			The field’s binding, one of the following:
 +
 include::commonscript:partial$fieldBindingConstant.adoc[]
 
+[#_returns]
 == Returns
 Number::
 +
@@ -30,6 +32,7 @@ Number::
 0 = Chart.PERCENTAGE_NONE
 
 
+[#_example]
 == Example
 
 [source,javascript]

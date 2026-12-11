@@ -13,12 +13,14 @@ endif::ai[]
 Sets the maximum value for a numeric axis.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 number
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Sum(Product:Total)'].maximum = 1500000;

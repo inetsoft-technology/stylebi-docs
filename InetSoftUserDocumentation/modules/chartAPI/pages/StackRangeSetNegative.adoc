@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies whether the negative scale range is determine by independently stacking the negative values (default), or whether stacking is not applied to negative values in computing the range.
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: stack negative values to get range +
 `false`: do not stack negative values
@@ -23,6 +24,7 @@ Boolean:: `true`: stack negative values to get range +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

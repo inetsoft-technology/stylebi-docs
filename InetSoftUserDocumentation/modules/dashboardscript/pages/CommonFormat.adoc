@@ -13,6 +13,7 @@ endif::ai[]
 
 Sets the data format.
 
+[#_type]
 == Type
 One of the format constants below:
 
@@ -25,6 +26,7 @@ TIP: To format cells or columns of a Table, use the xref:TableTableLens.adoc[] p
 For the Date, Decimal, and Message formats, use the xref:CommonFormatSpec.adoc[]  property to assign a format specification using the appropriate masks.
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

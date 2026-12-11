@@ -230,10 +230,12 @@ NOTE: These traps usually do not occur in a *star schema* because this schema ty
 
 
 
+[#_loop_trap]
 === Loop Trap
 Loops are  multiple possible paths between tables in the physical view. Loops are always highlighted in red in the physical view.  To resolve a loop trap, see xref:#ResolveLoops[] above.
 
 
+[#_higher_level_aggregate_trap]
 === Higher Level Aggregate Trap
 It is always acceptable to aggregate *measures* at a lower level, but aggregating  higher-level measures  can cause erroneous results.  This is the _higher level aggregate trap_.
 
@@ -268,6 +270,7 @@ The `Order` table has a *one-to-many* relationship with the `Item` table in this
 
 
 
+[#_higher_level_join_trap]
 === Higher Level Join Trap
 When you create an  association between tables at too high  a level, this can cause incorrect results to be returned.  This is the _higher level join trap_.
 

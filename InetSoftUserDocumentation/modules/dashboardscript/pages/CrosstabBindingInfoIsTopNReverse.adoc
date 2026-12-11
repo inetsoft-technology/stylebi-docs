@@ -17,10 +17,12 @@ image::commonscript:bindingInfoSetTopNExp3_1.png[alt="crosstab editor showing Ra
 
 
 
+[#_parameters]
 == Parameters
 field::			String: Name of a column
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
 
+[#_returns]
 == Returns
 Boolean::			`true`: bottom groups selected +
 `false`: top groups selected
@@ -30,6 +32,7 @@ Boolean::			`true`: bottom groups selected +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var reverse = Crosstab1.bindingInfo.isTopNReverse('Category',StyleConstant.ROW_HEADER);

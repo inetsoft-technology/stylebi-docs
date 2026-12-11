@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the individual term binomial distribution probability. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 number_s::			Number of successes in trials
 trials::			Number of independent trials
@@ -22,6 +23,7 @@ cumulative (Boolean)::
 
 
 
+[#_example]
 == Example
 Probability that a fair coin tossed 10 times will land on “heads” six or fewer times.
 

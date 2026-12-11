@@ -12,11 +12,13 @@ Specifies whether axis grid lines extend across axis labels (as in a facet table
 
 NOTE: This is distinct from xref:chartAPI:FacetCoordSetFacetGrid.adoc[], which controls whether a border is drawn around the outer perimeter of a facet chart.
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: grid lines extend across labels (beyond plot border) +
 `false`: grid lines stop at plot border (default)
 
 
+[#_example]
 == Example
 
 

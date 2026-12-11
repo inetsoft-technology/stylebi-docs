@@ -13,11 +13,13 @@ Sets the legend position relative to the chart. Set the property to `Chart.NONE`
 
 
 
+[#_type]
 == Type
 A Legend Position constant:
 
 include::partial$legendPosition.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.legendPosition = Chart.LEFT;

@@ -13,6 +13,7 @@ There are many different ways to represent an aggregated *measure* in a Chart or
 include::ROOT:partial$measureTip.adoc[]
 
 
+[#_choose_a_trend_or_comparison_method]
 == Choose a Trend or Comparison Method
 To use one of these representations, set the appropriate ‘Trend and Comparison’ method in your Chart or Crosstab. Follow the steps below:
 
@@ -66,6 +67,7 @@ include::ROOT:partial$dimensionTip.adoc[]
 Grand Total:: Expresses the value of the aggregated measure for each group as a percentage of the measure aggregated across all groups.
 Subtotal:: For a facet-type chart (i.e., a chart with both a measure and dimension on the same axis or with multiple dimensions on the same axis), this expresses the value of the aggregated measure for each group as a percentage of the measure aggregated across all groups on the same sub-chart.
 
+[#_example_percent_calculation]
 === Example: Percent Calculation
 
 In this example, you will create a chart that displays the quantity of products sold for different categories, regions, and states. You will display the aggregated measure for each subgroup as a percentage of the total aggregate for the category. Follow the steps below:
@@ -173,6 +175,7 @@ The ‘Reset at’ option, available for date fields, allows you to specify the 
 include::ROOT:partial$AggregationMethods.adoc[]
 ====
 
+[#_example_running_average]
 === Example: Running Average
 
 In this example, you will create a chart that computes total quantities sold by month, and displays these values as a running average. The running average will be reset on a yearly basis. Follow the steps below:

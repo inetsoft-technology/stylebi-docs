@@ -24,12 +24,14 @@ Specifies that the table should be “editable” by the user.   See xref:dashbo
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: allow editing +
 `false`: do not allow editing (default)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 TableView1.form = true;

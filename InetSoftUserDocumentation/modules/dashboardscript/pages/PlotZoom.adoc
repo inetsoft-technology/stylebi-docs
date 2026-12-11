@@ -13,6 +13,7 @@ Sets the zoom level for a xref:dashboard:MapChart.adoc[] that uses a default or 
 NOTE: This property *does not apply* to maps that use a Google Map background. Use the  xref:PlotZoomLevel.adoc[] property instead.
 
 
+[#_type]
 == Type
 For default map background::
 Non-negative number. There is no upper limit on zoom.
@@ -26,6 +27,7 @@ For Mapbox background:: A value between 0 and 22. See the https://docs.mapbox.co
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.zoom = 5.0;

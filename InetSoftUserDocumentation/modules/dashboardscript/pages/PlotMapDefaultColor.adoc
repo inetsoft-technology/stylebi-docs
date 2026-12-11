@@ -13,9 +13,11 @@ Sets the color for map regions that are not assigned a color based on data.
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.mapDefaultColor = java.awt.Color.YELLOW;

@@ -9,10 +9,12 @@ endif::ai[]
 
 The following sections explain how to manage your assets under the {buttonRepository} of the Portal.
 
+[#_search_the_repository]
 == Search the Repository
 
 To filter the Repository listing, enter  a Dashboard or Folder name (or partial name) in the ‘Search’ box above the Repository, and press the {buttonSearch}.  To limit the result to only favorites, toggle the {buttonFavorites}. (See xref:#FavoriteAsset[] below.) Press the {buttonClearSearchX} to clear the search text.
 
+[#_create_a_new_folder]
 == Create a New Folder
 To create a new folder in the Repository, follow the steps below:
 
@@ -32,6 +34,7 @@ TIP: The ‘Alias’ is the name displayed in the Repository.
 
 This creates a new folder in the specified location.
 
+[#_move_an_asset]
 == Move an Asset
 To move Dashboards, or folders from one Repository folder to another, follow the steps below:
 
@@ -41,6 +44,7 @@ To move Dashboards, or folders from one Repository folder to another, follow the
 +
 image::organizeRepostory1.png[alt="drag asset to desired folder"]
 
+[#_delete_an_asset]
 == Delete an Asset
 To delete a Dashboard, or folder from the Repository, follow the steps below:
 
@@ -79,6 +83,7 @@ image::favorites2.png[alt="press Favorites button"]
 
 To remove an asset from the ‘Favorites’ list, right-click the asset (in either the full list or the ‘Favorites’ list), and select ‘Remove from Favorites’.
 
+[#_materialize_a_dashboard]
 == Materialize a Dashboard
 To create a materialized view for a Dashboard (to improve performance), see xref:dashboard:ImprovePerformance.adoc[].
 

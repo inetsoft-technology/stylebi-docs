@@ -19,6 +19,7 @@ TIP: To hide a legend, right-click the legend and choose ‘Hide Legend’ from 
 
 For information on ordering legend items, see xref:#LegendOrder[] below.
 
+[#_general_tab]
 == General Tab
 The *General* tab offers the following options.
 
@@ -33,6 +34,7 @@ Legend Position:: Sets the position of the legend on the plot. Legend position c
 Ignore Null:: Ignore null values when generating the legend.
 Symbol Size:: The size (in pixels) of symbols displayed in the legend (color swatches, shapes, textures, size bars, and line indicators). Valid range is 6–50. Default is 12.
 
+[#_scale_tab]
 == Scale Tab
 The *Scale* tab offers the following options for *measure* (numerical) legends.
 
@@ -44,6 +46,7 @@ Include Zero:: For a ‘Size’ legend, specifies that zero should be included i
 
 
 
+[#_alias_tab]
 == Alias Tab
 The *Alias* tab is available for *dimension* (categorical) legends, and displays a table containing the mapping between original legend labels and new legend labels.
 

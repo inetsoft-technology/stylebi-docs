@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *modified internal rate* of return for a series of periodic cash flows. This function considers both the cost of the investment and the interest received on reinvestment of cash. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 values::			Array of numbers representing a series of payments (negative values) and income (positive values) occurring at regular periods.
 +
@@ -23,6 +24,7 @@ reinvest_rate::			Interest rate on reinvested cash flows
 
 
 
+[#_example]
 == Example
 Modified interest rate for an investment of $120,000 at a 10% interest rate, where payments of $39,000, $30,000, $21,000, $37,000, and $46,000 are reinvested at 12%.
 

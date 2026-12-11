@@ -10,12 +10,14 @@ endif::ai[]
 
 Rounds a number toward zero to a specified number of digits. Positive number are rounded down, negative numbers are rounded up. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 number::			Number to round
 num_digits::			Number of digits (to right of decimal point) to preserve after rounding
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

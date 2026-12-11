@@ -21,11 +21,13 @@ endif::ai[]
 Specifies the aesthetic color treatment for the chart elements. A xref:chartAPI:ColorFrame.adoc[] can color-code chart elements by value, or simply specify a static color scheme. The default for dimensions is xref:chartAPI:CategoricalColorFrame.adoc[], and the default for measures is xref:chartAPI:GradientColorFrame.adoc[].
 
 
+[#_type]
 == Type
 xref:chartAPI:ColorFrame.adoc[]
 
 
 
+[#_example_1]
 == Example 1
 
 This example sets a fixed color for all chart elements using a xref:chartAPI:StaticColorFrame.adoc[].
@@ -43,6 +45,7 @@ image::commonscript:StaticColorFrame.png[alt="bar chart with StaticColorFrame ap
 include::commonscript:partial$bindingInfoNote.adoc[]
 
 
+[#_example_2]
 == Example 2
 
 This example color-codes chart elements by a data field value using a xref:chartAPI:HeatColorFrame.adoc[].

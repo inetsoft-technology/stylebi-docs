@@ -16,6 +16,7 @@ Returns the state of the specified Date column, designated as time-series or not
 
 
 
+[#_parameter]
 == Parameter
 col:: Name of field to test for time-series
 Boolean:: `true`: Field is set as time-series +
@@ -24,6 +25,7 @@ Boolean:: `true`: Field is set as time-series +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 alert(Crosstab1.bindingInfo.isTimeSeries("Order:Date"));

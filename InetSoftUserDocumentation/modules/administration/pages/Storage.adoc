@@ -92,6 +92,7 @@ image::Drivers_Plugins1.png[alt="Drivers and Plugins tab in Content page"]
 
 . See the sections below to perform the desired operations.
 
+[#_upload_a_plugin_to_the_server]
 === Upload a plugin to the server
 To upload an existing plugin to the server, follow the steps below:
 
@@ -109,6 +110,7 @@ image::Drivers_Plugins3.png[alt="uploaded plugin shown in plugins table"]
 
 . Restart the server (if this is required by the particular plugin).
 
+[#_upload_a_new_driver_to_the_server]
 === Upload a new driver to the server
 To upload a database driver to the server, you will package it as a plugin. Follow the steps below:
 
@@ -150,6 +152,7 @@ image::Drivers_Plugins10.png[alt="choose driver files from Maven repository to p
 .. Press btn:[Finish] to create the plugin Zip file.
 ****
 
+[#_delete_a_plugin_from_the_server]
 === Delete a plugin from the server
 To delete a plugin from the server, follow the steps below:
 
@@ -178,6 +181,7 @@ TIP: {SampleYAML}
 
 The sections below provide examples of common storage configurations.
 
+[#_mapdb_and_local_file_system_default]
 === MapDB and local file system (default)
 The default configuration has MapDB as key-value storage and local file system as blob storage. Variable definitions  for _docker-compose.yaml_ are shown below:
 
@@ -219,6 +223,7 @@ blob:
 
 
 
+[#_aws]
 === AWS
 
 include::ROOT:partial$enterpriseOnly.adoc[]
@@ -266,6 +271,7 @@ blob:
     bucket: inetsoft
 
 
+[#_azure]
 === Azure
 include::ROOT:partial$enterpriseOnly.adoc[]
 
@@ -308,6 +314,7 @@ blob:
 
 
 
+[#_google]
 === Google
 include::ROOT:partial$enterpriseOnly.adoc[]
 
@@ -343,6 +350,7 @@ blob:
     bucket: inetsoft
 
 
+[#_relational_database_jdbc]
 === Relational Database (JDBC)
 Variable definitions  for _docker-compose.yaml_ are shown below for JDBC database key-value storage:
 
@@ -377,6 +385,7 @@ keyValue:
     password: "\\masterWer7z5uT6zrmE3tVlPc9rLXDZAkZlW31XeWDA="
     transactionIsolationLevel: "READ_UNCOMMITTED"
 
+[#_mongodb]
 === MongoDB
 Variable definitions  for _docker-compose.yaml_ are shown below for MongoDB key-value storage:
 

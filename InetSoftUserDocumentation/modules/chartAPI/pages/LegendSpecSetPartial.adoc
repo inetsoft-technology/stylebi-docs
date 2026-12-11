@@ -12,12 +12,14 @@ Set to `true` to specify that legend items should be accessible by scrolling if 
 
 
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: use scroll bar to access legend items +
 `false`: force all items to display
 
 
 
+[#_example]
 == Example
 Create a Chart using the script below. Try dragging the Chart handles to  make the Chart component narrower. Note how the legend becomes scrollable so that labels are not truncated.
 

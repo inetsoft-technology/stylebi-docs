@@ -10,6 +10,7 @@ endif::ai[]
 
 Writes a value into the specified row and column of the *Embedded Table*.  See xref:dashboard:TableProperties.adoc[]  for information on how to make a Table editable.
 
+[#_parameter]
 == Parameter
 tableName::			name of Embedded Table into which to write value
 row::			positive integer row index starting from 0 (header row)
@@ -17,6 +18,7 @@ col::			positive integer col index starting from 0
 value::			value to write
 
 
+[#_example]
 == Example
 The script below can be placed in the *onClick* handler of a Submit button. See xref:AddScriptToDashboard.adoc#AddComponentScript[Add Component Script] for more information.
 

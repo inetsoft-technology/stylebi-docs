@@ -16,6 +16,7 @@ image::commonscript:bindingInfoSetGroupTotal.png[alt="crosstab editor showing Su
 
 
 
+[#_parameters]
 == Parameters
 field::			String: Name of grouped column to total
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
@@ -25,6 +26,7 @@ Boolean::			`true`: display group total +
 
 
 
+[#_example]
 == Example
 
 . Create a new Dashboard based on the ‘Sales Explore’ Data Worksheet.

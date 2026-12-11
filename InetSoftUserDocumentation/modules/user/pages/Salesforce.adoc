@@ -88,6 +88,7 @@ When the application is registered, Salesforce provides a *consumer key* and a *
 
 The errors that Salesforce returns are not always self-explanatory. This section covers the errors most commonly seen when setting up a Salesforce connection.
 
+[#_invalid_username_password_security_token_or_user_locked_out]
 === Invalid username, password, security token; or user locked out
 
 This generic Salesforce error applies to the ‘Username/Password (Legacy)’ authentication method only, and can mean several different things:
@@ -99,12 +100,14 @@ This generic Salesforce error applies to the ‘Username/Password (Legacy)’ au
 
 To determine which of these applies, ask your Salesforce administrator to check the login history for the connecting user in Salesforce. The failed attempt should match the timestamp and source IP of the connection attempt, and its status may report a more specific reason (for example, "`Invalid Password`") than the generic message StyleBI displays.
 
+[#_soap_api_login_is_disabled_by_default_in_this_org]
 === SOAP API login() is disabled by default in this org
 
 This error applies only to the ‘Username/Password (Legacy)’ authentication method. Salesforce disables the legacy SOAP `login()` operation by default for any org created in the Summer '23 release or later. This affects most new Developer Edition, scratch, and trial orgs. No password or security token will work until a Salesforce administrator re-enables it by turning on the ‘Enable SOAP API login()’ setting for the org.
 
 NOTE: Salesforce has announced that the SOAP `login()` operation will be fully retired in the Summer '27 release. Enabling this setting is a temporary workaround, not a permanent fix. To avoid the problem entirely, use the ‘OAuth 2.0’ authentication method instead, which does not use SOAP `login()`. See <<OAuth2Setup>>.
 
+[#_soap_api_login_requires_the_use_any_api_auth_user_permission]
 === SOAP API login() requires the use any api auth user permission
 
 This error, which applies only to the ‘Username/Password (Legacy)’ authentication method, means a Salesforce administrator enabled the narrower ‘Enable SOAP API login() to Users with the Use Any API Auth user permission’ setting instead of the plain ‘Enable SOAP API login()’ setting. There are two ways to resolve it. Ask your Salesforce administrator to do one of the following:
@@ -114,6 +117,7 @@ This error, which applies only to the ‘Username/Password (Legacy)’ authentic
 
 As with the previous error, you can avoid it by using the ‘OAuth 2.0’ authentication method instead. See <<OAuth2Setup>>.
 
+[#_invalid_request_missing_required_code_challenge]
 === invalid_request: missing required code challenge
 
 This error applies to the ‘OAuth 2.0’ authentication method, and may appear when you press btn:[Authorize]. Salesforce requires PKCE for the OAuth 2.0 flow, and this error means that your StyleBI server is running an older build that does not send it. The resolution is to upgrade to a newer version of StyleBI.

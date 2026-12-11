@@ -16,10 +16,12 @@ Specifies the data blocks to be *merged* in the Calendar component. The availabl
 
 image::dataworksheet:dataBlocks_2.png[alt="Data Worksheet toolbox showing available data blocks for merging"]
 
+[#_type]
 == Type
 Array
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.queries = ['LimitedProducts', 'ProductInfo'];

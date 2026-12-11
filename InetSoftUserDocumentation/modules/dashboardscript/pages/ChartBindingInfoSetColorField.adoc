@@ -18,11 +18,13 @@ endif::ai[]
 
 Bind the specified field to a xref:chartAPI:ColorFrame.adoc[] (color coding).
 
+[#_parameter]
 == Parameter
 col::			Field to be used for color-coding
 type:: One of the following: `Chart.STRING`, `Chart.DATE`, or `Chart.NUMBER`
 
 
+[#_examples]
 == Examples
 .Dimension (categorical) field
 [source,javascript]

@@ -27,6 +27,7 @@ image::allProperties.png[alt="select All Properties page in left panel"]
 
 . To add a new property, press the {buttonAddProperty} above the table.
 
+[#_chart_properties]
 == Chart Properties
 The following table lists a variety of charting properties.
 
@@ -54,6 +55,7 @@ map.mapping.dir:: Directory where map files are stored. Default is *_map_* in St
 
 map.selection.enabled:: When `false`, prevents user  selections on a map from displaying a solid outline. (Default is `true`.)
 
+[#_data_source_properties]
 == Data Source Properties
 The following table lists a variety of properties related to data source interactions.
 
@@ -68,6 +70,7 @@ query.variable.unique:: If query variables are declared as unique, variables wit
 remove.outerJoin.only:: When `false`, the query engine removes joined tables with no columns in the ‘select’ and ‘where’ clauses, such as when a condition is dropped due to null parameter.
 string.compare.casesensitive:: Default grouping, ordering, and string condition matching evaluated in memory are case-insensitive, which is consistent with most databases. Set this property to `true` to make them case-sensitive (pre-9.1 behavior). Conditions pushed down to a database follow the database collation regardless of this property.
 
+[#_export_properties]
 == Export Properties
 The following table lists properties related to exporting  Dashboards.
 
@@ -79,6 +82,7 @@ export.expandComponents:: For Dashboard email and export operations, sets the de
 table.export.format:: When set to `csv`, table data exported from a Dashboard or Data Worksheet will use CSV format. Some formatting may be lost. When set to `xls`, exported data will use Excel format, spanning multiple Excel sheets if needed, and preserving all formatting. If the property is left unspecified, tables with greater than 10000 rows are exported in CSV format, otherwise in Excel format.
 
 
+[#_format_properties]
 == Format Properties
 The following table lists a variety of properties related to format and appearance.
 
@@ -97,6 +101,7 @@ The available rounding options for `format.number.round` and `format.percent.rou
 
 include::commonscript:partial$roundingSetting.adoc[]
 
+[#_image_properties]
 == Image Properties
 The following table lists a variety of image properties.  See xref:Presentation.adoc[] for related properties in Enterprise Manager.
 
@@ -148,6 +153,7 @@ table.output.maxrow:: Sets the global maximum row limit for all Tables, Crosstab
 table.output.maxcol:: Sets the global maximum column limit for all Tables, Crosstabs, and Freehand Tables during Dashboard runtime execution. Valid range is 1–500. Values outside this range are clamped to the nearest bound. Default is 500.
 
 
+[#_log_properties]
 == Log Properties
 The following table lists a variety of log properties. See xref:Logging.adoc[] to  customize log detail levels and log message formats.
 
@@ -170,6 +176,7 @@ mail.subject.format:: Format for the mail subject line. It is a message format (
 mail.tls:: When set to `true`, specifies that a `STARTTLS` command should be issued. The default is `false`.
 mail.smtp.ssl.protocols:: Specifies an alternate SMTP protocol. Example:  `mail.smtp.ssl.protocols=TLSv1.2`.
 
+[#_materialized_view_properties]
 == Materialized View Properties
 The following table lists configuration properties for materialized views. See xref:MaterializedView.adoc[] for more information about materialized views.
 
@@ -182,6 +189,7 @@ mv.required:: Sets the ‘Fail if MV is not available at runtime’ property. De
 mv.run.background:: When set to `true` (default is `false`), enables the ‘Run in Background’ option for new materialized views by default. The ‘Run in Background’ option can then be disabled as needed for particular materialized views.
 xmapTask.thread.count:: Maximum number of materialized view query execution threads in a Data Node (for ‘cpu’ and ‘session’ keys only). Default is 12 times the CPU count.
 
+[#_pdf_and_font_properties]
 == PDF and Font Properties
 The following table lists a variety of PDF and font properties.  See xref:Presentation.adoc#PDFSettings[PDF Settings] for related properties.
 
@@ -208,9 +216,11 @@ text.encoding.utf8:: Set to  `false` to use the encoding specified for the local
 viewsheet.font.size:: Specifies the default font size for all Dashboards. A plain integer value specifies an absolute size for all fonts. An integer preceded by a + or - indicates an increase or decrease in size from the default font sizes (e.g., `viewsheet.font.size=+5`).
 vs.font.asDefault:: When set to `true`, uses the Dashboard default font for a Table rather than the Table Style font. When set to `false` (default), uses the specified Table Style font.
 
+[#_portal_properties]
 == Portal Properties
 The following table lists a variety of User Portal properties.  See xref:Presentation.adoc[] and xref:TailorServerPerformance.adoc[] for the related  pages in Enterprise Manager.
 
+[#_sharing_properties]
 === Sharing Properties
 
 share.email.enabled:: Enables the {buttonSocialEmail} under the {buttonSocialSharing}  in the Dashboard toolbar.  Default is `true`.
@@ -239,6 +249,7 @@ share.opengraph.sitename:: The fallback `og:site_name` `<meta>` tag injected int
 
 share.opengraph.image:: The fallback `og:image` URL `<meta>` tag injected into the User Portal's HTML `<head>` for  social sharing previews. Default is `/images/logo.png`.  (Relative paths are resolved to the server's base URL.)
 
+[#_general_portal_properties]
 === General Portal Properties
 
 accessibility.enabled:: Set to `true` to enable features for Rehabilitation Act Section 508 compliance.
@@ -311,6 +322,7 @@ wallboarding.enabled:: When set to `true`, prevents Dashboards with ‘Server-Si
 
 script.cursor.top:: When set to `true`, places the cursor at the top of the script when the Script Editor is opened.  When `false` (default) the cursor appears at the bottom of the script when the Script Editor is opened.
 
+[#_scheduler_properties]
 == Scheduler Properties
 The following table lists a variety of scheduling properties. See xref:ConfigureScheduler.adoc[] for related properties.
 
@@ -333,6 +345,7 @@ schedule.task.timeout:: The maximum duration in milliseconds for  scheduled task
 [IMPORTANT]
 Tasks dispatched via the *cloud runner* are an *exception*: A value of `0` or less is clamped to the `600000` default instead of waiting unbounded. This ensures that a cloud-billed task cannot persist   indefinitely.
 
+[#_security_properties]
 == Security Properties
 The following table lists a variety of security properties.  See xref:SpecifySecurityProvider.adoc[] and xref:TailorServerPerformance.adoc[] for related properties.
 
@@ -358,6 +371,7 @@ security.exposedefaultorgtoall:: When set to `true`, indicates that *all* organi
 
 
 
+[#_server_engine_properties]
 == Server Engine Properties
 The following table lists a variety of server engine properties. Server engine properties include specifications relating to configuration file locations and names.
 
@@ -377,6 +391,7 @@ server.type:: Describes the server type: `rmi`, `servlet`, etc.
 sree.bundle:: The name of the  localization bundle.
 
 
+[#_time_and_date_properties]
 == Time and Date Properties
 The following table lists a variety of time and date properties.
 

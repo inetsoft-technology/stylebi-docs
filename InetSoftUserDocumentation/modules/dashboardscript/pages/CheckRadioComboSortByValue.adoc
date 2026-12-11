@@ -23,6 +23,7 @@ Specifies that the sorting specified by xref:CheckRadioComboSortType.adoc[] shou
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: sort items by value  +
 `false`: sort items by label
@@ -30,6 +31,7 @@ Boolean:: `true`: sort items by value  +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.sortByValue = true;

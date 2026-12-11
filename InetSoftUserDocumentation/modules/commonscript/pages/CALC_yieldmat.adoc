@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the annual *yield* of a security that pays interest only at *maturity*. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 settlement::			Date object: The security’s settlement date
 maturity::			Date object: Security’s maturity date (date when security expires)
@@ -23,6 +24,7 @@ include::partial$basisTable.adoc[]
 
 
 
+[#_example]
 == Example
 Yield for a 6.25% bond with price of $100.00, issue date of November 8, 2007, settlement date of March 15, 2008, maturity date of November 3, 2008, and US 30/360 counting convention.
 

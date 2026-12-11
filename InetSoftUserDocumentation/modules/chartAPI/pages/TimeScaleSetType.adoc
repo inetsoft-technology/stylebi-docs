@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies the placement of tick marks on a xref:TimeScale.adoc[] axis. (This is analogous to the increment setting for a xref:LinearScale.adoc[] axis.)  The corresponding “getter” function is `getType()`.
 
+[#_parameter]
 == Parameter
 type:: an axis increment specifier:
 +
@@ -32,6 +33,7 @@ TimeScale.YEAR
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

@@ -19,6 +19,7 @@ Specifies the aggregate to be used for Top-N/Bottom-N filtering on a given field
 
 
 
+[#_parameter]
 == Parameter
 col::			Name of  field to filter
 agg::			The aggregate by which to filter
@@ -31,6 +32,7 @@ agg::			The aggregate by which to filter
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

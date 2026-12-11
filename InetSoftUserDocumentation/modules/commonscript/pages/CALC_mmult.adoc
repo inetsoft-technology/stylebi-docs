@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the product of two conformable matrices, `array1*array2`, each represented as a two-dimensional array. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array1::			A 2D array representing the left matrix
 array2::			A 2D array representing the right matrix
@@ -20,6 +21,7 @@ array2::			A 2D array representing the right matrix
 
 
 
+[#_example]
 == Example
 stem:[ [[1,2\],[3,4\]\][[5,6,7\],[8,9,0\]\]=[[21,24,7\],[47,54,21\]\]]
 [source,javascript]

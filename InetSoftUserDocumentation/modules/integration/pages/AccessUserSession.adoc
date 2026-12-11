@@ -9,6 +9,7 @@ endif::ai[]
 
 It is often desirable to set certain custom properties for a user session. While these properties are external to InetSoft, they can still be accessed from within the InetSoft environment through the *SRPrincipal* object that is associated with the user session. The following sections explain how to access and modify the `SRPrincipal` object.
 
+[#_access_srprincipal_in_jspservlet]
 == Access SRPrincipal in JSP/Servlet
 
 The `SRPrincipal` object can be accessed from the `HttpSession` object within a custom JSP or Servlet. You can add or set the properties of the `SRPrincipal` object using the xref:#SetProperty[] method.
@@ -36,6 +37,7 @@ session.setAttribute(RepletRepository.PRINCIPAL_COOKIE, p);
 %>
 ----
 
+[#_access_srprincipal_via_login_listener]
 == Access SRPrincipal via  Login Listener
 You can modify the `SRPrincipal` object to set user-specific properties, which you can later access in VPM script, etc. See xref:#AccessSRPrincipalinScript[]. To modify the `SRPrincipal` object, implement a *LoginListener* to be called at the time the user is authenticated (whether during live login or scheduled task). Follow the steps below:
 
@@ -110,6 +112,7 @@ In a non-SSO setting, set the `pass:[__internal__]` property when you create the
 SRPrincipal prin = new SRPrincipal(user,...);
 prin.setProperty("__internal__", "true");
 
+[#_setlocale]
 == setLocale()
 
 The `setLocale()` property allows you to set the user locale. The syntax is as follows:
@@ -175,6 +178,7 @@ A parameter value specified with `setParameter()` can be accessed in the followi
 
 When accessing the parameter in a condition (Dashboard or Data Worksheet), the name of the condition variable should exactly match the parameter name specified by `setParameter()`.
 
+[#_use_case_simulating_user_session]
 == Use Case: Simulating User Session
 
 The example presented here will provide administrative users the ability to simulate different user sessions without explicitly logging in as that user. To login as a user, see xref:administration:LoginAsDifferentUser.adoc[] in xref:administration:ManageServer.adoc[].

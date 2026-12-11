@@ -69,6 +69,7 @@ The bottom of the *Summary* page provides details about the JVM currently being 
 image::JVM.png[alt="JVM details panel at bottom of summary page"]
 
 
+[#_dashboards]
 == Dashboards
 
 Use the *Dashboards* Monitoring page to access key information about *executing* Dashboards that are currently being processed by the server, as well as *open* Dashboards that are active in memory but are not currently being processed. To access this page, press the {buttonMonitoring} at the top of Enterprise Manager, then select *Dashboards* from the left panel.
@@ -93,6 +94,7 @@ To terminate a Dashboard, press the  {buttonSelect}  next to the Dashboard, and 
 * For an executing Dashboard, btn:[Remove] terminates execution, and removes any cached data.
 * For an open Dashboard, btn:[Remove] deletes any cached data.
 
+[#_queries]
 == Queries
 Use the *Queries* Monitoring page  to access key information about queries currently executing on the server. To access this page, press the {buttonMonitoring} at the top of Enterprise Manager, then select *Queries* from the left panel. In a clustered environment, select a machine from ‘Cluster Node’ menu to view the monitoring statistics for that machine.
 
@@ -110,6 +112,7 @@ The page provides the following information:
 |Age|The length of time that the query has been executing.
 |===
 
+[#_cache]
 == Cache
 include::ROOT:partial$siteAdminOnlyMultiTenant.adoc[]
 
@@ -130,6 +133,7 @@ The page provides the following information:
 |Swapped|The number of bytes swapped from disk to memory, or from memory to disk. (Requires the `monitor.level` property  to be set to ‘Medium’. See xref:AllProperties.adoc[].)
 |===
 
+[#_users]
 == Users
 
 IMPORTANT: Requires the `monitor.level` property  to be set to ‘High’. See xref:AllProperties.adoc[].
@@ -149,6 +153,7 @@ The page provides the following information:
 
 To terminate a user session, click the {buttonSelect} next to the desired user, and then press the btn:[Remove] button.
 
+[#_cluster]
 == Cluster
 include::ROOT:partial$enterpriseOnly.adoc[]
 include::ROOT:partial$siteAdminOnlyMultiTenant.adoc[]

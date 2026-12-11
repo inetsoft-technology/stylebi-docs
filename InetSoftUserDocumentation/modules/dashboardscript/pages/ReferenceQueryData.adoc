@@ -9,6 +9,7 @@ endif::ai[]
 
 Once you have executed the query (xref:RunQueryFromScript.adoc[]), you can access specific ranges of the query result set. The data-referencing syntax explained in the following sections allows you to also group and filter the results, and to create expressions.
 
+[#_reference_freehand_table_cells]
 == Reference  Freehand Table Cells
 Typically, when you access query data using the methods described below, you will display this data within the cells of a Freehand Table.  (See xref:dashboard:AddFreehandTable.adoc[]) for more information about this component. The following sections provide several examples of how to do this.
 
@@ -21,6 +22,7 @@ You can insert this reference easily by selecting the field name from the ‘Cel
 image::dashboard:Freehand Table Cell Reference2_1.png[alt="formula editor showing cell reference inserted from Cell folder"]
 
 
+[#_extract_a_query_column]
 == Extract a Query Column
 To run a query in script, see xref:RunQueryFromScript.adoc[]. To retrieve an array of all values in a given field (column) from the query result set `q`, use the field name:
 
@@ -165,6 +167,7 @@ q['company_name@=rowValue["US State"] + ", " + zip:NJ, 08854'];
 
 The above examples use literal values (e.g., ‘NJ’, ‘New Brunswick’) in the condition. To use cell references in place of literal values, see xref:#ReferenceCellforColumnFiltering[].
 
+[#_extract_query_data_with_expression_filtering]
 == Extract Query Data with Expression Filtering
 You can filter values in a column based on a conditional expression. Use `?` as the delimiter between the filtering expression and the column name. For example, to extract all the values in the ‘company_name’ field where the corresponding value in the ‘customer_id’ field is between 20 and 30, use the following formula:
 
@@ -173,6 +176,7 @@ q['company_name?customer_id > 20 && customer_id < 30'];
 
 Note, however, that while expression filtering can often be used to achieve the same result as field filtering, field filtering is better optimized. See xref:#ExtractQueryDatawithFieldFiltering[] for more details.
 
+[#_extract_query_data_with_index_filtering]
 == Extract Query Data with Index Filtering
 You can filter values in a column based on a range of row indexes. For example, to extract the first five records from a ‘company_name’ column, use the following formula:
 
@@ -314,6 +318,7 @@ image::dashboard:freehandExp15.png[alt="freehand table editor with customer coun
 image::dashboard:freehandExp16.png[alt="freehand table showing customer count per city within each state"]
 ====
 
+[#_group_numbering]
 == Group Numbering
 To obtain the sequence number of an element within an expanding cell, use the ‘`#`’ qualifier. (This is useful when you wish to add numbering to row/column headers.)
 
@@ -363,6 +368,7 @@ image::dashboard:freehandExp21.png[alt="Visual Composer Format tab showing Middl
 ====
 
 
+[#_reference_a_cell_with_relative_parent_group]
 == Reference a Cell with Relative Parent Group
 Relative cell referencing is used primarily when comparing different summary cells with respect to their header cell. For example, you might want to find the difference between the total sales for the current year and the previous year. The syntax for relative cell referencing is as follows:
 
@@ -454,6 +460,7 @@ image::dashboard:freehandExp27.png[alt="freehand table editor showing relative c
 image::dashboard:freehandExp28.png[alt="freehand table displaying annual totals and year-over-year differences"]
 ====
 
+[#_reference_a_cell_with_absolute_parent_group]
 == Reference a Cell with Absolute Parent Group
 To refer to a summary cell in another header group, use the absolute value of the header group, as shown below:
 
@@ -546,6 +553,7 @@ image::dashboard:freehandExp27.png[alt="freehand table editor showing relative c
 image::dashboard:freehandExp28.png[alt="freehand table displaying annual totals and year-over-year differences"]
 ====
 
+[#_reference_a_cell_with_absolute_parent_group_2]
 == Reference a Cell with Absolute Parent Group
 To refer to a summary cell in another header group, use the absolute value of the header group, as shown below:
 
@@ -636,6 +644,7 @@ image::dashboard:freehandExp30.png[alt="freehand table editor showing absolute y
 image::dashboard:freehandExp29.png[alt="freehand table showing annual totals and difference from 2017 baseline"]
 ====
 
+[#_reference_a_cell_with_parent_group_as_an_expression]
 == Reference a Cell with Parent Group as an Expression
 To specify a referenced group using a JavaScript expression, prefix the expression string with ‘`=`’, as shown below:
 

@@ -20,11 +20,13 @@ include::partial$readOnly.adoc[]
 
 Returns the selected *value* or *values* of the component (not the labels).
 
+[#_type]
 == Type
 [square]
 * *Value* of the selected option for single-value Form components (Slider, Spinner, RadioButton, ComboBox).
 * *Array of values* for the selected options for a multiple-value Form component (CheckBox).
 
+[#_examples]
 == Examples
 [source,javascript]
 ----

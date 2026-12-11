@@ -12,12 +12,14 @@ endif::ai[]
 You can use a simple text mapping to localize most text in a  Dashboard. The first step in setting up localization for a particular  Dashboard is to assign *Text IDs* to each text element to be mapped. You can do this in the  ‘Options’ dialog box of Visual Composer.  See xref:dashboard:LocalizeDashboard.adoc[] in xref:dashboard:VisualizeYourData.adoc[] for more information on how to assign Text IDs.
 
 
+[#_create_sreebundle_mapping_file]
 == Create SreeBundle Mapping File
 After you have assigned Text IDs to  Dashboard elements, you can create the mapping file  that specifies the text substitutions for these elements.  (This is *the same file* that you use for mapping data source names.  See xref:LocalizeDataSource.adoc[].)
 
 IMPORTANT: The localization cannot take effect until you register the locale in Enterprise Manager.  See xref:RegisterLocale.adoc[].
 
 
+[#_file_name]
 === File Name
 The mapping file should be ASCII text and should have the  name
 
@@ -35,6 +37,7 @@ where `pass:[{language}]` and  `pass:[{country}]` are https://www.oracle.com/tec
  native2ascii -encoding UTF-8 Hebrew.txt > SreeBundle_iw_IL.properties
 ====
 
+[#_file_contents]
 === File Contents
 Each Dashboard translation is specified by a single line of text in the  localization file:
 
@@ -62,6 +65,7 @@ The above mapping translates the text corresponding to three Text IDs, (which mi
 |===
 ====
 
+[#_find_available_localization_targets]
 == Find Available Localization Targets
 include::administration:partial$DownloadBundle.adoc[]
 

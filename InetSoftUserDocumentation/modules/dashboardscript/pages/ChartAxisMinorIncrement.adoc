@@ -13,9 +13,11 @@ endif::ai[]
 Sets the numerical increment for numerical  axis tick marks.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 number
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Sum(Product:Total)'].increment = 300000;

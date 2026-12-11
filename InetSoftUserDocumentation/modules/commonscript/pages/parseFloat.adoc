@@ -12,10 +12,12 @@ endif::ai[]
 Parse a string into a decimal representation of a number.
 
 
+[#_parameters]
 == Parameters
 string::			a string representation of a number
 
 
+[#_example]
 == Example
 [source,javascript]
 var num = parseFloat("3231.24");

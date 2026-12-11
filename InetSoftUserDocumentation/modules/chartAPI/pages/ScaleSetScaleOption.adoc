@@ -17,6 +17,7 @@ The `Scale.TICKS` option uses the maximum and minimum tick values (i.e., rounded
 qscale.setScaleOption(Scale.ZERO | Scale.TICKS);
 
 
+[#_parameter]
 == Parameter
 value:: `Scale.RAW` (no modification) +
 `Scale.NO_NULL` (remove NULL-data gaps in scale) +
@@ -29,6 +30,7 @@ value:: `Scale.RAW` (no modification) +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

@@ -14,6 +14,7 @@ Sets the aggregation formula for one of the measures specified by xref:dashboard
 image::commonscript:bindingInfoSetFormula.png[alt="crosstab editor showing Aggregate method setting for a measure"]
 
 
+[#_parameters]
 == Parameters
 measure1::			String: Name of a measure to aggregate
 formula::			A xref:commonscript:StyleConstant.adoc[] object.  See xref:commonscript:StyleConstantSummarizationFormula.adoc[].
@@ -27,6 +28,7 @@ measure2::			String: Name of the secondary measure for bivariate aggregation for
 
 
 
+[#_example]
 == Example
 
 . Create a new Dashboard based on the ‘Sales Explore’ Data Worksheet.

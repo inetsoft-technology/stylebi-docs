@@ -10,9 +10,11 @@ endif::ai[]
 
 Specifies a fixed size for the axis area in pixels. For a vertical axis, this sets the width; for a horizontal axis, this sets the height. The corresponding getter function is `getAxisSize()`.
 
+[#_parameter]
 == Parameter
 value:: Fixed size of the axis area in pixels
 
+[#_example]
 == Example
 
 .Chart Component Script

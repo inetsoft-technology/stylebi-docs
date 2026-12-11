@@ -11,6 +11,7 @@ There are several ways to bind data to a Chart using script. The following secti
 
 TIP: It is not necessary to use script to do this.  In fact, the easiest way to bind data to a Chart is to use the Chart Editor (see xref:dashboard:AddAChart.adoc[]). After you have bound data to the Chart using the Chart Editor, you can proceed to modify the chart using script operations as described in xref:chartAPI:ModifyChartElement.adoc[].
 
+[#_bind_data_in_component_level_script]
 == Bind Data in Component-Level Script
 
 To bind data to a Chart from an arbitrary query or Data Worksheet in element-level script, use the xref:commonscript:runQuery.adoc[] function and assign the result to the Chart's xref:chartAPI:Dataset.adoc[] property.
@@ -39,6 +40,7 @@ graph.addElement(elem);
 If the data block name contains spaces, use the syntax `viewsheet['data block name']`. See xref:dashboardscript:AccessDataSourceData.adoc[] for more information about accessing Data Worksheet data in Dashboard script.
 
 
+[#_bind_data_from_array]
 == Bind Data from Array
 
 You can define a Chart dataset entirely in *component-level* script by setting a JavaScript array as the xref:chartAPI:Dataset.adoc[] property.
@@ -50,6 +52,7 @@ graph.addElement(elem);
 
 You can see an example of this approach in xref:chartAPI:ChangeChartScaling.adoc[].
 
+[#_bind_data_in_dashboard_level_script]
 == Bind Data in Dashboard-Level Script
 
 You can  bind the Chart to one of the data blocks available to the Dashboard by using the Chart's xref:dashboardscript:ChartQuery.adoc[] property (for example, in *onRefresh* script).

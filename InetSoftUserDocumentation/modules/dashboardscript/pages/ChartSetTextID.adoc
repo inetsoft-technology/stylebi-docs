@@ -13,6 +13,7 @@ xref:dashboard:LocalizeDashboard.adoc[] for more information on localization.
 
 Assigns the specified `textID` to the specified chart `title`.  The corresponding “getter” function is xref:ChartGetTextID.adoc[].
 
+[#_parameter]
 == Parameter
 title::			One of the following strings:
 +
@@ -27,6 +28,7 @@ textID::			String identifier to be mapped in the _SreeBundle_ localization file
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.setTextID("X Axis Title","XTitleID");

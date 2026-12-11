@@ -12,6 +12,7 @@ Replaces an instance of `rep_string` within `old_string` using replacement text 
 
 This function replaces specific *text* within `old_string`. Use xref:CALC_replace.adoc[] to replace text that occurs at a specific *location* in `old_string`.
 
+[#_parameters]
 == Parameters
 old_string::			A string containing one or more instances of `rep_string`
 rep_string::			The string to replace within `old_string`
@@ -19,6 +20,7 @@ new_string::			String containing replacement text
 instance_num::			Occurrence of `rep_string` instance to replace
 
 
+[#_example]
 == Example
 Replace the second instance of “/” in string “asd/pqr/xyz” with “-”.
 

@@ -10,11 +10,13 @@ endif::ai[]
 
 Calculates the point at which the best-fit regression line for the values in `array_x` and `array_y` intersects the y-axis. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array_y::				Array of y values
 array_x::	Array of x values
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

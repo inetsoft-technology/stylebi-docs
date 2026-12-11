@@ -12,6 +12,7 @@ Returns the total number of working days between `start_date` and `end_date`. If
 
 
 
+[#_parameters]
 == Parameters
 start_date::			Date object: date on which to begin counting
 end_date::			Date object: date on which to end counting
@@ -22,6 +23,7 @@ holiday_array::			Optional array of dates to *exclude* from working day count
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

@@ -10,9 +10,11 @@ endif::ai[]
 
 Sets the legend border's line style. Set the property to `Chart.NONE` to hide the legend border.
 
+[#_type]
 == Type
 A  xref:commonscript:StyleConstantLineStyle.adoc[] constant
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.legendBorderColor = [255,0,0];

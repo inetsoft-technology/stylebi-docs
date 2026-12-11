@@ -12,6 +12,7 @@ The following sections explain how to define  a Variable and use it within a Con
 
 TIP: Variables defined in a Data Worksheet are automatically available as parameters in any Dashboard that uses the Worksheet. You can read or write them in Dashboard script using the xref:dashboardscript:parameter.adoc[] property (e.g., `parameter.variableName`). You can also control their values using Dashboard Form components. See xref:dashboard:DynamicallySetProperties.adoc[] for details.
 
+[#_define_a_variable]
 == Define a Variable
 To create a new Variable, follow these steps:
 

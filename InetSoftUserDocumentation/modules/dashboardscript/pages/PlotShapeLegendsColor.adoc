@@ -14,9 +14,11 @@ Sets the label color within a shape-key legend on charts that have *multiple* sh
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.shapeLegends['Sum(Product:Quantity Purchased)'].color = 'red';

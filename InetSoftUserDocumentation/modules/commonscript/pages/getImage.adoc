@@ -16,6 +16,7 @@ Loads an image from a Java resource, URL, or database BLOB (binary large object)
 
 To retrieve a BLOB from a database, first create a Data Worksheet with a column bound to the image data field. Then use `getImage()` to reference the desired data block cell, as shown in the example below.
 
+[#_parameters]
 == Parameters
 string::			One of the following:
 +
@@ -24,6 +25,7 @@ string::			One of the following:
 * ascii hex/ascii85 encoded gif/jpeg image data
 * data block cell containing BLOB data 			(ascii hex/ascii85 gif/jpeg image data)
 
+[#_examples]
 == Examples
 [source,javascript]
 ----

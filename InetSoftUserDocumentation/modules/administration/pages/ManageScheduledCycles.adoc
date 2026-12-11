@@ -20,21 +20,26 @@ include::partial$adminConsoleOptionalParams.adoc[]
 == List Cycles
 The `list-cycles` action returns a list of all cycles. {connectRepositoryNote}
 
+[#_parameter]
 === Parameter
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example]
 === Example
  :sch list-cycles --organizationid organization0
 
 
+[#_create_a_new_cycle]
 == Create a New Cycle
 The `add-cycle` action creates a new cycle. {connectRepositoryNote}
 
+[#_parameter_2]
 === Parameter
 name:: The name of the cycle to create.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 conditions:: The name of a variable containing a Groovy List of https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/schedule/ScheduleCondition.html[inetsoft.enterprise.web.api.schedule.ScheduleCondition] instances. The `ScheduleCondition` structure can be generated using the DSL. (See xref:GroovyDSLScriptingFramework.adoc[] for more information.)
 
+[#_example_2]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Schedule
@@ -66,13 +71,16 @@ cycle1 = Schedule.cycle {
 
 
 
+[#_get_information_about_cycle]
 == Get Information About Cycle
 The `get-cycle` action returns information about an existing  cycle. {connectRepositoryNote}
 
+[#_parameter_3]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_3]
 === Example
 [source,groovy]
 :sch get-cycle Cycle1 --organizationid organization0
@@ -80,15 +88,18 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_modify_cycle_properties]
 == Modify Cycle Properties
 The `update-cycle` action allows you to modify the properties of an existing  cycle. {connectRepositoryNote}
 
+[#_parameter_4]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 task:: The name of a variable that contains an https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/schedule/DataCycle.html[inetsoft.enterprise.web.api.schedule.DataCycle] instance. The `Cycle` structure can be created using the DSL. (See xref:GroovyDSLScriptingFramework.adoc[] for more information.)
 
 
+[#_example_4]
 === Example
 .Rename  “test”  to “test123” and enable notification.
 [source,groovy]
@@ -112,13 +123,16 @@ cycle1 = Schedule.cycle {
 
 
 
+[#_remove_cycle]
 == Remove Cycle
 The `remove-cycle` action deletes an existing cycle. {connectRepositoryNote}
 
+[#_parameter_5]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_5]
 === Example
 [source,groovy]
 :sch remove-cycle test --organizationid organization0
@@ -129,13 +143,16 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_list_cycle_conditions]
 == List Cycle Conditions
 The  `list-cycle-conditions` action returns the conditions assigned for a cycle. {connectRepositoryNote}
 
+[#_parameter_6]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_6]
 === Example
 [source,groovy]
 :sch list-cycle-conditions test --organizationid organization0
@@ -143,14 +160,17 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_add_new_condition_to_cycle]
 == Add New Condition to Cycle
 The `add-cycle-condition` action applies a new condition to a cycle. {connectRepositoryNote}
 
+[#_parameter_7]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 condition:: The name of a variable that contains an https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/schedule/ScheduleCondition.html[inetsoft.enterprise.web.api.schedule.ScheduleCondition] object that defines the condition to be added. The `ScheduleCondition` structure can be created using the DSL. (See xref:GroovyDSLScriptingFramework.adoc[] for more information.)
 
+[#_example_7]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Schedule
@@ -169,14 +189,17 @@ condition1 = Schedule.timeCondition {
 
 
 
+[#_get_information_about_cycle_condition]
 == Get Information About Cycle Condition
 The `get-cycle-condition` action returns information about the   condition for a chained cycle. {connectRepositoryNote}
 
+[#_parameter_8]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 index:: The zero-based index of the condition.
 
+[#_example_8]
 === Example
 [source,groovy]
 :sch get-cycle-condition test 0 --organizationid organization0
@@ -184,15 +207,18 @@ index:: The zero-based index of the condition.
 
 
 
+[#_modify_cycle_condition]
 == Modify Cycle Condition
 The `update-cycle-condition` action allows you to modify an existing condition of a chained cycle.  {connectRepositoryNote}
 
+[#_parameter_9]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 index:: The zero-based index of the condition.
 condition:: The name of a variable that contains an https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/schedule/ScheduleCondition.html[inetsoft.enterprise.web.api.schedule.ScheduleCondition] object that defines the updated condition properties. The `CycleCondition` structure can be created using the DSL. (See xref:GroovyDSLScriptingFramework.adoc[] for more information.)
 
+[#_example_9]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Schedule
@@ -210,14 +236,17 @@ condition1 = Schedule.timeCondition {
 
 
 
+[#_remove_cycle_condition]
 == Remove  Cycle Condition
 The `remove-cycle-condition` action removes an existing condition from a chained cycle. {connectRepositoryNote}
 
+[#_parameter_10]
 === Parameter
 name:: The name of the cycle.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 index:: The zero-based index of the condition.
 
+[#_example_10]
 === Example
 [source,groovy]
 :sch remove-cycle-condition test 0 --organizationid organization0

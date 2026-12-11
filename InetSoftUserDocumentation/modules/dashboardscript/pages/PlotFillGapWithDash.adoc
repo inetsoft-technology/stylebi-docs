@@ -11,11 +11,13 @@ endif::ai[]
 When you designate a dimension as a “time series” (see xref:ChartBindingInfoSetTimeSeries.adoc[]) and set xref:PlotFillTimeGap.adoc[]  to `true`,  `fillGapWithDash` will  linearly interpolate missing data using a *dashed line*.
 
 
+[#_type]
 == Type
 Boolean:: `true`: Display dashed line +
 `false`: Hide dashed line
 
 
+[#_example]
 == Example
 The following example displays a time-series which is missing data for the month of August  2024. To create this time-series, bind a chart to the '`Sales Explore`' Data Worksheet.
 

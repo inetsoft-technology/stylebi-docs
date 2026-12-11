@@ -20,6 +20,7 @@ Specifies whether the Image displays a tooltip or not.
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: display tooltip (default) +
 `false`: hide tooltip
@@ -31,6 +32,7 @@ Boolean:: `true`: display tooltip (default) +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.tooltipVisible = false; // hide tooltip

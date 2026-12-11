@@ -10,6 +10,7 @@ endif::ai[]
 
 The `createBulletGraph()` function generates a bullet graph to display a specified measure along with a target and multiple value ranges. (All parameters are optional. To omit any parameter setting, pass `null` as the value.)
 
+[#_parameters]
 == Parameters
 measure::			Name of column to provide the measure values
 ranges::			Array of column names to provide range values,			displayed as shaded regions
@@ -30,6 +31,7 @@ opts::			String containing additional options:
 
 
 
+[#_example]
 == Example
 
 Consider the Data Worksheet data block ‘Query1’ shown below. (This data block is a mirror of the ‘All Sales’ data block, with expression columns for ‘Target’, ‘range1’, ‘range2’, and ‘range3’, grouping on the ‘Employee’ and ‘Company’ fields, ‘Sum’ aggregation on the ‘Total’ field, and ‘Max’ aggregation on the expression columns.)

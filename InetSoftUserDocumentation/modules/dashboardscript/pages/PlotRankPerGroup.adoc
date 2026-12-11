@@ -16,10 +16,12 @@ For example, if the chart ‘X’ dimension is ‘Product Category’ and the �
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: filter relative to the parent group +
 `false`: do not filter relative to the parent group
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.rankPerGroup = true;

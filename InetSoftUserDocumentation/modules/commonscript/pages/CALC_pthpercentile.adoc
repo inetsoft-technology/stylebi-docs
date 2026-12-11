@@ -10,12 +10,14 @@ endif::ai[]
 
 Returns the  value below which _p_ percent of the values in the array fall. A value of _p_=50 returns the median value, equivalent to xref:CALC_median.adoc[].  This CALC function returns the same result as Excel’s PERCENTILE.EXC function.
 
+[#_parameters]
 == Parameters
 array::				Array of values
 p::	Percentile value, in range [0,100]
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

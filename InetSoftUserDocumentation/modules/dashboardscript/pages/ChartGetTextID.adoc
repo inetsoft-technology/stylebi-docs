@@ -13,6 +13,7 @@ xref:dashboard:LocalizeDashboard.adoc[] for more information on localization.
 
 Returns the *Text ID* assigned to the specified chart axis title. See xref:ChartSetTextID.adoc[] to assign a Text ID using script.
 
+[#_parameter]
 == Parameter
 title::			One of the following strings:
 +
@@ -28,6 +29,7 @@ title::			One of the following strings:
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.getTextID("X Axis Title");

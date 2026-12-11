@@ -13,9 +13,11 @@ include::dashboardscript:partial$readOnly.adoc[]
 
 Returns the name of the query field that is currently assigned to the 'Color' binding (xref:chartAPI:ColorFrame.adoc[]) at runtime. This property is read-only.  Use xref:ChartBindingInfoSetColorField.adoc[] to set the '`Color`' binding in script.
 
+[#_type]
 == Type
 String
 
+[#_example]
 == Example
 [source,javascript]
 if (Chart1.colorField == 'State') {

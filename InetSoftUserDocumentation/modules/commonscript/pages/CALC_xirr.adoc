@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *internal rate of return* for a schedule of cash flows that is not necessarily periodic, based on 365-day year. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 values::			Array of numbers representing a series of payments. Must contain at least one positive value and one negative value. Typically, for an investment, the first value is the (negative) amount of the investment, and subsequent values are (positive) payments.
 dates::			Array of dates on which payments are made. The  array can list the payment dates in any order so long as the *first item* is the *earliest date* in the series.
@@ -21,6 +22,7 @@ guess::			Optional “guess” for the rate.
 
 
 
+[#_example]
 == Example
 Rate of return for a $10,000 investment made on January 1, 2008, where the following subsequent payment are made:
 

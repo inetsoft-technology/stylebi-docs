@@ -11,33 +11,41 @@ include::ROOT:partial$enterpriseOnly.adoc[]
 Manage data sources in script by using the `:datasource` or equivalent `:ds` command.
 include::partial$runCommand.adoc[]
 
+[#_list_available_data_sources]
 == List Available Data Sources
 The `list` action lists the available data sources. {connectRepositoryNote}
 
+[#_example]
 === Example
  :datasource list
 
+[#_get_data_source_information]
 == Get Data Source Information
 The `get` action provides information about a particular data source. {connectRepositoryNote}
 
+[#_parameter]
 === Parameter
 name:: The name of the data source.
 
 
+[#_example_2]
 === Example
 
  :datasource get Examples/Orders
  :datasource get 'Examples/Stock History'
 
 
+[#_modify_data_source_properties]
 == Modify Data Source Properties
 The `update` action allows you to edit the definition of a data source. {connectRepositoryNote}
 
+[#_parameter_2]
 === Parameter
 name:: The name of the data source.
 properties:: The name of a variable containing the task definition structure. The `inetsoft.shell.dsl.DataSource` DSL facilitates task definition. There are five supported data source types: `jdbc`, `soap`, `tabular`, `text`, and `xml`. The DSL properties are the same as the corresponding data structures in the https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/datasource/package-summary.html[API documentation].
 
 
+[#_example_3]
 === Example
 Move an existing data source named “Examples/Test” to “Test Data Source” and change the property values to those in the closure passed to `jdbc`.
 
@@ -57,12 +65,15 @@ ds = DataSource.jdbc {
 
 
 
+[#_remove_a_data_source]
 == Remove a Data Source
 The `delete` action removes the specified data source. {connectRepositoryNote}
 
+[#_parameter_3]
 === Parameter
 name:: The name of the data source.
 
 
+[#_example_4]
 === Example
  :datasource delete Examples/Orders

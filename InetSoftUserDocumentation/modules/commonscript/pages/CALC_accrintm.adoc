@@ -14,6 +14,7 @@ Returns the *accrued interest* for a security that pays interest at *maturity*. 
 
 
 
+[#_parameters]
 == Parameters
 issue::			Date object: The security’s issue date
 maturity::			Date object: The security’s maturity date
@@ -28,6 +29,7 @@ include::partial$basisTable.adoc[]
 
 
 
+[#_example]
 == Example
 Interest accrued for a $1000 par value security with a 10% annual rate, issue date of April 1, 2008, maturity date of June 15, 2008, using an Actual/365 counting method.
 [source,javascript]

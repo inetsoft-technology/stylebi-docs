@@ -19,6 +19,7 @@ image::Figure 32.png[alt="select Schedule Settings tab in Enterprise Manager"]
 The following sections explain the settings available for scheduled tasks.
 
 
+[#_scheduler_properties]
 == Scheduler Properties
 
 Maximum Concurrent Threads::	Set the maximum number of threads that can be executed concurrently.
@@ -86,6 +87,7 @@ image::Scheduler Classpath 3.png[alt="Edit Classpath dialog box for full path ed
 +
 Make the desired edits and press btn:[OK]. Press btn:[OK] again to exit the ‘Schedule Classpath ‘ dialog box.
 
+[#_set_task_notifications]
 == Set Task Notifications
 To configure notifications for Scheduler status, scroll down to the ‘Notification’ panel. This allows the server to send a one-time message if a Scheduled task or the Scheduler application stops abnormally. A ‘Mail Host’ and ‘From Email Address’ must be specified on the ‘Mail Configuration’ page (see xref:ConfigureServerEmail.adoc[]).
 
@@ -99,6 +101,7 @@ Notify on Scheduler Down:: Send a notification if the Scheduler application stop
 Subject:: Subject line of the email.
 Message:: Body of the email.
 
+[#_define_time_ranges]
 == Define Time Ranges
 
 include::ROOT:partial$siteAdminOnly.adoc[]
@@ -129,6 +132,7 @@ TIP: To specify in general which users, groups, and roles have access to the tim
 
 To edit a time range, click on the range’s name in the list.
 
+[#_restrict_server_save_paths]
 == Restrict Server Save Paths
 To restrict the server paths on which a scheduled task can save files, follow the steps below:
 
@@ -155,6 +159,7 @@ To edit a server path, click on the path label in the list. Scheduled save actio
 
 
 
+[#_execute_custom_scheduler_code]
 == Execute Custom Scheduler Code
 To execute custom code before or after a scheduled task executes, implement the https://www.inetsoft.com/docs/stylebi/apidoc/index.html?inetsoft/sree/schedule/TaskListener.html[inetsoft.sree.schedule.TaskListener] interface. There are two methods in the interface.
 

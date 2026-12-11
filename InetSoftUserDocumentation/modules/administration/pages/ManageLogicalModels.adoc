@@ -13,10 +13,12 @@ Manage logical models in script by using the `:logicalmodel` or equivalent `:lm`
 include::partial$adminConsoleOptionalParams.adoc[]
 
 
+[#_list_model_attributes]
 == List Model Attributes
 The `list-columns` action lists the attributes of a model. {connectRepositoryNote}
 
 
+[#_parameters]
 === Parameters
 datasource:: Data source for which to list views
 
@@ -30,6 +32,7 @@ connection::  Connection for multi-tenant environment.  (See xref:EnableMultiTen
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples]
 === Examples
 [source,groovy]
 ----
@@ -41,9 +44,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 ----
 
 
+[#_list_available_logical_models]
 == List Available Logical Models
 The `list-models` action lists the available logical models. {connectRepositoryNote}
 
+[#_parameters_2]
 === Parameters
 datasource:: Data source for which to list logical model (optional)
 
@@ -54,6 +59,7 @@ logicalmodel:: Logical model to list (optional)
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_examples_2]
 === Examples
 [source,groovy]
 ----
@@ -80,9 +86,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 ----
 
 
+[#_get_logical_model]
 == Get Logical Model
 The `get-model` action returns a handle to the  logical model. {connectRepositoryNote}
 
+[#_parameters_3]
 === Parameters
 
 datasource:: The datasource name for logical model
@@ -95,6 +103,7 @@ parentmodel:: Base logical model for an extended model.  (See xref:user:ExtendLo
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_3]
 === Examples
 [source,groovy]
 ----
@@ -108,9 +117,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_create_logical_model]
 == Create Logical Model
 The `create-model` action creates a  physical view. {connectRepositoryNote}
 
+[#_parameters_4]
 === Parameters
 
 datasource:: Data source on which new logical model should be defined
@@ -127,6 +138,7 @@ description:: Description for logical model (optional)
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_4]
 === Examples
 [source,groovy]
 ----
@@ -151,9 +163,11 @@ model= new LogicalModelBuilder().with {
 
 
 
+[#_rename_logical_model]
 == Rename Logical Model
 The `rename-model` action renames a  logical model. {connectRepositoryNote}
 
+[#_parameters_5]
 === Parameters
 datasource:: Data source on which logical model is defined
 
@@ -166,6 +180,7 @@ description:: Description for logical mmodel (optional)
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_5]
 === Examples
 [source,groovy]
 ----
@@ -178,9 +193,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 ----
 
+[#_update_logical_model]
 == Update Logical Model
 The `update-model` action changes properties the logical model. {connectRepositoryNote}
 
+[#_parameters_6]
 === Parameters
 
 datasource:: Data source on which logical model is defined
@@ -196,6 +213,7 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_examples_6]
 === Examples
 [source,groovy]
 ----
@@ -216,9 +234,11 @@ model = new LogicalModelBuilder().with {
 
 
 
+[#_remove_logical_model]
 == Remove Logical Model
 The `remove-model` action deletes a  physical view. {connectRepositoryNote}
 
+[#_parameters_7]
 === Parameters
 
 
@@ -232,6 +252,7 @@ parentModel:: Name of base physical view for extended physical view. (optional)
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_7]
 === Examples
 [source,groovy]
 ----

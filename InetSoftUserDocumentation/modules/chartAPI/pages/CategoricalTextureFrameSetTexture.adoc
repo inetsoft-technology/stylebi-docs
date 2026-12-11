@@ -16,6 +16,7 @@ endif::ai[]
 
 Assigns a texture to the specified value.  The corresponding “getter” function is `getTexture(val)`. You can also set this using the `bindingInfo.textureFrame.setTexture`  property syntax in *onRefresh* script. See xref:#Example2[] below.
 
+[#_parameter]
 == Parameter
 val::			a data value
 shape::
@@ -25,6 +26,7 @@ include::commonscript:partial$gTexture.adoc[]
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

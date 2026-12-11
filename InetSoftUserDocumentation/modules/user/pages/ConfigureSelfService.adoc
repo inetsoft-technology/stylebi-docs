@@ -10,6 +10,7 @@ The following sections explain how you can configure self-service features to en
 
 
 
+[#_security]
 == Security
 
 To allow users to take advantage of dashboard features, you must configure certain security settings to provide the appropriate level of access. (See xref:administration:ConfigureSecurity.adoc[] for general information about security features.)
@@ -18,6 +19,7 @@ Read/Write Permission:: Provide read and write access to *repository locations* 
 
 Action Permission:: Provide access to the relevant self-service *actions*, such as ‘Portal Tabs’, ‘Visual Composer (Dashboard)’, and ‘My Dashboards’. See xref:administration:SetSecurityActions.adoc[] for instructions on how to do this.
 
+[#_dashboard_settings]
 == Dashboard Settings
 
 There are some settings that you may want to adjust to facilitate end-user self-service for individual dashboards.

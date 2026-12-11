@@ -10,6 +10,7 @@ endif::ai[]
 
 Adds hyperlinks to a chart dataset. Use `setParameterField` to specify values to pass as parameters in the link and `setTargetFrame` to specify the link’s target frame. See the example below.
 
+[#_parameter]
 == Parameter
 col::			dataset index, first dataset is `1`
 hyperlink:: String, Array, or {InetSoftReportHyperlink}. For Array  syntax:
@@ -20,6 +21,7 @@ hyperlink:: String, Array, or {InetSoftReportHyperlink}. For Array  syntax:
 * The third argument is `REPORT_LINK`,  `WEB_LINK` (default), or `MESSAGE_LINK` to transmit a message in the hyperlink
 * The last argument is the target frame
 
+[#_example_1]
 == Example 1
 [source,javascript]
 var link = new inetsoft.report.Hyperlink("www.google.com", inetsoft.report.Hyperlink.WEB_LINK);
@@ -29,6 +31,7 @@ setHyperlink(1, link);
 
 Alternatively, you can pass all of this information within a single array as the second argument to the function. See the example below. The Boolean item in the array indicates whether the hyperlink targets a  Dashboard (`true`) or a website (`false`).
 
+[#_example_2]
 == Example 2
 [source,javascript]
 setHyperlink(1, ["dashboard1", [["param1", "value1"], ["param2", "value2"],...]], true, "_blank")

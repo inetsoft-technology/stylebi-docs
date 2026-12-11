@@ -16,6 +16,7 @@ Specifies the value fill color for donut-style and bullet-style Gauges. Note: Th
 
 
 
+[#_type]
 == Type
 Color in any of the following formats:
 
@@ -25,6 +26,7 @@ include::partial$colorSyntax.adoc[]
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Gauge1.valueFillColor = "red";

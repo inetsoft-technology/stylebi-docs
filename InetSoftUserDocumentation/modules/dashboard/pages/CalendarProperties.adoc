@@ -18,10 +18,12 @@ endif::ai[]
 
 The ‘Calendar Properties’ dialog box provides *General*, *Data*,  *Advanced*, and *Script* tabs. The next sections discuss the component-specific properties available under these tabs.
 
+[#_general_tab]
 == General Tab
 The *General* tab in the ‘Calendar Properties’ dialog box provides only the common general properties.  See xref:CommonProperties.adoc[].
 
 
+[#_data_tab]
 == Data Tab
 The *Data* tab in the ‘Calendar Properties’ dialog box allows you to choose the date field on which Calendar selections operate. Only columns with date formatting are displayed.
 
@@ -29,6 +31,7 @@ image::Calendar Properties Data Tab.png[alt="calendar properties data tab with d
 
 Compatible Tables:: Lists data blocks with columns compatible for multi-block filtering. To configure this component to filter multiple data blocks simultaneously, see xref:AddFilterComponents.adoc#FilterMultipleDataBlocks[Filter Multiple Data Blocks].
 
+[#_advanced_tab]
 == Advanced Tab
 
 The *Advanced* tab in the ‘Calendar Properties’ dialog box provides the following Calendar-specific properties.
@@ -54,5 +57,6 @@ Min:: Specifies the earliest date that can be selected on the Calendar.
 Max:: Specifies the latest date that can be selected on the Calendar.
 Submit on Change:: When enabled (default), submits the selected value immediately upon selection. Otherwise, a separate ‘Submit’ button is required.
 
+[#_script_tab]
 == Script Tab
 {commonScript}

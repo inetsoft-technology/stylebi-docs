@@ -16,6 +16,7 @@ For a fiscal calendar defined by an arbitrary start date, returns the fiscal wee
 
 
 
+[#_parameters]
 == Parameters
 date:: 			Date object to be converted to fiscal week.
 startMonth:: 			Integer specifying the starting month of the fiscal calendar.
@@ -24,6 +25,7 @@ timeZone::			Time zone for fiscal year start date, a valid time zone identifier 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

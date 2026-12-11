@@ -19,6 +19,7 @@ Specifies that the value currently selected on the Slider is numerically display
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: display currently selected value +
 `false`: hide currently selected value
@@ -28,6 +29,7 @@ Boolean::	`true`: display currently selected value +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Slider1.currentVisible = false;

@@ -14,6 +14,7 @@ xref:thisViewsheetSetActionVisible.adoc[] to show or hide Dashboard toolbar butt
 
 Sets the visibility/accessibility of end-user Calendar features. To disable a feature, set the value to `false`.
 
+[#_parameters]
 == Parameters
 name::			name of toolbar button (String):
 +
@@ -30,6 +31,7 @@ Boolean::	`false`: hide the specified function +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.setActionVisible("Switch To Year View", false);

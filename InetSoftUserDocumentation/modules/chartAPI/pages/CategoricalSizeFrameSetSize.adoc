@@ -16,6 +16,7 @@ endif::ai[]
 
 Assigns a size to the specified value.  The corresponding “getter” function is `getSize(val)`. You can also set this using the `bindingInfo.sizeFrame.setSize`  property syntax in *onRefresh* script. See xref:#Example2[] below.
 
+[#_parameter]
 == Parameter
 val::			a data value
 size::			size at which to represent data value
@@ -23,6 +24,7 @@ size::			size at which to represent data value
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

@@ -18,12 +18,14 @@ Determines whether Dashboard users can add new selection fields  to the Selectio
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: allow users to add new selections +
 `false`: prevent users from adding selections
 
 
 
+[#_example]
 == Example
 [source,javascript]
 CurrentSelection1.adhocEnabled = false;

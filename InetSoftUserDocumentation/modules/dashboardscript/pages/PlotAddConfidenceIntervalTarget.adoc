@@ -14,6 +14,7 @@ Draws a set of horizontal or vertical confidence intervals on the chart. See xre
 
 include::ROOT:partial$targetLinesGraphForm.adoc[]
 
+[#_parameter]
 == Parameter
 measure::			Name of measure on which to draw confidence intervals
 colors::			Color (see xref:PlotValueColor.adoc[]) or array of colors to fill area of confidence intervals
@@ -35,6 +36,7 @@ labelFont::				The font description (e.g., `'Lucida Sans Unicode-BOLD-14'`) to a
 labelColor::				The color (see xref:PlotValueColor.adoc[]) to apply to all line labels
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

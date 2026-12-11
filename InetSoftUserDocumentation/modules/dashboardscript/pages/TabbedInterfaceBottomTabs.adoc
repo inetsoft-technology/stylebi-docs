@@ -17,11 +17,13 @@ endif::ai[]
 
 When `true`, displays the tabs at the bottom of the Tabbed Interface component. When `false` (default), tabs are displayed at the top.
 
+[#_type]
 == Type
 Boolean:: `true`: tabs appear at the bottom +
 `false`: tabs appear at the top (default)
 
 
+[#_example]
 == Example
 [source,javascript]
 Tab1.bottomTabs = true;

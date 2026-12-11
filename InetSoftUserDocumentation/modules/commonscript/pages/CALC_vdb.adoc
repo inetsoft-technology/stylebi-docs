@@ -12,6 +12,7 @@ endif::ai[]
 Returns the depreciation of an asset over an arbitrary period using the *variable-declining balance* method. The rate of depreciation for a given year is `factor/life`.
  {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 cost::			Initial cost of the asset
 salvage::			Salvage value at end of asset life
@@ -27,6 +28,7 @@ no_switch::			`true`: always use variable-declining balance calculation +
 
 
 
+[#_example]
 == Example
 Depreciation over the first 5 years (period 0 to period 5) for an asset purchased at $2400, with salvage value of $300 after 10 years, and depreciation factor of 1.5.
 

@@ -15,6 +15,7 @@ xref:thisViewsheetIsActionVisible.adoc[] to return Dashboard toolbar button visi
 
 Returns the visibility/accessibility of the specified end-user Chart feature.
 
+[#_parameters]
 == Parameters
 name::			name of chart function (String):
 +
@@ -68,6 +69,7 @@ name::			name of chart function (String):
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Chart1.isActionVisible('Edit')==true) {

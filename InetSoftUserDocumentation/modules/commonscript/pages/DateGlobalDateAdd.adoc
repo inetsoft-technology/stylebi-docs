@@ -10,6 +10,7 @@ endif::ai[]
 
 Returns a new date that is created by adding the specified amount of time to the specified interval of the given date.
 
+[#_parameters]
 == Parameters
 interval:: 			The date interval to be modified, one of the options below:
 +
@@ -34,6 +35,7 @@ date:: 			The date to be modified
 
 
 
+[#_examples]
 == Examples
 [source,javascript]
 ----

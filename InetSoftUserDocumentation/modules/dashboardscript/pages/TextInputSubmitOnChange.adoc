@@ -27,6 +27,7 @@ Specifies that user selections should be submitted immediately to the server and
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: submit user selections immediately (default) +
 `false`: submit user selections on demand
@@ -36,6 +37,7 @@ Boolean::	`true`: submit user selections immediately (default) +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 TextInput1.submitOnChange = false;

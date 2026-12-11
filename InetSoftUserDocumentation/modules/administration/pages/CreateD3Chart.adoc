@@ -12,6 +12,7 @@ This page explains how to incorporate a https://d3js.org/[D3.js] chart in a Dash
 
 There are two steps to incorporating a D3.js chart in a Dashboard.
 
+[#_step_1_create_html_page_with_d3_js_chart]
 == Step 1: Create  HTML page with  D3.js chart
 Create an HTML page with the D3.js chart and place it into the  *web-assets* folder in internal storage. Create the folder if it does not yet exist.  (See xref:Storage.adoc#ManageStoredAssets[Manage Stored Assets] for information about uploading assets to server storage.) The HTML should be similar to that below:
 
@@ -43,6 +44,7 @@ Create an HTML page with the D3.js chart and place it into the  *web-assets* fol
 <2> Your D3.js code should be inserted in the `loadData()` function.
 <3> The first parameter of `d3.inetsoft()` function is the ‘Name’ of the *data table* in the Dashboard. See Step 2 below for more information about the data table.
 
+[#_step_2_create_dashboard_with_data_table_and_embedded_html]
 == Step 2: Create  Dashboard with  Data Table and Embedded HTML
 Follow the steps below to create the Dashboard that will host the D3.js chart:
 

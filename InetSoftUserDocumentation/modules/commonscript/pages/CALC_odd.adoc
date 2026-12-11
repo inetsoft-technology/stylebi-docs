@@ -11,9 +11,11 @@ endif::ai[]
 
 Rounds a number away from 0 to the nearest *odd* integer. Positive values are rounded up, negative values are rounded down. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 number::			A number to round
 
+[#_example]
 == Example
 [source,javascript]
 ----

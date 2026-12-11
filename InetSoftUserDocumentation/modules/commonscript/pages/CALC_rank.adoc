@@ -11,6 +11,7 @@ endif::ai[]
 Returns the rank of `number` within the values in `array`. The rank is the position of the value in the list after sorting in ascending or descending order. {CALCExcelFunctionPage}
 
 
+[#_parameters]
 == Parameters
 number::			The value for which to find rank. This value must occur within `array`.
 array::			Array of real values. Non-numeric values are ignored.
@@ -22,6 +23,7 @@ order::		`1`: Find rank in ascending-sorted array +
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

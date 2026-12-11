@@ -15,11 +15,13 @@ xref:dashboard:CalendarProperties.adoc[] for more information on user selection 
 Specifies a collapsible style for the calendar.
 
 
+[#_type]
 == Type
 Boolean::	`true`: collapse calendar when not in use +
 `false`: do not collapse calendar (default)
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.dropdown = true;

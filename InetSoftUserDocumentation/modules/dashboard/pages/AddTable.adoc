@@ -21,6 +21,7 @@ video::359874333#chapter=16573231[vimeo,640,400]
 The following sections explain how to add and configure a regular Table, which allows you to display tabular data in raw (unaggregated) form.
 
 
+[#_add_a_table_component]
 == Add a Table Component
 . If necessary, create a new Dashboard.
 include::ROOT:partial$CreateNewDashboardNote.adoc[]
@@ -71,6 +72,7 @@ image::formatTab.png[alt="select Format tab at bottom of left panel"]
 == Configure Table Appearance
 The following sections explain how  format a Table.
 
+[#_style_a_table]
 === Style a Table
 
 To apply a global Table Style, right-click the table and select ‘Properties’ from the context menu. {rightClickOptions} This opens the ‘Table Properties’ panel. In the ‘Table Styles’ region of the *General* tab, select a table style. Press btn:[OK].
@@ -79,6 +81,7 @@ image::viewsheetExp4.png[alt="select a table style in table properties panel"]
 
 This applies a global style to the table, including fonts, background colors, foreground colors, and borders.
 
+[#_resize_a_table]
 === Resize a Table
 
 To resize a Table, click the table to select it. Drag the bottom border of the table to display more rows. Drag the right border to display more columns.
@@ -103,6 +106,7 @@ To hide the Table's *header row* entirely, right-click a header cell, select ‘
 To hide a table *column* entirely, use the Table Editor as described above. To display all  columns, right-click the Table and select ‘Show Columns’ from the context menu.
 ====
 
+[#_align_header_and_data_cells]
 === Align  Header and Data Cells
 To align a column header, click the column header to select it (hold the {buttonCtrl} or {buttonShift} key and click to select multiple columns). Then press the desired alignment button in the *Format* panel to align the header text.
 
@@ -110,11 +114,13 @@ image::viewsheetExp8.png[alt="press alignment button to align column header"]
 
 To align the data values in a column, select any cell in the column, and  choose select the desired alignment option in the *Format* panel.
 
+[#_format_a_column_as_currency]
 === Format a Column as Currency
 To format a column’s data as currency, select any cell in the column and choose the ‘Currency’ option from the ‘Format’ menu in the *Format* panel. Press the {buttonApply}.  See xref:DataFormat.adoc[] for more details about formatting.
 
 image::viewsheetExp9.png[alt="choose Currency option from Format menu"]
 
+[#_format_a_column_as_date]
 === Format a Column as Date
 To format a column’s data as a date, select any cell in the column and choose the ‘Date’ option from the ‘Format’ menu in the *Format* panel.
 
@@ -122,12 +128,14 @@ image::viewsheetExp11.png[alt="choose Date option from Format menu"]
 
 Select a date code from the menu or select ‘Custom’ and enter your own. (For example, the code `MM/dd/yyyy` indicates that dates should be displayed with a two-digit month, two-digit day, and four-digit year.) Press the {buttonApply}. See xref:DataFormat.adoc[] for more details about formatting.
 
+[#_format_a_column_as_number]
 === Format a column as Number
 To format a column’s data as a number, select any cell in the column and choose the ‘Number’ option from the ‘Format’ menu in the *Format* panel.
 
 
 Select a number code from the menu or select ‘Custom’ and enter your own. (For example, the code `\#,##0.00` indicates that numbers in the column should have a comma every three places to the left of the decimal, and two digits to the right of the decimal.) Press the {buttonApply}. See xref:DataFormat.adoc[] for more details about formatting.
 
+[#_change_the_order_of_columns]
 === Change the Order of Columns
 To change the order of the columns, click and drag on a column header and drop the column into the desired position. A green highlight indicates the drop position.
 

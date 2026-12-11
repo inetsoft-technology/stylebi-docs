@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies the static line style for graphical elements in element script . If the data in the column assigned to the inherited xref:VisualFrameSetField.adoc[] property are `GLine` objects, these data values are used instead of the `setLine()` value. You can also set this using the `bindingInfo.lineFrame.line`  property syntax in *onRefresh* script . See xref:#Example2[] below.  The corresponding “getter” function is `getLine()`.
 
+[#_parameter]
 == Parameter
 value::			A xref:GLine.adoc[] constant or `Chart.NONE` for empty border:
 +
@@ -24,6 +25,7 @@ include::partial$gLineConstants.adoc[]
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

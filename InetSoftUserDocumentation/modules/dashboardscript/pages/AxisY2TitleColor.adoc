@@ -10,6 +10,7 @@ endif::ai[]
 
 Sets the title color for the secondary (right) Y-axis.
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
@@ -18,6 +19,7 @@ include::partial$colorSyntax.adoc[]
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.y2Title.color = [128,0,128];

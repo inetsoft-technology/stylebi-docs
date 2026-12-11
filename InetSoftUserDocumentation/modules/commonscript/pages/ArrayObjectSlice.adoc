@@ -19,6 +19,7 @@ endif::ai[]
 
 Return a slice of the array as a new array.
 
+[#_parameters]
 == Parameters
 begin::  Starting index  of the slice
 end:: Optional ending index. If omitted, the end index is the end of the array.
@@ -27,6 +28,7 @@ end:: Optional ending index. If omitted, the end index is the end of the array.
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

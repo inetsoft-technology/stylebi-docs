@@ -14,10 +14,12 @@ Reverses the direction of the axis scale so that higher numbers appear at the bo
 
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 Boolean
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Sum(Total)'].reversed = true;

@@ -14,6 +14,7 @@ xref:dashboard:CalendarProperties.adoc[] for more information on user selection 
 Specifies the latest date available to select on the Calendar. Script that uses the `max` property should be placed on the Calendar *component*. See xref:AddScriptToDashboard.adoc#AddComponentScript[Add Component Script] for more information.
 
 
+[#_type]
 == Type
 Date
 
@@ -24,6 +25,7 @@ Date
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.max = CALC.today();

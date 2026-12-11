@@ -10,6 +10,7 @@ endif::ai[]
 
 Returns the string or date supplied by `value`. If `value` is numerical or Boolean, the function returns an empty string. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 value::			String, date, numeric, or Boolean value.
 +
@@ -18,6 +19,7 @@ value::			String, date, numeric, or Boolean value.
 * *Dates* are converted to string format
 * *Numeric* and *Boolean* values return an empty string
 
+[#_example]
 == Example
 
 [source,javascript]

@@ -23,6 +23,7 @@ Sets the visibility/accessibility of end-user features. To disable a feature, se
 
 
 
+[#_parameters]
 == Parameters
 name:: Name of toolbar button (String): +
 `'Add Filter'` +
@@ -35,6 +36,7 @@ Boolean:: `false`: hide the specified function +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 CurrentSelection1.setActionVisible("Add Filter", false);

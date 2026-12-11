@@ -19,6 +19,7 @@ endif::ai[]
 
 Returns the visibility/accessibility of the specified end-user feature.
 
+[#_parameters]
 == Parameters
 name:: Name of toolbar button (String): +
 `'Add Filter'` +
@@ -28,6 +29,7 @@ name:: Name of toolbar button (String): +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (CurrentSelection1.isActionVisible('Unselect All')) {

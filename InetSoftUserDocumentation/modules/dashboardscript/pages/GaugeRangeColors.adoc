@@ -15,6 +15,7 @@ xref:dashboard:GaugeProperties.adoc[] for general information about Output compo
 Specifies an array of one to three colors to be used for the Gauge ranges (color zones). The positions of the colors on the Gauge are determined by the xref:GaugeRanges.adoc[]  array. Colors can be specified by any of the methods shown for the  xref:CommonBackground.adoc[] property.
 
 
+[#_type]
 == Type
 Array of colors in any of the following formats:
 
@@ -24,6 +25,7 @@ include::partial$colorSyntax.adoc[]
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Gauge1.rangeColors = ['green','yellow','red'];

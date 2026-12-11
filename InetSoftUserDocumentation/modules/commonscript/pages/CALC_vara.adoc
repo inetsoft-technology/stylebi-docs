@@ -10,10 +10,12 @@ endif::ai[]
 
 Returns the *sample variance* for the values in `array`, which can include Boolean values. Variance is the square of the standard deviation and provides a measure of how widely the data are spread about the mean.  {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::			Array of real or Boolean values. Boolean `true` evaluates to 1; `false` evaluates to 0. (String values are ignored.)
 
 
+[#_example]
 == Example
 
 [source,javascript]

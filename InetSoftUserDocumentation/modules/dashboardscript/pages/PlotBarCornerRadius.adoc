@@ -9,9 +9,11 @@ endif::ai[]
 
 Sets the corner radius for bars on a xref:dashboard:BarChart.adoc[] (stacked and non-stacked). A value of `0` produces square corners; `0.5` produces the maximum rounding. Only the open (value) end of each bar is rounded unless xref:PlotBarRoundAllCorners.adoc[] is also enabled. Default is `0.3`.
 
+[#_type]
 == Type
 Number:: A value between `0` (square) and `0.5` (maximum rounding)
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.barCornerRadius = 0.5;

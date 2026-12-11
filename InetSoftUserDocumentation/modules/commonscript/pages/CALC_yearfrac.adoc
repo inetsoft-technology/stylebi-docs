@@ -12,6 +12,7 @@ endif::ai[]
 Returns a decimal value between 0 and 1 representing the number of days between `start_date` and `end_date` as a fraction of the year. {CALCExcelFunctionPage}
 
 
+[#_parameters]
 == Parameters
 start_date::			Date object: date on which to begin counting
 end_date::			Date object: date on which to end counting
@@ -20,6 +21,7 @@ basis::			Optional day count convention code  (0, 1, 2, 3, 4):
 include::partial$basisTable.adoc[]
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

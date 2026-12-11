@@ -19,6 +19,7 @@ include::administration:partial$keystore.adoc[]
 
 To use an LDAP provider, select the ‘LDAP’ option from the ‘Authentication’ menu on the ‘Security Provider’ page. (See xref:SpecifySecurityProvider.adoc[].) All user, group, and role information is then retrieved from the LDAP server and cannot be created or configured in Enterprise Manager. The following sections explain how to specify an LDAP security provider.
 
+[#_prepare_the_ldap_server]
 == Prepare the LDAP Server
 Before you configure the LDAP security provider in StyleBI, read the recommendations below:
 

@@ -19,10 +19,12 @@ Specifies the gap in pixels between the TextInput component and its label. See x
 [NOTE]
 This property only applies when the label is visible (`labelVisible = true` and `labelText` is set).
 
+[#_type]
 == Type
 Integer::	Gap in pixels between the component and the label (default: 5)
 
 
+[#_example]
 == Example
 [source,javascript]
 TextInput1.labelVisible = true;

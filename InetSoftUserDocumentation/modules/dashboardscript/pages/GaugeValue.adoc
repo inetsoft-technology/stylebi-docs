@@ -15,6 +15,7 @@ xref:dashboard:GaugeProperties.adoc[] for general information about Output compo
 If the Gauge component is bound to a data field (i.e., displaying an aggregate), `value` returns the value displayed by the component. If the Gauge component is not bound to a data field,  `value`  specifies the value to display.
 
 
+[#_type]
 == Type
 Number
 
@@ -22,6 +23,7 @@ Number
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if(Gauge1.value > 100) {

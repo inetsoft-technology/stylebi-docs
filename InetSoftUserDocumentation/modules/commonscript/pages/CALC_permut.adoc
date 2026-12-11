@@ -11,11 +11,13 @@ endif::ai[]
 
 Returns the number of possible permutations in which `number_chosen` objects can be selected from `number` of objects, where order is significant. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 number::			Number of objects in complete set
 number_chosen::			Number of objects in selected subsets
 
 
+[#_example]
 == Example
 The number of ways in which 2 objects can be selected from a set of 3, where order is significant.
 

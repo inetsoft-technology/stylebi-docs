@@ -13,12 +13,14 @@ The ‘Open’ property determines whether the embedded Dashboard provides an �
 
 image::commonscript:setActionVisibleOpen.png[alt="embedded Dashboard showing the Open button visible to end users"]
 
+[#_parameters]
 == Parameters
 
 name:: name of property (String): `'Open'`
 Boolean:: `false`: hide the '`Open`' button; `true`: show the '`Open`' button
 
 
+[#_example]
 == Example
 [source,javascript]
 Dashboard1.setActionVisible("Open",false);

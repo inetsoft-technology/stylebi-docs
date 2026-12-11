@@ -20,6 +20,7 @@ Specifies the mapping between a `value` of field `col` and a defined geographica
 
 
 
+[#_parameter]
 == Parameter
 col::			Field from which `value` should be mapped
 value::			Value to be mapped to a defined geo location
@@ -30,6 +31,7 @@ geocode::			A geographical location in the geo data file
 
 
 
+[#_example]
 == Example
 
 Map the value `'Queens'` (in column `city`) to `'New York City'`. Note that the latitude and longitude for code `USA0113` are defined in _inetsoft/graph/geo/data/us-cities.csv_.

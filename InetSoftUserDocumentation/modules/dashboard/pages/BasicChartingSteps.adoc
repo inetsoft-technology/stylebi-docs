@@ -19,6 +19,7 @@ include::ROOT:partial$videoVersion.adoc[]
 video::359085988[vimeo,640,400]
 ====
 
+[#_understanding_dimensions_and_measures]
 == Understanding  Dimensions and Measures
 
 [.videotitle]
@@ -41,6 +42,7 @@ include::ROOT:partial$measureTip.adoc[]
 In some cases you may need to use a dimension as a measure, or a measure as a dimension.  To convert a field between dimension and measure in a Dashboard Chart, right-click the field in the *Data Source* panel of the Chart Editor and select ‘Convert to Dimension’ or ‘Convert to Measure’.
 
 
+[#_create_a_basic_chart]
 == Create a Basic Chart
 
 
@@ -49,6 +51,7 @@ include::partial$chartNewbieTip.adoc[]
 include::partial$availableToEndUsers.adoc[]
 See xref:EndUserChartControl.adoc[] for information about how to make the Ad Hoc Chart Editor available to end users. In the Ad Hoc Chart Editor, press the ‘`Enable Manual Refresh`’ button in the mini-toolbar to update the chart only when the {buttonRefresh} is pressed.  Press the ‘`Enable Auto Refresh`’ button to update the Chart when any changes are made in the Editor.
 
+[#_choose_the_style_and_dimensions]
 === Choose the Style and Dimensions
 
 . *_Optional:_*  Set the style of the chart. To do this, press the {buttonSelectChartStyle}. Choose a desired style, such as ‘Line’ or ‘Bar’, and press the {buttonApply}.
@@ -165,6 +168,7 @@ image::viewsheetExp34.png[alt="press Edit Dimension and set date grouping level"
 +
 TIP: To group dates using a *fiscal calendar*, create Calculated Fields  for the desired date ranges (fiscal week, month, etc.) by using the corresponding fiscal functions, such as xref:commonscript:CALC_fiscalweek.adoc[CALC_fiscalweek] and xref:commonscript:CALC_fiscalmonth.adoc[CALC_fiscalmonth], and then use those Calculated Fields as the desired dimensions on the Chart.  See  xref:dataworksheet:CreateNewDataField.adoc#CreateCalcField[Create a Calculated Field in a Dashboard] for more details.
 
+[#_add_measures]
 === Add Measures
 
 [start=8]
@@ -246,6 +250,7 @@ video::359085988#chapter=16556449[vimeo,640,400]
 
 . {finishEditing}
 
+[#_adjust_chart_axes]
 == Adjust  Chart Axes
 To hide an axis, right-click the axis and select ‘Hide Axis’ from the context menu. {rightClickOptions} To format axis labels, use the *Format* panel.  (See xref:DataFormat.adoc[].)
 
@@ -263,6 +268,7 @@ To make other adjustments to an axis, right-click the axis and select ‘Axis Pr
 
 
 
+[#_add_a_chart_title]
 == Add a Chart Title
 To add a title above a chart, follow the steps below:
 . Right-click on the chart and select ‘Properties’. {rightClickOptions} This opens the ‘Chart Properties’ panel.
@@ -292,6 +298,7 @@ To edit a legend, right-click the legend, and select ‘Legend Properties’ fro
 
 NOTE: To hide a legend, right-click the legend and choose ‘Hide Legend’ from the context menu. To show all legends, right-click the chart and select ‘Show Legend’ from the context menu.
 
+[#_general_tab]
 === General Tab
 The *General* tab offers the following options:
 
@@ -317,6 +324,7 @@ image::Chart Legend Move.png[alt="drag legend to change legend position"]
 Ignore Null:: Ignore null values when generating the legend.
 ****
 
+[#_scale_tab]
 === Scale Tab
 The *Scale* tab offer the following options.
 
@@ -327,6 +335,7 @@ Reverse:: Orient the scale with maximum at left, minimum at right.
 
 ****
 
+[#_alias_tab]
 === Alias Tab
 
 The *Alias* tab of the ‘Legend Properties’ dialog box allows you to change the labels displayed in the legend.

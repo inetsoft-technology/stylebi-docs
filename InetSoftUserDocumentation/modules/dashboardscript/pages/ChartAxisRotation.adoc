@@ -17,11 +17,13 @@ Sets the rotation of the dimension or measure axis labels.
 include::partial$axisShortcut.adoc[]
 
 
+[#_type]
 == Type
 Number (degrees)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Company'].rotation = 30;

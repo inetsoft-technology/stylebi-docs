@@ -13,6 +13,7 @@ endif::ai[]
 
 Specifies that gaps in *Date* data should be retained. For example, if the data in the Crosstab is grouped by month, and there is no data for the month of June, the `setTimeSeries` property ensures that the month of June is still retained in the Crosstab.
 
+[#_parameter]
 == Parameter
 col:: Name of field to set as time-series
 Boolean:: `true`: gaps are preserved for date data +
@@ -21,6 +22,7 @@ Boolean:: `true`: gaps are preserved for date data +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Crosstab1.bindingInfo.setTimeSeries("Order:Date", true);

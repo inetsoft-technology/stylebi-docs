@@ -20,16 +20,20 @@ include::partial$adminConsoleOptionalParams.adoc[]
 == List Scheduled Tasks
 The `list` action returns a list of all schedule tasks. {connectRepositoryNote}
 
+[#_parameter]
 === Parameter
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_example]
 === Example
  :schedule list --organizationid organization0
 
+[#_create_a_new_scheduled_task]
 == Create a New Scheduled Task
 The `add` action creates a new scheduled task. {connectRepositoryNote}
 
+[#_parameter_2]
 === Parameter
 name:: The name of the task to create.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
@@ -37,6 +41,7 @@ conditions:: The name of a variable containing a Groovy List of https://www.inet
 actions:: The name of a variable containing a Groovy List of https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/schedule/ScheduleAction.html[inetsoft.enterprise.web.api.schedule.ScheduleAction] instances. The `ScheduleAction` structure can be generated using the DSL. (See xref:GroovyDSLScriptingFramework.adoc[] for more information.)
 options:: An optional `scheduleOptions` structure.  See example below.
 
+[#_example_2]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Schedule
@@ -82,21 +87,26 @@ options = Schedule.scheduleOptions {
 }
 :schedule add Task admin conditions actions --options options --organizationid organization0
 
+[#_get_information_about_scheduled_task]
 == Get Information About  Scheduled Task
 The `get` action returns information about an existing scheduled task. {connectRepositoryNote}
 
+[#_parameter_3]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_3]
 === Example
 [source,groovy]
 :schedule get 'My Task' admin --organizationid organization0
 
+[#_modify_scheduled_task_properties]
 == Modify Scheduled Task Properties
 The `update` action allows you to modify the properties of an existing scheduled task. {connectRepositoryNote}
 
+[#_parameter_4]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
@@ -104,6 +114,7 @@ task:: The name of a variable that contains an https://www.inetsoft.com/docs/sty
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present)
 
 
+[#_example_4]
 === Example
 .Rename  “My Task”  to “New Name” and disable it.
 [source,groovy]
@@ -119,14 +130,17 @@ task1 = Schedule.task {
 :sch update 'My Task' admin  task1 --organizationid organization0
 
 
+[#_remove_scheduled_task]
 == Remove Scheduled Task
 The `remove` action deletes an existing scheduled task. {connectRepositoryNote}
 
+[#_parameter_5]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_5]
 === Example
 [source,groovy]
 :schedule remove 'My Task' admin --organizationid organization0
@@ -135,42 +149,52 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 == Get  Status of Scheduled Task
 The  `status` action returns the status of a scheduled task. This can also be obtained from the `list` action above. (See xref:#ListScheduledTasks[].) {connectRepositoryNote}
 
+[#_parameter_6]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_6]
 === Example
 [source,groovy]
 :schedule status 'My Task' admin --organizationid organization0
 
+[#_run_scheduled_task]
 == Run  Scheduled Task
 The `run` action executes a scheduled task. {connectRepositoryNote} After you run the task, use the `status` action to determine whether the task is complete. (See xref:#GetStatusScheduledTask[].)
 
+[#_parameter_7]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_7]
 === Example
 [source,groovy]
 :schedule run 'My Task' admin --organizationid organization0
 
+[#_list_scheduled_task_conditions]
 == List Scheduled Task Conditions
 The  `list-conditions` action returns the conditions assigned for a task. {connectRepositoryNote}
 
+[#_parameter_8]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_8]
 === Example
 [source,groovy]
 :schedule list-conditions 'My Task' admin --organizationid organization0
 
+[#_add_new_condition_to_scheduled_task]
 == Add New Condition to Scheduled Task
 The `add-condition` action applies a new condition to a schedule task. {connectRepositoryNote}
 
+[#_parameter_9]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
@@ -178,6 +202,7 @@ condition:: The name of a variable that contains an https://www.inetsoft.com/doc
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present)
 
 
+[#_example_9]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Schedule
@@ -190,22 +215,27 @@ condition = Schedule.timeCondition {
 
 
 
+[#_get_information_about_scheduled_task_condition]
 == Get Information About Scheduled Task Condition
 The `get-condition` action returns information about an existing task condition. {connectRepositoryNote}
 
+[#_parameter_10]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 index:: The zero-based index of the condition.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present)
 
+[#_example_10]
 === Example
 [source,groovy]
 :schedule get-condition 'My Task' admin  0 --organizationid organization0
 
+[#_modify_scheduled_task_condition]
 == Modify Scheduled Task Condition
 The `update-condition` action allows you to modify an existing condition of a schedule task.  {connectRepositoryNote}
 
+[#_parameter_11]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
@@ -214,6 +244,7 @@ condition:: The name of a variable that contains an https://www.inetsoft.com/doc
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present)
 
 
+[#_example_11]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Schedule
@@ -225,40 +256,49 @@ condition = Schedule.timeCondition {
 :schedule update-condition 'My Task' admin  0 condition --organizationid organization0
 
 
+[#_remove_condition_from_schedule_task]
 == Remove Condition from Schedule Task
 The `remove-condition` action removes an existing condition from a schedule task. {connectRepositoryNote}
 
+[#_parameter_12]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 index:: The zero-based index of the condition.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present)
 
+[#_example_12]
 === Example
 [source,groovy]
 :schedule remove-condition 'My Task' admin  1 --organizationid organization0
 
+[#_list_actions_of_scheduled_task]
 == List Actions of Scheduled Task
 The  `list-actions` action returns the actions performed by a scheduled task. {connectRepositoryNote}
 
+[#_parameter_13]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_13]
 === Example
 [source,groovy]
 :schedule list-actions 'My Task' admin --organizationid organization0
 
+[#_add_new_action_to_scheduled_task]
 == Add New Action to Scheduled Task
 The `add-action` action allows you to add a new action to a schedule task. {connectRepositoryNote}
 
+[#_parameter_14]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 action:: The name of a variable that contains an https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/schedule/ScheduleAction.html[inetsoft.enterprise.web.api.schedule.ScheduleAction]  object that defines the updated action properties. The `ScheduleAction` structure can be created using the DSL. (See xref:GroovyDSLScriptingFramework.adoc[] for more information.)
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present)
 
+[#_example_14]
 === Example
 [source,groovy]
 import inetsoft.sree.security.IdentityID
@@ -282,22 +322,27 @@ message 'updated'
 
 
 
+[#_get_information_about_scheduled_task_action]
 == Get Information About Scheduled Task Action
 The `get-action` action returns information about an existing action. {connectRepositoryNote}
 
+[#_parameter_15]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 index:: The zero-based index of the action.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present)
 
+[#_example_15]
 === Example
 [source,groovy]
 :schedule get-action 'My Task' admin 0 --organizationid organization0
 
+[#_modify_scheduled_task_action]
 == Modify Scheduled Task Action
 The `update-action` action allows you to modify an existing action of a schedule task. {connectRepositoryNote}
 
+[#_parameter_16]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
@@ -305,6 +350,7 @@ index:: The zero-based index of the action.
 action:: The name of a variable that contains an https://www.inetsoft.com/docs/stylebi/apidoc/enterprise/inetsoft/enterprise/web/api/schedule/ScheduleAction.html[inetsoft.enterprise.web.api.schedule.ScheduleAction] object that defines the updated condition properties. The `ScheduleAction` structure can be created using the DSL. (See xref:GroovyDSLScriptingFramework.adoc[] for more information.)
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present))
 
+[#_example_16]
 === Example
 [source,groovy]
 import inetsoft.sree.security.IdentityID
@@ -328,15 +374,18 @@ action2 = Schedule.viewsheetAction {
 
 
 
+[#_remove_action_from_scheduled_task]
 == Remove Action from Scheduled Task
 The `remove-action` action removes an existing action from a schedule task. {connectRepositoryNote}
 
+[#_parameter_17]
 === Parameter
 name:: The name of the task.
 owner:: The owner of the task
 index:: The zero-based index of the action.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional, must be final parameter if present))
 
+[#_example_17]
 === Example
 [source,groovy]
 :schedule remove-action 'My Task' admin  1 --organizationid organization0

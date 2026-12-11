@@ -21,6 +21,7 @@ xref:dashboard:ConditionalFormat.adoc[] for basic information on highlights.
 Identifies whether a highlight with the specified name has been applied to the Table (i.e., whether the highlight condition has been satisfied.)  You can use this to alert the user that a highlight has been triggered.
 
 
+[#_parameter]
 == Parameter
 name::			name of the highlight
 
@@ -28,6 +29,7 @@ name::			name of the highlight
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

@@ -11,11 +11,13 @@ endif::ai[]
 For a xref:dashboard:WordcloudChart.adoc[], multiplies the specified ‘Size’ setting in the Editor to increase the maximum font size of words in the cloud.
 
 
+[#_type]
 == Type
 Number between 1.0 and 5.0
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.wordCloudFontScale = 1.5;

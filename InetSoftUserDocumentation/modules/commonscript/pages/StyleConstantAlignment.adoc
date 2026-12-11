@@ -13,6 +13,7 @@ xref:dashboardscript:CommonAlignment.adoc[] for information about using alignmen
 
 Alignment constants are defined for horizontal or vertical directions. You can combine the alignment options by using a bitwise OR of the values (see example below).
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants below:
 
@@ -34,6 +35,7 @@ xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants b
 |===
 
 
+[#_example]
 == Example
 [source,javascript]
 alignment = StyleConstant.H_RIGHT | StyleConstant.V_CENTER;

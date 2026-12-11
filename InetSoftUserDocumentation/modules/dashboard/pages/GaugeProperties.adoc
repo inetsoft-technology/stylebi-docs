@@ -19,6 +19,7 @@ endif::ai[]
 
 The ‘Gauge Properties’ panel provides the following tabs: *General*, *Advanced*, *Data*,  *Script*. The next sections discuss the Gauge-specific properties available under these tabs.
 
+[#_general_tab]
 == General Tab
 The *General* tab in the ‘Gauge Properties’ dialog box provides the following unique properties.
 
@@ -41,9 +42,11 @@ Shadow:: Adds a drop shadow to the component.
 
 image::Capture_024.png[alt="gauge general tab properties panel"]
 
+[#_data_tab]
 == Data Tab
 {commonData}
 
+[#_advanced_tab]
 == Advanced Tab
 The *Advanced* tab in the ‘Gauge Properties’ dialog box provides the following properties.
 
@@ -72,5 +75,6 @@ To set multiple ranges for a Gauge, follow the steps below:
 +
 image::Range Colors for Slider.png[alt="set gradient color ranges for gauge"]
 
+[#_script_tab]
 == Script Tab
 {commonScript}

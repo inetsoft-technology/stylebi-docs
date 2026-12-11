@@ -10,6 +10,7 @@ endif::ai[]
 
 The following sections discuss issues related to some common server and portal frameworks.
 
+[#_microsoft_iis_web_server]
 == Microsoft IIS Web Server
 
 Microsoft IIS (Internet Information Server) is a commonly used web server on the windows platform. From a request-serving perspective, IIS natively supports serving only static files but has the facility to execute add-ons/plug-ins. This applies to all IIS versions. These add-ons/plug-ins are configured as ‘Application Mappings’ on IIS and are mapped to certain resource extensions (e.g., `.jsp`). IIS simply executes the configured add-on to handle a particular resource extension whenever it is requested. IIS is not inherently J2EE compliant and therefore cannot directly deploy servlets/JSPs. Since StyleBI is a 100% Java tool, it can only be deployed on a J2EE compliant application server.
@@ -17,6 +18,7 @@ Microsoft IIS (Internet Information Server) is a commonly used web server on the
 All commands to the InetSoft engine are sent via a servlet (repository servlet) in the form of HTTP URL requests with appropriate parameters. It is a common practice to run your InetSoft server separately and simply use HTTP URLs to link to the InetSoft server. For example, your portal framework could contain simple HTML pages which have framesets pointing to the InetSoft server URL as their source. See xref:LoadAssetsViaURL.adoc[].
 
 
+[#_sharepoint_portal_framework]
 == SharePoint Portal Framework
 SharePoint is a popular portal framework developed by Microsoft (usually deployed on an IIS server). The ‘Contents’ of a SharePoint portal consists of one or more components referred to as ‘Web Parts’. A Web Part may retrieve its content from any third party source by simply specifying the appropriate URL. Therefore, by adding a new ‘Web Part’ and specifying the appropriate content URL you can display an InetSoft Dashboard  as a ‘Web Part’. (See xref:LoadAssetsViaURL.adoc[]. For example:
 

@@ -21,6 +21,7 @@ var frame = new StaticShapeFrame('GShape.CIRCLE');
 You can pass a xref:GShape.adoc[] or xref:SVGShape.adoc[] object (e.g., `GShape.CIRCLE`, `SVGShape.FACE_BLANK`) or a field name (e.g., ‘Shape’) to the constructor, or specify this later using the xref:StaticShapeFrameSetShape.adoc[] or inherited xref:VisualFrameSetField.adoc[] functions.
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script
@@ -45,6 +46,7 @@ image::commonscript:StaticShapeFrame2.png[alt="point chart with StaticShapeFrame
 include::chartAPI:partial$scriptThatModifiesGraph.adoc[]
 
 
+[#_example_2]
 == Example 2
 
 .Chart Component Script

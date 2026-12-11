@@ -17,12 +17,14 @@ endif::ai[]
 
 Adds a drop shadow to the component.  See xref:RectangleShadowInfo.adoc[] to style the shadow.
 
+[#_type]
 == Type
 Boolean:: `true`: add drop shadow +
 `false`: no drop shadow
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Rectangle1.shadow = true;

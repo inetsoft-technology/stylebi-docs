@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies the position of the label relative to the Spinner component. See xref:dashboard:SliderSpinnerProperties.adoc[] for information on the '`Label Position`' option.
 
+[#_type]
 == Type
 String::
 * `'top'`: label appears above the component
@@ -24,6 +25,7 @@ String::
 * `'right'`: label appears to the right of the component
 
 
+[#_example]
 == Example
 [source,javascript]
 Spinner1.labelVisible = true;

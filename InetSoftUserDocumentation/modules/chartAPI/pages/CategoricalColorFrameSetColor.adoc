@@ -18,6 +18,7 @@ endif::ai[]
 Assigns a `color` to the specified `value`.  You can also set this using the `bindingInfo.colorFrame.setColor()` method syntax in *onRefresh* script.  The corresponding “getter” function is xref:CategoricalColorFrameGetColor.adoc[].
 
 
+[#_parameter]
 == Parameter
 val::			a data value
 color:: {javaawtcolor} to represent data value

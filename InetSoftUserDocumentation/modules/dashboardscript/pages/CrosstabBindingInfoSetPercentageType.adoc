@@ -16,6 +16,7 @@ image::commonscript:bindingInfoSetPercent.png[alt="crosstab editor Trend and Com
 
 
 
+[#_parameters]
 == Parameters
 measure::			String: Name of a measure to show as percent
 pct::			`StyleConstant.PERCENTAGE_OF_GRANDTOTAL` or 			`StyleConstant.PERCENTAGE_NONE`
@@ -26,6 +27,7 @@ pct::			`StyleConstant.PERCENTAGE_OF_GRANDTOTAL` or 			`StyleConstant.PERCENTAGE
 
 
 
+[#_example]
 == Example
 
 . Create a new Dashboard based on the ‘Sales Explore’ Data Worksheet.

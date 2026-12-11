@@ -18,11 +18,13 @@ For example,  to embed the contents of the *Repository* tab of the Portal for a 
 <iframe src="https://www.example.com/app/portal/tab/report?hideNav=true" allowfullscreen>
 </iframe>
 
+[#_display_the_user_portal]
 == Display the User Portal
 To display the entire User Portal, use the following syntax:
 
 {SREEContext}/app/portal
 
+[#_display_a_portal_tab]
 == Display a Portal Tab
 To display a single tab (*Repository*, *Dashboard*, *Schedule*) of the User Portal, use the following URL:
 
@@ -52,6 +54,7 @@ TIP: For information on how to create a custom tab, see xref:administration:Pres
 
 The following sections explain how to display a Dashboard by URL, and within an IFrame.
 
+[#_open_a_public_dashboard]
 === Open a Public Dashboard
 To open an individual Dashboard, use the following URL:
 
@@ -70,6 +73,7 @@ include::partial$copyLink.adoc[]
 
 
 
+[#_open_a_private_dashboard]
 === Open a Private Dashboard
 
 For a *private*  Dashboard (a user Dashboard that appears under the ‘My Dashboards’ folder in the repository or under the ‘Private Dashboard’ folder in Visual Composer), the path should begin with the username. For example, for user ‘Eric’ and a user (private) Dashboard called ‘MyDashboard’ in a folder called ‘My Folder’, the path should be specified as follows:
@@ -87,9 +91,11 @@ include::partial$percent20.adoc[]
 
 include::partial$copyLink.adoc[]
 
+[#_set_open_graph_tags]
 === Set Open Graph Tags
 If a Dashboard  includes a title/alias or description, then the title/alias or description is used to set `og:title` and `og:description` Open Graph tags. Otherwise, the ‘Open Graph Title’ and ‘Open Graph Description’ Social Sharing properties are used to set `og:title` and `og:description`. See xref:administration:Presentation.adoc#SocialSharing[Social Sharing] for more information.
 
+[#_embed_a_dashboard_in_an_iframe]
 === Embed a Dashboard in an IFrame
 To embed a Dashboard within an IFrame, use the URLs provided above, for example, for a server running on http://www.example.com:
 
@@ -100,6 +106,7 @@ To embed a Dashboard within an IFrame, use the URLs provided above, for example,
 include::partial$securityAllowIFrame.adoc[]
 
 
+[#_communicate_with_parent_page_of_iframe]
 === Communicate with Parent Page of IFrame
 If the Dashboard is being displayed within an IFrame, you can allow the Dashboard to communicate with its parent window by using a *hyperlink* in the Dashboard to trigger a  JavaScript https://developer.mozilla.org/en-US/docs/Web/API/MessageEvent[MessageEvent] in the parent window. (The parent window *does not* need to have the same domain as the InetSoft server.) The hyperlink in the Dashboard should begin with the prefix "`*message:*`", for example, "`*message: Hyperlink was clicked*`".
 
@@ -126,6 +133,7 @@ function receiveMessage(event) {
 TIP: For more information about hyperlinks, see xref:dashboard:DrillDownIntoData.adoc[] in xref:dashboard:VisualizeYourData.adoc[], and  xref:dashboardscript:TextHyperlink.adoc[] and xref:dashboardscript:TableSetHyperlink.adoc[] in xref:dashboardscript:AdvancedDashboardScripting.adoc[].
 
 
+[#_adapt_size_of_iframe_to_browser_size]
 === Adapt Size of IFrame to Browser Size
 A JSON message will be automatically triggered when the Dashboard has the ‘Scale to Screen’ option enabled (see xref:dashboard:DashboardOptions.adoc[]) and the `scrollHeight` of the dashboard changes, for example, `{ scrollHeight: 123 }`.  This message can be used to dynamically resize the IFrame to prevent the introduction of scroll bars.  For example (place script inside `<script></script>` tags):
 
@@ -139,6 +147,7 @@ window.addEventListener("message", event => {
 
 
 
+[#_control_toolbar_buttons_from_parent_page]
 === Control Toolbar Buttons from Parent Page
 If the Dashboard is being displayed within an IFrame, you can allow the parent page to control the toolbar buttons on the Dashboard. (This allows you to create your own toolbar outside the IFrame to control the Dashboard within the IFrame.) The status of  toolbar buttons in the Dashboard can also be communicated to the parent window. (The parent window *does not* need to have the same domain as the InetSoft server.)
 
@@ -256,6 +265,7 @@ If the Dashboard has been deployed by an administrator (rather than the user), a
 
 To display a Dashboard that has not been deployed as a Portal Dashboard, see xref:#DisplayDashboard[].
 
+[#_set_open_graph_tags_2]
 === Set Open Graph Tags
 If a Dashboard  includes a title/alias or description, then the title/alias or description is used to set `og:title`, and `og:description` Open Graph tags. Otherwise, the ‘Open Graph Title’ and ‘Open Graph Description’ Social Sharing properties are used to set `og:title` and `og:description`. See xref:administration:Presentation.adoc#SocialSharing[Social Sharing] for more information.
 
@@ -305,6 +315,7 @@ You can also use the following form for either global or user dashboard:
 [example]
 {SREEContext}/app/embed/chart/pass:[1%5E128%5E__NULL__]%5EExamples/Sales%20Summary/Chart4
 
+[#_iframe_embedding]
 === IFrame Embedding
 You can embed an interactive chart within another web page by using any of the above URL forms with an IFrame, for example:
 
@@ -438,6 +449,7 @@ To prevent styles of the host web page from inadvertently applying to the compon
 </html>
 
 
+[#_display_a_static_chart]
 == Display a Static Chart
 To display a chart from a specified Dashboard as a PNG image, use the following URL.
 
@@ -458,11 +470,13 @@ To display a chart from a specified user (*private*) Dashboard as an image, use 
 The `ChartName` is the name of the Chart in the Dashboard, `DashboardPath` is the path of the Dashboard containing the Chart, e.g., `Folder1/Folder2/SalesDashboard`. Omit `svg=true` to return the image in PNG format rather than SVG. Omit `width` and `height` to use the default size of the Chart in the Dashboard. If you specify only one dimension (`width` or `height`), the Chart is scaled to the specified dimension while maintaining its default aspect ratio.
 
 
+[#_display_visual_composer]
 == Display Visual Composer
 To open Visual Composer, use the following URL:
 
 {SREEContext}/app/composer
 
+[#_display_portal_preferences]
 == Display Portal Preferences
 
 To display the Portal ‘Preferences’ dialog box from the *Dashboards* tab in the Portal, use the following URL:
@@ -473,6 +487,7 @@ To open the Portal ‘Preferences’ dialog box from the *Repository* tab in the
 
 {SREEContext}/app/portal/tab/report?hideNav=true&amp;openDialog=preferences
 
+[#_ping_the_server]
 == Ping the  Server
 To test the connection status of the InetSoft server, use the following URL:
 

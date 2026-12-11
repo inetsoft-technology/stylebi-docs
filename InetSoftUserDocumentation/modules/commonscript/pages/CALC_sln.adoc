@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *straight-line* depreciation of an asset for one period (year). {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 cost::			Initial cost of the asset
 salvage::			Salvage value at end of asset life
@@ -24,6 +25,7 @@ life::			Number of years of depreciation
 
 
 
+[#_example]
 == Example
 Depreciation on a $1,000,000 asset that has a lifetime of 6 years and end-of-life salvage value of $100,000.
 

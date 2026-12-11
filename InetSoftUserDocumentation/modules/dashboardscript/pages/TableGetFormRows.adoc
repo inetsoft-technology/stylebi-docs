@@ -22,6 +22,7 @@ For an *Editable Table*, retrieves the rows that have been modified by the user.
 
 See xref:dashboard:TableProperties.adoc[] or xref:TableForm.adoc[] for information on how to make a Table editable.
 
+[#_parameters]
 == Parameters
 type:: `ADDED`: return new rows inserted by user +
 `CHANGED`: return old rows modified by user +
@@ -36,6 +37,7 @@ type:: `ADDED`: return new rows inserted by user +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var allRows = Table1.getFormRows();

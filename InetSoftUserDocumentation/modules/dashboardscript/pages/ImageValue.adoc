@@ -14,6 +14,7 @@ xref:dashboard:ImageProperties.adoc[] for general information about Image compon
 
 Specifies the value of the Image component in cases when the component is bound to a data field (i.e., representing an aggregate). If the Image component is not bound to a data field, the value property is undefined.
 
+[#_type]
 == Type
 Number
 
@@ -27,6 +28,7 @@ Number
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Image1.value > 10000) {

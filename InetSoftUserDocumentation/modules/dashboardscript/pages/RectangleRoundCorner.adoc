@@ -17,6 +17,7 @@ endif::ai[]
 
 Specifies the radius of corner curvature in pixels.
 
+[#_type]
 == Type
 Integer::			corner curvature (pixels)
 
@@ -25,6 +26,7 @@ Integer::			corner curvature (pixels)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Rectangle1.roundCorner = 30;

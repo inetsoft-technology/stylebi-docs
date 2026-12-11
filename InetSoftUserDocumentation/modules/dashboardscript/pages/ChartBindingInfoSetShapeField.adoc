@@ -29,6 +29,7 @@ Bind the specified field to a xref:chartAPI:ShapeFrame.adoc[] (shape coding). Th
 * A xref:dashboard:PointChart.adoc[] applies a xref:chartAPI:ShapeFrame.adoc[], which draws different shape types. (For dimension binding, the default is the xref:chartAPI:CategoricalShapeFrame.adoc[]. For measure binding, the default is xref:chartAPI:FillShapeFrame.adoc[].)
 
 
+[#_parameter]
 == Parameter
 col::			Field to be used for shape-coding
 type:: One of the following:  `Chart.STRING`, `Chart.DATE`, or `Chart.NUMBER`
@@ -38,6 +39,7 @@ type:: One of the following:  `Chart.STRING`, `Chart.DATE`, or `Chart.NUMBER`
 
 
 
+[#_examples]
 == Examples
 .Dimension (categorical) field
 [source,javascript]

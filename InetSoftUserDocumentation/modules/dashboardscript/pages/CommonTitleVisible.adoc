@@ -13,12 +13,14 @@ xref:dashboard:GeneralTab.adoc[] for more information about visibility.
 
 Specifies the visibility of the component title bar. This property is only available for components that possess a title bar.
 
+[#_type]
 == Type
 Boolean:: `true`: display the title bar +
 `false`: hide the title bar
 
 
 
+[#_example]
 == Example
 [source,javascript]
 SelectionList1.titleVisible = false;

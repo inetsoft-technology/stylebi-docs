@@ -10,9 +10,11 @@ endif::ai[]
 
 Sets the color for labels within a color-key legend.
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.colorLegend.color = [255,0,0];

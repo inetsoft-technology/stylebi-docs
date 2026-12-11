@@ -23,6 +23,7 @@ Specifies that user selections should be submitted immediately to the server and
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: submit user selections immediately  +
 `false`: submit user selections on demand
@@ -30,6 +31,7 @@ Boolean:: `true`: submit user selections immediately  +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.submitOnChange = false;

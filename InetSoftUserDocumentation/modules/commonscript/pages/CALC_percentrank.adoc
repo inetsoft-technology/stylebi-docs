@@ -10,6 +10,7 @@ endif::ai[]
 
 Returns the rank of a value `x` within the data provided in `array`. The rank is given as a percentage indicating the percentage of values in `array` that fall below value `x`. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::			Array of real values
 x::			Value to test
@@ -17,6 +18,7 @@ significance::			Optional number of significant digits in the returned percentag
 
 
 
+[#_example]
 == Example
 Where does the value 2 rank within the set pass:[{13,12,11,8,4,3,2,1,1,1}], to three decimal places.
 

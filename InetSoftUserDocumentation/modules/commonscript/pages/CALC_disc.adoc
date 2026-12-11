@@ -14,6 +14,7 @@ Returns the *discount* rate for a security. {CALCExcelFunctionPage} The rate is 
 [source,javascript]
 rate = (redemption - pr) / (redemption * CALC.yearfrac(settlement; maturity; basis))
 
+[#_parameters]
 == Parameters
 settlement::			Date object: The security’s settlement date
 maturity::			Date object: Security’s maturity date (date when security expires)
@@ -26,6 +27,7 @@ include::partial$basisTable.adoc[]
 
 
 
+[#_example]
 == Example
 Discount rate for a security with price of $97.975, redemption value of $100, settlement date of January 25, 2007, maturity date of June 15, 2007, and Actual/Actual counting convention.
 

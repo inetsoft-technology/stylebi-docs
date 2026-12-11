@@ -20,6 +20,7 @@ include::ROOT:partial$videoVersion.adoc[]
 video::359390270#chapter=16506257[vimeo,640,400]
 ====
 
+[#_add_a_crosstab]
 == Add a Crosstab
 
 . If necessary, create a new Dashboard.
@@ -33,6 +34,7 @@ image::addCrosstab_1.png[alt="drag crosstab element into dashboard"]
 +
 image::Crosstab Edit Button_1.png[alt="press Edit button to open crosstab editor"]
 
+[#_select_the_rows_columns_and_measures]
 == Select the Rows, Columns, and Measures
 
 [start=4]
@@ -57,6 +59,7 @@ TIP: If you want to use a single Form component (e.g., ComboBox) to dynamically 
 
 . *_Optional:_* To *hide* a particular column, right-click the column in the Crosstab  Editor, and select '`Hide Column`'.  To *show* all hidden columns, right-click any column in the Crosstab  Editor, and select '`Show Columns`'.
 
+[#_set_sorting_ranking_and_aggregation]
 == Set Sorting, Ranking, and Aggregation
 
 [start=8]
@@ -129,6 +132,7 @@ NOTE: If you choose a percentage representation, press the btn:[Edit] button to 
 
 
 
+[#_change_crosstab_presentation]
 == Change Crosstab Presentation
 
 [start=10]

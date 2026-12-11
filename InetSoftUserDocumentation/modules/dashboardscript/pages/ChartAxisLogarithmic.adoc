@@ -13,11 +13,13 @@ endif::ai[]
 Sets logarithmic scaling for a numeric axis.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 Boolean
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Sum(Product:Total)'].logarithmic = true;

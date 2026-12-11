@@ -14,12 +14,14 @@ For a chart with ‘Multiple Styles’ selected from {buttonSelectChartStyle}, s
 
 
 
+[#_type]
 == Type
 One of the following constants:
 
 include::ROOT:partial$chartStyle.adoc[]
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.singleStyle['Sum(Discount)'] = Chart.CHART_LINE;

@@ -13,6 +13,7 @@ Sets the specified cell in a Freehand Table to be merged. See xref:dashboard:Add
 
 
 
+[#_parameter]
 == Parameter
 row:: row index
 col:: column index
@@ -21,6 +22,7 @@ Boolean::			`true` to enable cell expansion +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 FreehandTable1.layoutInfo.setMergeCells(1,0,true);

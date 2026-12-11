@@ -62,6 +62,7 @@ TIP: If the Selection List or Tree  is not wide enough for the full mini-toolbar
 ****
 
 
+[#_use_a_selection_tree]
 == Use a Selection Tree
 A Selection Tree operates the same way as a Selection List but displays values in a hierarchical tree view.  See xref:#UseSelectionList[] above for a description of the selection symbols and mini-toolbar.
 
@@ -71,6 +72,7 @@ image::selectSubtreeMenu.png[alt="right-click menu with select subtree option"]
 
 To clear all items under a given parent item in the tree, right-click the parent item and choose ‘Clear Subtree’ from the context menu.
 
+[#_use_a_range_slider]
 == Use a Range Slider
 A Range Slider component allows you to select a date range or numerical range, as shown below.
 
@@ -85,6 +87,7 @@ image::Range Slider Edit1_2.png[alt="range slider edit dialog for precise values
 To quickly set the range to its full extent, double-click the slider body or either end-handle.
 
 
+[#_use_a_calendar]
 == Use a Calendar
 
 You can use a Calendar to select dates at the year, month, week, or day level. Note that the Calendar *title bar* indicates the selected range. The range that you select is used to filter all Data View and Output components that are based on the same data block as the Calendar component.
@@ -195,16 +198,19 @@ image::Chart Filter1.png[alt="right-click chart field to add post-aggregate filt
 
 String-type fields are added to the Selection Container as Selection Lists, while numerical-type and date-type fields are added to the Selection Container as Range Sliders.
 
+[#_remove_a_filter_from_selection_container]
 === Remove a Filter from Selection Container
 To remove a Filter component from the Selection Container, right-click the component and select ‘Remove’. {rightClickOptions}
 
 image::SelectionContainer5.png[alt="right-click filter to remove from selection container"]
 
+[#_hide_or_show_a_filter_in_selection_container]
 === Hide or Show a Filter in Selection Container
 To collapse a Filter component in a Selection Container, press the {buttonHide} in the selection component title bar. To expand a Filter component in a Selection Container, press the {buttonShow}.
 
 image::SelectionContainer1.png[alt="collapse or expand filter in selection container"]
 
+[#_clear_filters_in_selection_container]
 === Clear Filters in Selection Container
 To clear the filters on all Filter components in the Selection Container, press the {buttonUnselectAll} in the Selection Container title bar.
 

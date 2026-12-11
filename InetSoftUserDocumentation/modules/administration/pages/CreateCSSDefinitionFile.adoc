@@ -24,6 +24,7 @@ For example, a CSS property value assigned by CSS *ID* overrides the same proper
 
 NOTE: Formatting applied manually from the *Format* panel always overrides corresponding CSS style.
 
+[#_css_global_dashboard]
 == CSS Global Dashboard
 To specify a CSS definition for the Dashboard as a whole (such as setting a global background color), use the following syntax:
 
@@ -293,6 +294,7 @@ Chart {
 }
 ----
 
+[#_css_export_control]
 == CSS Export Control
 To suppress specified CSS styling when the dashboard is exported, use the following construction:
 [source,css]

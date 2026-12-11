@@ -15,12 +15,14 @@ Specifies the data block to be used by the Chart component. The available data b
 
 image::dataworksheet:dataBlocks.png[alt="Toolbox panel showing available data blocks for chart query binding"]
 
+[#_type]
 == Type
 String
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.query = "All Sales";

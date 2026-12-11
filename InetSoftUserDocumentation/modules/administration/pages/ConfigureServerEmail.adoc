@@ -20,6 +20,7 @@ IMPORTANT: In a multi-tenant environment, only the Site Administrator can access
 . Make the desired settings and press btn:[Apply].  See xref:#EmailProperties[] below.
 
 
+[#_email_template]
 == Email Template
 You can use an *email template* for both scheduled emails (see xref:SchedulerActions.adoc[]) and emails sent from the User Portal.  To do this, place a Mustache HTML template named *email-template.html* at the root of internal storage. (See xref:Storage.adoc#ManageStoredAssets[Manage Stored Assets] for information about uploading assets to server storage.)
 

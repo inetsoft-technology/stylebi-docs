@@ -17,6 +17,7 @@ Charts provide many features for customization and exploration. These features a
 * Save a new *bookmark* that contains the  Chart modifications.  See xref:user:BookmarkDashboard.adoc[].
 * Export the entire Dashboard.  See xref:ExportDashboard.adoc[].
 
+[#_chart_toolbar]
 == Chart Toolbar
 TIP: If the Chart mini-toolbar obscures Chart data, press the {buttonHideMiniToolbar} to temporarily hide it.
 
@@ -47,9 +48,11 @@ include::dashboard:partial$selectChartData.adoc[]
 {buttonMore} > Annotate Component:: Add annotations to the Chart.  See xref:AddAnnotation.adoc[].
 
 
+[#_right_click_options]
 == Right-Click Options
 You can right-click various areas of a Chart to get options specific to that region.
 
+[#_axis_title]
 === Axis Title
 Right-click an axis title to view title-specific options such as the following:
 
@@ -59,6 +62,7 @@ Title Properties:: Opens the '`Title Properties`' dialog box.  See xref:AxisTitl
 Format:: Opens the *Format* panel for the title.  See xref:VisualFormat.adoc[] and xref:DataFormat.adoc[]. (Some options may not be available.)
 Hide Title:: Hide the title.
 
+[#_axis]
 === Axis
 Right-click an axis  to view axis-specific options such as the following:
 
@@ -68,9 +72,11 @@ Axis Properties:: Opens the '`Axis Properties`' dialog box for the axis.  See xr
 Format:: Opens the *Format* panel for the axis.  See xref:VisualFormat.adoc[] and xref:DataFormat.adoc[]. (Some options may not be available.)
 Hide Axis:: Hide the axis.
 
+[#_data_point]
 === Data Point
 Right-click on Chart data to see the '`Annotate Point`' option.  See xref:AddAnnotation.adoc#AnnotateDataPoint[Annotate a Data Point] in xref:AddAnnotation.adoc[].
 
+[#_legend]
 == Legend
 Right-click a legend  to view legend-specific options such as the following:
 
@@ -81,6 +87,7 @@ Format:: Opens the *Format* panel for the legend.  See xref:VisualFormat.adoc[] 
 Hide Legend:: Hide the legend.
 
 
+[#_ad_hoc_editing]
 == Ad Hoc Editing
 Press the {buttonEdit} in the Chart mini-toolbar to open the Chart Editor.  This provides extensive capabilities for modifying the Chart.  See xref:BasicChartingSteps.adoc[] for information on how to use the Editor.
 

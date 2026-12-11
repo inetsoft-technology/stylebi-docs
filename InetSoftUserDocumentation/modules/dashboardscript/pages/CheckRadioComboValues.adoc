@@ -20,9 +20,11 @@ endif::ai[]
 Specifies the values (as an array) for a Check Box, Radio Button, or ComboBox component. This property can be used only within component-level script   (see xref:AddScriptToDashboard.adoc#AddComponentScript[Add Component Script]), and the  xref:CheckRadioComboLabels.adoc[] property must specify an array of the same length.
 
 
+[#_type]
 == Type
 Array
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.labels = ['Region','State','City'];

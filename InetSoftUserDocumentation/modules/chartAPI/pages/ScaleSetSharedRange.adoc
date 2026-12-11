@@ -10,6 +10,7 @@ endif::ai[]
 
 For a xref:FacetCoord.adoc[], specifies whether the same scale range should be used across all sub-graphs in a facet, or whether a sub-graph’s scaling should be shared only with sub-graphs in the same row (for Y-axis scaling) or same column (for X-axis scaling).
 
+[#_parameter]
 == Parameter
 value:: `true`: share scaling across all sub-graphs +
 `false`: share scaling by row and column
@@ -21,6 +22,7 @@ value:: `true`: share scaling across all sub-graphs +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

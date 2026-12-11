@@ -15,110 +15,139 @@ include::partial$runCommand.adoc[]
 include::partial$adminConsoleOptionalParams.adoc[]
 
 
+[#_change_master_password]
 == Change Master Password
 The  `change-master-password` action changes the master password for the application. This re-encrypts the  database password, the cluster password, and the *keystore*.  This action can only be performed on a local repository and should not be used while the server is running.
 
 include::partial$keystoreNote.adoc[]
 
+[#_parameter]
 === Parameter
 oldPassword:: The current master password.
 newPassword:: The new master password.
 
+[#_example]
 === Example
 [source,groovy]
 :security change-master-password success123 YouWillNeverGuessThis!
 
+[#_change_user_password]
 == Change User Password
 The  `change-user-password` action changes a user password.
 
+[#_parameter_2]
 === Parameter
 
 user:: Name The username.
 newPassword:: The new user password.
 
+[#_example_2]
 === Example
 [source,groovy]
 :security change-user-password annie YouWillNeverGuessThis!
 
+[#_list_users]
 == List Users
 The  `list-users` action returns the list of users as an array of `SecurityUser` objects. (See xref:#SecurityUserProperties[].)
 
+[#_parameter_3]
 === Parameter
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_3]
 === Example
 [source,groovy]
 :security list-users --organizationid organization0
 
+[#_list_groups]
 == List Groups
 The  `list-groups` action returns the list of groups as an array of `SecurityGroup` objects. (See xref:#SecurityGroupProperties[].)
 
+[#_parameter_4]
 === Parameter
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_4]
 === Example
 [source,groovy]
 :security list-groups --organizationid organization0
 
+[#_list_roles]
 == List Roles
 The  `list-roles` action returns the list of roles as an array of `SecurityRole` objects. (See xref:#SecurityRoleProperties[].)
 
+[#_parameter_5]
 === Parameter
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_5]
 === Example
 [source,groovy]
 :security list-roles --organizationid organization0
 
+[#_list_organizations]
 == List Organizations
 The  `list-organizations` action returns the list of organizations as an array of `SecurityOrganization` objects. (See xref:#SecurityOrganizationProperties[].)
 
+[#_example_6]
 === Example
 [source,groovy]
 :security list-organizations
 
 
 
+[#_get_user]
 == Get User
 The  `get-user` action returns a user as a `SecurityUser` object. (See xref:#SecurityUserProperties[] below.)
 
+[#_parameter_6]
 === Parameter
 userName:: The username.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_7]
 === Example
 [source,groovy]
 :security get-user annie --organizationid organization0
 
+[#_get_group]
 == Get Group
 The  `get-group` action returns a user as a `SecurityGroup` object. (See xref:#SecurityGroupProperties[] below.)
 
+[#_parameter_7]
 === Parameter
 groupName:: The group name.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_8]
 === Example
 [source,groovy]
 :security get-group hourlyEmployee --organizationid organization0
 
+[#_get_role]
 == Get Role
 The  `get-role` action returns a role as a `SecurityRole` object. (See xref:SecurityRoleProperties[] below.)
 
+[#_parameter_8]
 === Parameter
 roleName:: The role name.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_9]
 === Example
 [source,groovy]
 :security get-role Designer --organizationid organization0
 
 
+[#_get_organization]
 == Get Organization
 The  `get-organization` action returns an organization as a `SecurityOrganization` object. (See xref:SecurityOrganizationProperties[] below.)
 
+[#_parameter_9]
 === Parameter
 id:: The organization ID.
 
+[#_example_10]
 === Example
 [source,groovy]
 :security get-organization host-org
@@ -126,13 +155,16 @@ id:: The organization ID.
 
 
 
+[#_create_user]
 == Create User
 The  `create-user`  action creates a new user. (See xref:#SecurityUserProperties[] below.)
 
+[#_parameter_10]
 === Parameter
 userName:: The new username.
 orgID:: Organization ID (optional).  If omitted user is created on current organization.
 
+[#_example_11]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -144,14 +176,17 @@ newUser.setPassword('Admin1234!')
 :security create-user newUser
 
 
+[#_create_group]
 == Create Group
 The  `create-group` action creates a new group. (See xref:#SecurityGroupProperties[] below.)
 
+[#_parameter_11]
 === Parameter
 groupName:: The new group name.
 orgID:: Organization ID (optional).  If omitted user is created on current organization.
 
 
+[#_example_12]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -162,14 +197,17 @@ newGroup = Security.securityGroup {
 :security create-group newGroup
 
 
+[#_create_role]
 == Create Role
 The  `create-role` action creates a new role. (See xref:#SecurityRoleProperties[] below.)
 
+[#_parameter_12]
 === Parameter
 roleName:: The new role name.
 orgID:: Organization ID (optional).  If omitted user is created on current organization.
 
 
+[#_example_13]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -179,12 +217,15 @@ newRole = Security.securityRole {
 }
 :security create-role newRole
 
+[#_create_organization]
 == Create Organization
 The  `create-organization` action creates a new organization. (See xref:#SecurityOrganizationProperties[] below.)
 
+[#_parameter_13]
 === Parameter
 id:: Organization ID from which to clone new organization settings.
 
+[#_example_14]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -197,56 +238,71 @@ newOrganization.setDefaultPassword('Admin1234!')
 
 
 
+[#_delete_user]
 == Delete User
 The  `delete-user`  action deletes a specified user.
 
+[#_parameter_14]
 === Parameter
 userName:: The username.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_15]
 === Example
  :security delete-user annie --organizationid organization0
 
+[#_delete_group]
 == Delete Group
 The  `delete-group` action deletes a specified group.
 
+[#_parameter_15]
 === Parameter
 groupName:: The group name.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_example_16]
 === Example
  :security delete-group hourlyEmployee --organizationid organization0
 
+[#_delete_role]
 == Delete Role
 The  `delete-role` action deletes a specified role.
 
+[#_parameter_16]
 === Parameter
 roleName:: The role name.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_example_17]
 === Example
  :security delete-role Designer --organizationid organization0
 
+[#_delete_organization]
 == Delete Organization
 The  `delete-organization` action deletes a specified organization.
 
+[#_parameter_17]
 === Parameter
 id:: The organization ID.
 
 
+[#_example_18]
 === Example
  :security delete-organization organization0
 
+[#_update_user]
 == Update User
 The  `update-user` action updates a user with new information. (See xref:#SecurityUserProperties[] below.)
 
+[#_parameter_18]
 === Parameter
 userName:: The username.
 user:: Name of variable containing user definition.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_example_19]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -256,15 +312,18 @@ newUser = Security.securityUser {
 :security update-user annie newUser --organizationid organization0
 
 
+[#_update_group]
 == Update Group
 The  `update-group` action updates a group with new information. (See xref:#SecurityGroupProperties[] below.)
 
+[#_parameter_19]
 === Parameter
 groupName:: The group name.
 name:: Name of variable containing group definition.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_example_20]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -275,15 +334,18 @@ newGroup = Security.securityGroup {
 
 
 
+[#_update_a_role]
 == Update a Role
 The  `update-role` action updates a role with new information. (See xref:#SecurityRoleProperties[] below.)
 
+[#_parameter_20]
 === Parameter
 roleName:: The role name.
 name:: Name of variable containing role definition.
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_example_21]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -293,13 +355,16 @@ newRole = Security.securityRole {
 :security update-role Designer newRole --organizationid organization0
 
 
+[#_update_an_organization]
 == Update an Organization
 The  `update-organization` action updates an organization with new information. (See xref:#SecurityOrganizationProperties[] below.)
 
+[#_parameter_21]
 === Parameter
 id:: The organization ID.
 name:: Name of variable containing organization definition.
 
+[#_example_22]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -316,29 +381,37 @@ newOrganization= Security.securityOrganization {
 
 
 
+[#_list_permissions]
 == List Permissions
 The  `list-permissions` action returns the list of permissions for assets in the Repository. {connectRepositoryNote}
 
+[#_example_23]
 === Example
  :sec list-permissions
 
+[#_get_permission]
 == Get Permission
 The  `get-permission` action returns the permission associated with an asset, including all permission grants. {connectRepositoryNote}
 
+[#_parameter_22]
 === Parameter
 resourcePath:: The asset path in the repository.
 resourceType:: The type of asset: `REPORT` for dashboard, folder; `ASSET` for Data Worksheet; `DATA_SOURCE` for data sources.
 
+[#_example_24]
 === Example
 [source,groovy]
 :security get-permission "Examples/Census" "REPORT"
 
+[#_set_permission]
 == Set Permission
 The  `set-permission` action assigns a new permission to an asset. {connectRepositoryNote}
 
+[#_parameter_23]
 === Parameter
 permission:: A `resourcePermission` object describing the asset and the permission grants.
 
+[#_example_25]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -365,25 +438,31 @@ sec = Security.resourcePermission {
 
 
 
+[#_delete_permission]
 == Delete Permission
 The  `delete-permission` action deletes the permission associated with an asset. {connectRepositoryNote}
 
+[#_parameter_24]
 === Parameter
 resourcePath:: The asset path in the repository.
 resourceType:: The type of asset: `REPORT` for dashboard,  folder; `ASSET` for Data Worksheet; `DATA_SOURCE` for data sources.
 
+[#_example_26]
 === Example
 [source,groovy]
 :security delete-permission "Examples/Census" "REPORT"
 
+[#_create_permission_grant]
 == Create Permission Grant
 The  `create-grant` action creates a new permission grant for an asset. {connectRepositoryNote}
 
+[#_parameter_25]
 === Parameter
 resourcePath:: The asset path in the repository.
 resourceType:: The type of asset: `REPORT` for dashboard, folder; `ASSET` for Data Worksheet; `DATA_SOURCE` for data sources.
 grant:: A `permissionGrant` object.
 
+[#_example_27]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -403,22 +482,27 @@ grant = Security.permissionGrant {
 
 
 
+[#_get_permission_grant]
 == Get Permission Grant
 The  `get-grant` action returns the permissions grant (`READ`, `WRITE`, `DELETE`, `SHARE`, `ADMIN`) assigned to an asset. {connectRepositoryNote}
 
+[#_parameter_26]
 === Parameter
 resourcePath:: The asset path in the repository.
 resourceType:: The type of asset: `REPORT` for dashboard, folder; `ASSET` for Data Worksheet; `DATA_SOURCE` for data sources.
 idType:: The type of the identity: `USER`, `GROUP`, or `ROLE`.
 idName:: The name of the particular identity.
 
+[#_example_28]
 === Example
 [source,groovy]
 :sec get-grant "Examples/Census" 'REPORT' 'ROLE' 'Advanced'
 
+[#_update_permission_grant]
 == Update Permission Grant
 The  `update-grant` action updates an existing permission grant for an asset. {connectRepositoryNote}
 
+[#_parameter_27]
 === Parameter
 resourcePath:: The asset path in the repository.
 resourceType:: The type of asset: `REPORT` for dashboard,  folder; `ASSET` for Data Worksheet; `DATA_SOURCE` for data sources.
@@ -426,6 +510,7 @@ idType:: The type of the identity: `USER`, `GROUP`, or `ROLE`.
 idName:: The name of the particular identity.
 grant:: A `permissionGrant` object.
 
+[#_example_29]
 === Example
 [source,groovy]
 import inetsoft.shell.dsl.Security
@@ -444,15 +529,18 @@ grant = Security.permissionGrant {
 
 
 
+[#_delete_permission_grant]
 == Delete Permission Grant
 The  `delete-grant` action deletes the permissions grant (`READ`, `WRITE`, `DELETE`, `SHARE`, `ADMIN`) assigned to an asset. {connectRepositoryNote}
 
+[#_parameter_28]
 === Parameter
 resourcePath:: The asset path in the repository.
 resourceType:: The type of asset: `REPORT` for dashboard,  folder; `ASSET` for Data Worksheet; `DATA_SOURCE` for data sources.
 idType:: The type of the identity: `USER`, `GROUP`, or `ROLE`.
 idName:: The name of the particular identity.
 
+[#_example_30]
 === Example
 [source,groovy]
 :sec delete-grant "Examples/Census" 'REPORT' 'ROLE' 'Advanced'
@@ -465,6 +553,7 @@ idName:: The name of the particular identity.
 == Security User Properties
 The   following properties are available for the `SecurityUser` structure. Only `name` is required.
 
+[#_properties]
 === Properties
 name:: The name of the user (string).
 alias:: The alias of the user (string).
@@ -484,6 +573,7 @@ orgID:: The ID of the user's organization. If omitted, the Host Organization is 
 == Security Group Properties
 The   following properties are available for the `SecurityGroup` structure. Only `name` is required.
 
+[#_properties_2]
 === Properties
 name:: The name of the group (string).
 theme:: The theme used by the group (string).
@@ -502,6 +592,7 @@ orgID:: The ID of the user's organization. If omitted, the Host Organization is 
 == Security Role Properties
 The   following properties are available for the `SecurityRole` structure. Only `name` is required.
 
+[#_properties_3]
 === Properties
 name:: The name of the role (string).
 description:: The description of the role (string).
@@ -519,6 +610,7 @@ orgID:: The ID of the role's organization. If omitted, the Host Organization is 
 == Security Organization Properties
 The   following properties are available for the `SecurityOrganization` structure. Only `name` and `ID` are required.
 
+[#_properties_4]
 === Properties
 name:: The name of the organization (string).
 ID:: The ID of the organization (string).

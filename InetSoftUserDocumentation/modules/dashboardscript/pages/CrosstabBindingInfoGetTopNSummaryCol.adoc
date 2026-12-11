@@ -14,10 +14,12 @@ Returns the measure set for ranking  by xref:CrosstabBindingInfoSetTopNSummaryCo
 image::commonscript:bindingInfoSetTopNExp2_1.png[alt="crosstab editor with Of measure property set for top-N ranking"]
 
 
+[#_parameters]
 == Parameters
 field::			String: Name of a column
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
 
+[#_returns]
 == Returns
 String::			Formula used for ranking
 
@@ -25,6 +27,7 @@ String::			Formula used for ranking
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var formula = Crosstab1.bindingInfo.getTopNSummaryCol('Category',StyleConstant.ROW_HEADER);

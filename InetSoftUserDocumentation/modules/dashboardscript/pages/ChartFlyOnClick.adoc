@@ -16,6 +16,7 @@ xref:dashboard:ChartProperties.adoc[] to set flyover in the â€˜Chart Propertiesâ
 
 Specifies that components filtered by a chart flyover will be updated only when the user clicks on the chart.
 
+[#_type]
 == Type
 Boolean:: `true`: update on mouse click +
 `false`: update on mouse hover (default)
@@ -23,6 +24,7 @@ Boolean:: `true`: update on mouse click +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.flyOnClick = true;

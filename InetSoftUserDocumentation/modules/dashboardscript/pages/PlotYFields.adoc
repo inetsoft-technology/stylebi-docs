@@ -17,6 +17,7 @@ Returns the names of the query fields (as an array) that are currently assigned 
 
 
 
+[#_type]
 == Type
 Array of Strings
 
@@ -24,6 +25,7 @@ Array of Strings
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Chart1.yFields[0] == 'Quantity Purchased') {

@@ -19,6 +19,7 @@ Specifies the latest date on the scale.  The corresponding “getter” function
 If you set the maximum scale value smaller than the largest data value (to crop the data), you should also set `elem.setInPlot(false)`. See xref:GraphElementSetInPlot.adoc[]. Otherwise, the chart will force the data to appear in its entirety, resulting in a partially unlabeled axis.
 
 
+[#_parameter]
 == Parameter
 value::			a {JavaScriptDate} object
 
@@ -27,6 +28,7 @@ value::			a {JavaScriptDate} object
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

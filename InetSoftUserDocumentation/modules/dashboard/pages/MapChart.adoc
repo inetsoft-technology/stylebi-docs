@@ -24,6 +24,7 @@ You can use maps to display data either based on regional information (country, 
 
 
 
+[#_display_data_by_region]
 == Display Data by Region
 
 To display data on a map by region (state, city, zip code, etc.), follow the steps below:
@@ -104,12 +105,14 @@ image::commonscript:MapChartType_4.png[alt="zoomed map chart with data displayed
 
 
 
+[#_display_data_by_latitude_and_longitude]
 == Display Data by Latitude and Longitude
 
 To display data on a map by latitude and longitude, follow the steps below:
 
 include::partial$chartNewbieTip.adoc[]
 
+[#_choose_the_style_and_background]
 === Choose the Style and Background
 
 . Press the {buttonSelectChartStyle}. Choose the ‘Map’ style.   Press the {buttonApply} (or double-click the ‘Map’ icon).
@@ -138,6 +141,7 @@ image::commonscript:MapChartType_3.png[alt="enable Use Web Map as Background on 
 include::partial$webMapResize.adoc[]
 ====
 
+[#_assign_the_latitude_and_longitude_fields]
 === Assign the Latitude and Longitude Fields
 
 [start=3]
@@ -163,6 +167,7 @@ image::commonscript:Map Chart LongLat BindGeo.png[alt="drag latitude and longitu
 +
 Data points now appear on the map to mark the locations specified by the latitude and longitude data.
 
+[#_add_measures_and_labels]
 === Add Measures and Labels
 
 [start=8]
@@ -192,6 +197,7 @@ image::commonscript:MapChartType_5.png[alt="map chart with labeled latitude and 
 
 . {finishEditing}
 
+[#_walkthrough_latitude_and_longitude]
 === Walkthrough: Latitude and Longitude
 
 ****
@@ -344,6 +350,7 @@ image::editGeographic2.png[alt="match unmatched locations in Geographic Mapping 
 
 . *_Optional:_* To remove the geographical status of a field, right-click the field or press the {buttonActions}, and select ‘Clear Geographic’ from the context menu.
 
+[#_transforming_coordinates_for_alaska_and_hawaii]
 == Transforming Coordinates for Alaska and Hawaii
 
 include::ROOT:partial$alaskaHawaii.adoc[]

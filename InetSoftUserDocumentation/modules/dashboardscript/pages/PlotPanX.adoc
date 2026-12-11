@@ -12,11 +12,13 @@ The number of pixels by which to pan a xref:dashboard:MapChart.adoc[] in the hor
 
 IMPORTANT: Setting the `panX` value  causes the map’s default UI pan controls to be *hidden*.
 
+[#_type]
 == Type
 Integer
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.panX = -25;

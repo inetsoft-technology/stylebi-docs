@@ -13,11 +13,13 @@ Specifies the type of map (region of globe displayed).
 
 
 
+[#_type]
 == Type
 A Map Type constant (below) or one of the following  strings: `'U.S.'`, `'Asia'`, `'Canada'`, `'Europe'`, `'Mexico'`			`'World'`.
 
 include::partial$mapTypes.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.mapType = Chart['MAP_TYPE_U.S.'];

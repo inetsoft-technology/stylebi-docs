@@ -12,6 +12,7 @@ A donut chart is a xref:PieChart.adoc[] with a hole in the center. The hole can 
 
 image::commonscript:ChartExpDonut20.png[alt="donut chart example"]
 
+[#_simple_donut_chart]
 == Simple Donut Chart
 The simple donut chart is the same as a xref:PieChart.adoc[], but with an empty hole in the center. The hole is the same color as the chart background. The example below displays Total Sales by Year.
 
@@ -50,6 +51,7 @@ image::commonscript:ChartExpDonut22.png[alt="completed simple donut chart"]
 
 The donut chart is now complete.
 
+[#_advanced_donut_chart]
 == Advanced Donut Chart
 
 The advanced donut chart is the same as a xref:PieChart.adoc[], but with a hole in the center and optional text within the hole. The hole can be an arbitrary color. The text is often used to display a grand total or other KPI, which creates the appearance of a chart-gauge. (See xref:AddAKPI.adoc[] for information about basic built-in Gauges.)

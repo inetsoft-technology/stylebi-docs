@@ -15,6 +15,7 @@ xref:dashboard:GaugeProperties.adoc[] for general information about Output compo
 Specifies an array of one to three values defining the upper boundaries of the Gauge ranges (color zones). The colors corresponding to these boundaries are determined by the xref:GaugeRangeColors.adoc[] array. To use the xref:GaugeMax.adoc[] Gauge value as the boundary for a range, simply omit the boundary value for the desired range.
 
 
+[#_type]
 == Type
 Array:: Upper range boundaries
 
@@ -23,6 +24,7 @@ Array:: Upper range boundaries
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

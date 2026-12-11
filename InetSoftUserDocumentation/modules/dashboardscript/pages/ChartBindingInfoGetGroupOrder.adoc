@@ -15,12 +15,14 @@ xref:dashboardscript:ChartBindingInfoSetGroupOrder.adoc[]  to set the binding in
 Returns the grouping level for a specified Date dimension.
 
 
+[#_parameters]
 == Parameters
 col::			Name of field for which to obtain grouping
 binding:: The field’s binding, one of the following:
 +
 include::commonscript:partial$fieldBindingConstant.adoc[]
 
+[#_return]
 == Return
 Number::
 [source,javascript]
@@ -42,6 +44,7 @@ Number::
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

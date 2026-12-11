@@ -14,6 +14,7 @@ xref:PlotGeoFields.adoc[]  to return the currently bound ‘Geographic’ field 
 
 Specifies the query fields to be used as geographic fields. These fields will be bound to the ‘Geographic’ region of the Chart Editor.
 
+[#_type]
 == Type
 Two-dimensional array: `[[Field_1,Type_1],[Field_2,Type_2],...]`
 
@@ -23,6 +24,7 @@ Two-dimensional array: `[[Field_1,Type_1],[Field_2,Type_2],...]`
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

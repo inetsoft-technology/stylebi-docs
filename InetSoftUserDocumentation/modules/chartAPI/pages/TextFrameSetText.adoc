@@ -17,6 +17,7 @@ endif::ai[]
 Specifies the mapping between a value and the text that should be displayed.  The corresponding “getter” function is `getText(value)`.
 
 
+[#_parameters]
 == Parameters
 value::			the data value to be replaced
 text::			the replacement string
@@ -24,6 +25,7 @@ text::			the replacement string
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

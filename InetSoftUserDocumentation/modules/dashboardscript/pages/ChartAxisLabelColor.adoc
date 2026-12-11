@@ -12,10 +12,12 @@ endif::ai[]
 Sets the color of the dimension or measure axis labels.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 
 include::dashboardscript:partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Company'].labelColor = [255,0,0];

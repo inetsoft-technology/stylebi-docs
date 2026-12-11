@@ -11,9 +11,11 @@ endif::ai[]
 
 Sets the transparency of chart elements (bars, lines, points, etc.). A value of 0 indicates complete transparency (i.e., chart elements not visible), and a value of 1 indicates complete opacity.
 
+[#_type]
 == Type
 Number			between 0 and 1
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.plotAlpha = .5;

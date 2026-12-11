@@ -19,11 +19,13 @@ endif::ai[]
 Specifies a xref:RectCoord.adoc[] object, or array of xref:RectCoord.adoc[] objects, to use for the inner coordinates of the facet graph. If an array is specified, each inner coordinate set is plotted independently. The `innerCoordinates` property can also be specified as an argument to the constructor.  The corresponding “getter” function is `getInnerCoordinates()`.
 
 
+[#_parameter]
 == Parameter
 coord::			Array of xref:RectCoord.adoc[] objects
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

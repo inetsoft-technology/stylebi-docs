@@ -10,12 +10,14 @@ endif::ai[]
 
 Returns the *standard error* of the estimate for a regression model based on independent values in `array_x` and dependent (function) values in `array_y`. The standard error represents the average distance of values in `array_y` from the regression line. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array_y::			Array of y (dependent) values corresponding to values in `array_x`
 array_x:: Array of x (independent) values corresponding to values in `array_y`
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

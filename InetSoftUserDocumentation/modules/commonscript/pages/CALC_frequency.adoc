@@ -18,6 +18,7 @@ x > value4
 
 The returned array contains the count of the values in each of these five bins. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 data_array::			Array of data to group and count
 bins_array::			Array of thresholds defining the groups
@@ -27,6 +28,7 @@ bins_array::			Array of thresholds defining the groups
 
 
 
+[#_example]
 == Example
 Compute the frequencies of values pass:[{79, 85, 78, 85, 50, 81, 95, 88, 97}] in the following ranges:
 

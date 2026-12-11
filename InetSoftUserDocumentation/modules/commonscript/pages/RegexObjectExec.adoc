@@ -28,6 +28,7 @@ source:: The specified regular expression
 
 If the global `g` flag is used, the `exec()` method updates the RegExp object so that the subsequent calls to the `exec()` method find additional occurrences of the pattern within the string.
 
+[#_example]
 == Example
 Search for any numbers using the regex `/[0-9]+/g`.
 [source,javascript]

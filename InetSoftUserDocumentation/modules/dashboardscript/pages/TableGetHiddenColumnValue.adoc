@@ -21,6 +21,7 @@ endif::ai[]
 For a hidden column (often a primary key column) in an *Editable Table*, retrieves the value in the specified row of the hidden column.
 
 
+[#_parameters]
 == Parameters
 col::			hidden column name
 row::			row index
@@ -30,6 +31,7 @@ row::			row index
 
 
 
+[#_example]
 == Example
 [source,javascript]
 for(var i=0; i<TableView1.table.length; i++) {

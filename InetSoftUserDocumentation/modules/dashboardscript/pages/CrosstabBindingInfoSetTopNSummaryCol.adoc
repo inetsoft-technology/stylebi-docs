@@ -17,6 +17,7 @@ image::commonscript:bindingInfoSetTopNExp2.png[alt="crosstab editor showing Of m
 This function should always be used in conjunction with xref:CrosstabBindingInfoSetTopN.adoc[] and  xref:CrosstabBindingInfoSetTopNReverse.adoc[].
 
 
+[#_parameters]
 == Parameters
 field::			String: Name of a column to rank
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
@@ -43,6 +44,7 @@ measure::			String: Summary formula for ranking
 
 
 
+[#_example]
 == Example
 
 . Create a new Dashboard based on the ‘Sales Explore’ Data Worksheet.

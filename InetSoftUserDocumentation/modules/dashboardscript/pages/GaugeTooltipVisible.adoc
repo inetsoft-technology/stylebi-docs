@@ -15,6 +15,7 @@ xref:dashboard:GaugeProperties.adoc[] for general information about Output compo
 Specifies whether the Gauge displays a tooltip or not.
 
 
+[#_type]
 == Type
 Boolean:: `true`: display tooltip (default) +
 `false`: hide tooltip
@@ -26,6 +27,7 @@ Boolean:: `true`: display tooltip (default) +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Gauge1.tooltipVisible = false; // hide tooltip

@@ -19,12 +19,14 @@ NOTE: The `tile` and xref:ImageScaleImage.adoc[] properties are mutually exclusi
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: tile the image +
 `false`: do not tile
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.tile = true;

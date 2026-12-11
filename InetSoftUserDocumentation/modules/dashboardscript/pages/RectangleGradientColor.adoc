@@ -22,6 +22,7 @@ Specifies the gradient fill for the Rectangle as an array.
 
 
 
+[#_type]
 == Type
 Array::		`[enabled,type,angle,"color1 endColor1","color2 endColor2",...]`
 +
@@ -41,6 +42,7 @@ endColorN:: The position in the gradient (between 0 and 100) where the Nth color
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Rectangle1.gradientColor = [true,"linear",45, "red 20","yellow 50"];

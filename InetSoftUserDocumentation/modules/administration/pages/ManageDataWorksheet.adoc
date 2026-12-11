@@ -14,14 +14,17 @@ Manage Data Worksheets in script by using the `:worksheet` or equivalent `:ws` c
 include::partial$adminConsoleOptionalParams.adoc[]
 
 
+[#_list_available_data_worksheets]
 == List Available Data Worksheets
 The `list` action lists the available Data Worksheets. {connectRepositoryNote}
 
+[#_parameters]
 === Parameters
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_examples]
 === Examples
 [source,groovy]
 ----
@@ -34,14 +37,17 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_get_data_worksheet_parameters]
 == Get Data Worksheet Parameters
 The `parameters` action returns the parameters defined in the Data Worksheet. {connectRepositoryNote}
 
+[#_parameters_2]
 === Parameters
 
 id:: Data Worksheet ID
 
 
+[#_examples_2]
 === Examples
 [source,groovy]
 ----
@@ -50,14 +56,17 @@ id:: Data Worksheet ID
 ----
 
 
+[#_get_data_worksheet_metadata]
 == Get Data Worksheet Metadata
 The `metadata` action returns the  Data Worksheet metadata. {connectRepositoryNote}
 
+[#_parameters_3]
 === Parameters
 
 id:: Data Worksheet ID
 
 
+[#_examples_3]
 === Examples
 [source,groovy]
 ----
@@ -65,14 +74,17 @@ id:: Data Worksheet ID
 :ws metadata 1^2^__NULL__^Examples/Hurricane
 ----
 
+[#_list_open_data_worksheets]
 == List open Data Worksheets
 The `list-open` action returns a list of currently open  Data Worksheets. {connectRepositoryNote}
 
+[#_parameters_4]
 === Parameters
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_examples_4]
 === Examples
 [source,groovy]
 ----
@@ -83,9 +95,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_open_data_worksheet]
 == Open Data Worksheet
 The `open` action opens a   Data Worksheet for editing in Visual Composer. {connectRepositoryNote}
 
+[#_parameters_5]
 === Parameters
 
 id:: Data Worksheet ID
@@ -93,6 +107,7 @@ id:: Data Worksheet ID
 parameters:: Parameter  values to pass to Data Worksheet (optional)
 
 
+[#_examples_5]
 === Examples
 [source,groovy]
 ----
@@ -101,15 +116,18 @@ parameters:: Parameter  values to pass to Data Worksheet (optional)
 ----
 
 
+[#_get_data_worksheet]
 == Get Data Worksheet
 The `get` action obtains a handle to a    Data Worksheet. {connectRepositoryNote}
 
+[#_parameters_6]
 === Parameters
 
 id:: Runtime Data Worksheet ID
 
 
 
+[#_examples_6]
 === Examples
 [source,groovy]
 ----
@@ -118,14 +136,17 @@ id:: Runtime Data Worksheet ID
 ----
 
 
+[#_close_data_worksheet]
 == Close Data Worksheet
 The `close` action closes an open     Data Worksheet. {connectRepositoryNote}
 
+[#_parameters_7]
 === Parameters
 
 id:: Runtime Data Worksheet ID
 
 
+[#_examples_7]
 === Examples
 [source,groovy]
 ----
@@ -133,9 +154,11 @@ id:: Runtime Data Worksheet ID
 :ws close 2
 ----
 
+[#_return_data_worksheet_data]
 == Return Data Worksheet Data
 The `data` action obtains data from the primary data block of a     Data Worksheet. See xref:dataworksheet:DataBlockProperties.adoc[] for more information about the primary data block. {connectRepositoryNote}
 
+[#_parameters_8]
 === Parameters
 
 id:: Runtime Data Worksheet ID
@@ -143,6 +166,7 @@ from:: Start row for data retrieval
 rows:: Number of rows to retrieve
 
 
+[#_examples_8]
 === Examples
 [source,groovy]
 ----

@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the depreciation of an asset for accounting year `period` using the *double-declining balance* method or some other factor. {CALCExcelFunctionPage} The rate of depreciation for a given year is `factor/life`. If `factor` is omitted, it is assumed to be 2 (the double-declining balance method).
 
+[#_parameters]
 == Parameters
 cost::			Initial cost of the asset
 salvage::			Salvage value at end of asset life
@@ -20,6 +21,7 @@ factor::			Rate at which the balance declines (default=2)
 
 
 
+[#_example]
 == Example
 Depreciation on a $1,000,000 asset that has a lifetime of 6 years and end-of-life salvage value of $100,000.
 

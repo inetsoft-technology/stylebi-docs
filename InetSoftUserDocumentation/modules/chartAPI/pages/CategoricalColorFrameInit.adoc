@@ -17,6 +17,7 @@ endif::ai[]
 
 Initialize the xref:ColorFrame.adoc[] with a set of categorical values and (optionally) colors.
 
+[#_parameter]
 == Parameter
 val::			array of categorical initialization values, +
 or name of field containing categorical values
@@ -26,6 +27,7 @@ color::			array of colors corresponding to value array
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

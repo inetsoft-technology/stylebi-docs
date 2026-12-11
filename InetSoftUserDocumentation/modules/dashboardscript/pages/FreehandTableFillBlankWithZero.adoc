@@ -11,6 +11,7 @@ endif::ai[]
 
 Populate empty cells of the Freehand Table with zeros. (Empty data cells occur when no results exist corresponding to the row and column headings.)
 
+[#_type]
 == Type
 Boolean:: `true`: use zeros in empty cells +
 `false`: leave empty cells blank
@@ -19,6 +20,7 @@ Boolean:: `true`: use zeros in empty cells +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 fillBlankWithZero = true;

@@ -16,6 +16,7 @@ xref:ChartBindingInfoGetCandleBindingField.adoc[]  to obtain existing binding in
 
 Configure the binding for a xref:dashboard:CandleChart.adoc[]. A candlestick chart displays four different measures, “low,” “high,” “opening,” and “closing,” and is most often used to plot trading information.
 
+[#_parameter]
 == Parameter
 arr::			Array of properties for a candle  chart measure:
 +
@@ -54,6 +55,7 @@ field2::			Optional second operand for a bivariate formula (e.g., correlation).
 
 
 
+[#_example]
 == Example
 To create a candle chart that displays the average high, low, opening, and closing prices by quarter, follow the steps below:
 

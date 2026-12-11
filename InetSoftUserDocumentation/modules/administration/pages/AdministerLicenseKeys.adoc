@@ -8,6 +8,7 @@ Summary: How to add, update, and remove license keys in Enterprise Manager. Ente
 endif::ai[]
 include::ROOT:partial$enterpriseOnly.adoc[]
 
+[#_add_license_key]
 == Add License Key
 To *add* a License Key in Enterprise Manager, follow these steps below:
 
@@ -20,12 +21,14 @@ image::EM_GeneralLicense.png[alt="open License page in General settings"]
 . Press the btn:[Add] button.
 . Enter the new license key and press btn:[OK].
 
+[#_edit_license_key]
 == Edit License Key
 
 To *edit* an existing license key, select the desired license key  and press  btn:[Edit]. Enter a new license key and press btn:[OK].
 
 image::editLicense.png[alt="select license key and press Edit"]
 
+[#_delete_license_key]
 == Delete License Key
 
 To delete a license key, select the desired license key  and press btn:[Delete].

@@ -10,11 +10,13 @@ endif::ai[]
 
 Returns the average of the values in `array1` weighted by the values in the `array2`.
 
+[#_parameters]
 == Parameters
 array1::			Array of numerical, text, and/or Boolean values to average. Text evaluates to 0,  Boolean  `true` evaluates to 1, and  `false` evaluates to 0.
 array2::			Array of weights
 
 
+[#_example]
 == Example
 
 [source,javascript]

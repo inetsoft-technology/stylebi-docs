@@ -20,6 +20,7 @@ endif::ai[]
 Specifies the contents displayed by the Text component in cases when the component is bound to a data field (i.e., displaying an aggregate). If the Text component is not bound to a data field, the `value` property is *undefined* unless explicitly set in script.
 
 
+[#_type]
 == Type
 Number
 
@@ -29,6 +30,7 @@ Number
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Text1.value > 10000) {

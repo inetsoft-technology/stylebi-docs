@@ -15,13 +15,16 @@ Returns the aggregation formula for one of the measures specified by  xref:dashb
 image::commonscript:bindingInfoSetFormula_1.png[alt="crosstab editor showing aggregation formula assigned to a measure"]
 
 
+[#_parameters]
 == Parameters
 measure::			String: Name of a measure
 
+[#_return]
 == Return
 String::			 Name of aggregation method
 
 
+[#_example]
 == Example
 [source,javascript]
 if(Crosstab1.bindingInfo.getFormula('Quantity Purchased')=='Sum'){

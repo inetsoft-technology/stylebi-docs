@@ -27,6 +27,7 @@ Bind the specified field to a xref:chartAPI:TextFrame.adoc[] (text coding).
 
 
 
+[#_parameter]
 == Parameter
 col::			Field to be used for text-coding
 type:: One of the following:  `Chart.STRING`, `Chart.DATE`, or `Chart.NUMBER`
@@ -36,6 +37,7 @@ type:: One of the following:  `Chart.STRING`, `Chart.DATE`, or `Chart.NUMBER`
 
 
 
+[#_examples]
 == Examples
 .Dimension (categorical) field
 [source,javascript]

@@ -16,6 +16,7 @@ Sets the name of the specified cell in a Freehand Table.
 
 
 
+[#_parameter]
 == Parameter
 row:: row index
 col:: column index
@@ -24,6 +25,7 @@ name:: name for the cell
 
 
 
+[#_example]
 == Example
 [source,javascript]
 FreehandTable1.layoutInfo.setCellName(1,0,'state');

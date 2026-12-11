@@ -31,9 +31,11 @@ This property is *readable and writable* for Selection Lists, Selection Trees, a
 TIP: To avoid *overwriting* an existing setting (saved by the designer, or saved by the user in a bookmark),  test to see if the component value has already been set before using `selectedObjects`.  See the third example below.
 
 
+[#_type]
 == Type
 Array::				array of selected option values
 
+[#_examples]
 == Examples
 .Example 1: Read a Selection List
 [source,javascript]

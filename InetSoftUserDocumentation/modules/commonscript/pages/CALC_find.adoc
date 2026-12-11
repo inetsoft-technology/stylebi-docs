@@ -13,6 +13,7 @@ xref:StringObjectLastIndexOf.adoc[] to find the last occurrence of a string.
 
 Returns the location of the *first* occurrence of `string1` within `string2`, starting the search from the position specified by `search_index`.  {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 string1::				A string to find
 string2::				The string in which to search
@@ -20,6 +21,7 @@ search_index:: Location at which to start search (first character has index 1)
 
 
 
+[#_example]
 == Example
 Search within the string “asdqwertasd” starting with the sixth character (“e”), and determine where the substring “asd” appears.
 [source,javascript]

@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the issue *price* per $100 face value for a Treasury bill using the 360-day year convention. The `settlement` and `maturity` dates must be within one calendar year of each other. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 settlement::			Date object: T-bill’s settlement date
 maturity::			Date object: T-bill’s maturity date
@@ -18,6 +19,7 @@ discount::			 T-bill’s discount rate
 
 
 
+[#_example]
 == Example
 Issue price of a Treasury bill with 9.14% discount rate, settlement date of March 31, 2008, and maturity date of June 1, 2008.
 

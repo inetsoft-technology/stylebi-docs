@@ -15,12 +15,14 @@ xref:dashboard:ImageProperties.adoc[] for general information about Image compon
 Sets the transparency (alpha) of the component used as the “pop component”. (See xref:ImagePopComponent.adoc[].)
 
 
+[#_type]
 == Type
 Integer::			Value between 0 (transparent) and 100 (opaque)
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.popAlpha = 50;

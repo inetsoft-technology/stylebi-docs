@@ -17,6 +17,7 @@ xref:dashboard:CalendarProperties.adoc[] for more information on user selection 
 
 Specifies that user selections should be submitted immediately to the server and the Dashboard refreshed with updated data (default). When this feature is disabled, user selections are not submitted until the user explicitly preforms a submit operation. (See xref:dashboard:DynamicallySetProperties.adoc[] and xref:dashboard:SubmitButtonProperties.adoc[] for more information.)
 
+[#_type]
 == Type
 Boolean:: `true`: submit user selections immediately +
 `false`: submit user selections on demand
@@ -25,6 +26,7 @@ Boolean:: `true`: submit user selections immediately +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.submitOnChange = false;

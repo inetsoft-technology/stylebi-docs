@@ -12,9 +12,11 @@ Sets the color of the *cumulative total* line in a xref:dashboard:ParetoChart.ad
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.paretoLineColor = [255,0,0];

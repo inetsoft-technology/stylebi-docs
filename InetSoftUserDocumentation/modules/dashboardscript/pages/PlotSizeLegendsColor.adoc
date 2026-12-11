@@ -12,9 +12,11 @@ Sets the label color within a size-key legend on charts that have *multiple* siz
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.sizeLegends['Sum(Product:Quantity Purchased)'].color = 'red';

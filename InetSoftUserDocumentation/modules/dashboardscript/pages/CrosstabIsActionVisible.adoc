@@ -17,6 +17,7 @@ xref:thisViewsheetIsActionVisible.adoc[] to return Dashboard toolbar button visi
 Returns the visibility/accessibility of the specified end-user Crosstab feature.
 
 
+[#_parameters]
 == Parameters
 name::			name of Crosstab function (String):
 +
@@ -28,6 +29,7 @@ name::			name of Crosstab function (String):
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Crosstab1.isActionVisible('Export')==true) {

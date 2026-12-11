@@ -11,11 +11,13 @@ endif::ai[]
 
 Returns the number of unique combinations in which a set of elements can be combined into groups of a given size. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 totalNumber::			Total number of elements available to combine
 groupNumber::			Size of groups into which elements are combined
 
 
+[#_example]
 == Example
 Number of unique ways that 10 items can be combined into groups of two:
 [source,javascript]

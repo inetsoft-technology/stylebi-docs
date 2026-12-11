@@ -18,6 +18,7 @@ endif::ai[]
 Specifies whether each element group (i.e., bar series) should be stacked independently, or whether all should form a single stack order. {noGetter}
 
 
+[#_parameters]
 == Parameters
 Boolean:: `true`: independent stack order for each group +
 `false`: single stack order for all groups
@@ -26,6 +27,7 @@ Boolean:: `true`: independent stack order for each group +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

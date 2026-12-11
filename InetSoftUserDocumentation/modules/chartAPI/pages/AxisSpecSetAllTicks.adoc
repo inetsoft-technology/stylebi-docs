@@ -10,10 +10,12 @@ endif::ai[]
 
 Specifies whether *tick marks* are displayed at positions where duplicate labels have been suppressed on a xref:TimeScale.adoc[]. When a date format produces the same text for multiple consecutive ticks (for example, formatting monthly data as `'yyyy'` causes every month in the same year to display the same label), the duplicate labels are hidden. This property controls whether tick marks are still drawn at those hidden-label positions.  {noGetter}
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: show tick marks at all positions, including those with suppressed duplicate labels +
 `false`: hide tick marks where duplicate labels have been suppressed
 
+[#_example]
 == Example
 
 .Chart Component Script

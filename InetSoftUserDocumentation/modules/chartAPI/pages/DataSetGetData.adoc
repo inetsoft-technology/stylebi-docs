@@ -26,6 +26,7 @@ Use `dataset.getData(j,i)` with row index `i` and column index `j` to access the
 IMPORTANT: Note the index order: `(column,row)`. In many cases, the xref:chartAPI:Data.adoc[] property is more convenient to use than xref:chartAPI:Dataset.adoc[].
 
 
+[#_parameters]
 == Parameters
 column::			Column index of value to return
 row::			Row index of value to return
@@ -33,6 +34,7 @@ row::			Row index of value to return
 
 
 
+[#_example]
 == Example
 
 

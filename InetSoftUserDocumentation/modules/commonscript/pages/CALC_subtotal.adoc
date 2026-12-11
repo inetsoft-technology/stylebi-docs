@@ -10,6 +10,7 @@ endif::ai[]
 
 Returns the subtotal of an array based on the specified aggregation function. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 functionNumber::				Aggregation function, represented by number:
 +
@@ -31,6 +32,7 @@ array::				Array of numbers
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

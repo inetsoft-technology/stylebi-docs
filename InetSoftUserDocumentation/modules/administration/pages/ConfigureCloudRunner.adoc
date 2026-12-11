@@ -25,6 +25,7 @@ Consider using the cloud runner in the following situations:
 The cloud runner is a deployment-wide setting, not a per-task option. When  cloud-running is configured, *every* scheduled task is dispatched as a cloud job. You cannot run some tasks in-process and others in the cloud runner.
 ====
 
+[#_how_it_works]
 == How It Works
 
 When the cloud runner is configured, each individual scheduled task proceeds as follows when triggered:
@@ -44,6 +45,7 @@ If these are set incorrectly, the cloud runner container will start but will nev
 
 The container also needs access to any resources the task requires -- configured data sources and the key-value/blob storage backend (see xref:Storage.adoc[]), for example. A container that joins the cluster successfully but cannot reach a data source or the storage backend will fail partway through the task rather than at startup.
 
+[#_enable_the_cloud_runner]
 == Enable the Cloud Runner
 
 [WARNING,caption=See also]
@@ -59,6 +61,7 @@ In every case, `dockerImageUri` must point to your own licensed StyleBI Enterpri
 
 IMPORTANT: The `cloudRunner` section is read once when the server and Scheduler start; later changes are not picked up automatically. Be sure to restart both server and Scheduler after making any alterations to the `cloudRunner` section. To revert to the default in-process execution, remove the `cloudRunner` section entirely and restart.
 
+[#_aws_fargate]
 === AWS Fargate
 
 .Fargate Properties for inetsoft.yaml
@@ -77,6 +80,7 @@ cloudRunner:
 
 Use the same VPC subnets and security groups as the StyleBI server so that the runner container can reach the cluster. If credentials are not specified, the task's IAM role is used. Other available settings include `accessKeyId`/`secretAccessKey` (falls back to the task IAM role if omitted), `taskDefinitionArn` (to reuse an existing task definition instead of registering a new one), `family`, `containerName`, `assignPublicIp`, and `logGroup`/`logRegion`/`logStreamPrefix` to send container output to CloudWatch Logs.
 
+[#_azure_container_apps]
 === Azure Container Apps
 
 .Azure Properties for inetsoft.yaml
@@ -97,6 +101,7 @@ cloudRunner:
 
 Use the Container Apps Environment created on the same virtual network as the StyleBI server. If `clientId`/`clientSecret` are omitted, a managed identity (`DefaultAzureCredential`) is used instead. If the image is in a private registry, also set `containerRegistryServer`, `containerRegistryUsername`, and `containerRegistryPassword`.
 
+[#_google_cloud_run]
 === Google Cloud Run
 
 .Google Properties for inetsoft.yaml
@@ -115,6 +120,7 @@ cloudRunner:
 
 Use the VPC network and subnet shared with the StyleBI server. Instead of `serviceAccountFile` (a path to a service account key file), you can set `serviceAccountJson` to a Base64-encoded service account key directly, which is more convenient when the key can't be mounted as a file (for example, when set via a Docker environment variable).
 
+[#_kubernetes]
 === Kubernetes
 
 .Kubernetes Properties for inetsoft.yaml
@@ -132,6 +138,7 @@ Omit `configFilePath` to use the cluster's default in-cluster service account cr
 
 IMPORTANT: The `serviceAccount` used here needs permission to create, get, list, watch, and delete `batch/v1` Jobs in the target namespace -- a missing grant is the most common reason a job never launches. If StyleBI itself was deployed with the StyleBI Kubernetes Operator, this is typically already provisioned for you; if you deployed manually, you'll need to grant it yourself.
 
+[#_docker_localon_premises]
 === Docker (local/on-premises)
 
 .Docker Properties for inetsoft.yaml
@@ -148,6 +155,7 @@ cloudRunner:
 
 This mode launches containers on a local Docker daemon and is intended for development and on-premises deployments rather than a managed cloud platform. Unlike the other providers, `memory` and `memoryReservation` here are raw byte counts (e.g., `2147483648` = 2 GiB), not strings like `"2Gi"`. If the daemon requires TLS, also set `tlsVerify: true`, `certificatePath`, and optionally `configPath`/`apiVersion`. If the image is in a private registry, also set `registryUrl`, `registryUsername`, `registryPassword`, and `registryEmail`. Set `autoRemove: true` to have Docker delete each container automatically after it exits, and `volumes` to mount host paths into it.
 
+[#_monitor_task_execution]
 == Monitor Task Execution
 
 

@@ -13,9 +13,11 @@ xref:dashboard:VisualFormat.adoc[] for more information about setting color.
 
 Specifies the element border colors as an array of four values in the following order: `[top,left,bottom,right]`. Each color can be of one of the types given below.
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 borderColors = [[255,0,0], 0x444444, 'blue', 'black'];

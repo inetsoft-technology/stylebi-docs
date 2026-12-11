@@ -13,12 +13,14 @@ Sets the row group for the specified merged cells in a Freehand Table. See xref:
 
 
 
+[#_parameter]
 == Parameter
 row:: row index
 col:: column index
 name::			Name of the cell representing the row group
 
 
+[#_example]
 == Example
 [source,javascript]
 FreehandTable1.layoutInfo.setMergeRowGroup(1,0,'state');

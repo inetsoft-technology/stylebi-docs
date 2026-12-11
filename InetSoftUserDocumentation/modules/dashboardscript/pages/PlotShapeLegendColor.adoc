@@ -11,9 +11,11 @@ endif::ai[]
 Sets the color for labels within a shape-key legend.
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.shapeLegend.color = [255,0,0];

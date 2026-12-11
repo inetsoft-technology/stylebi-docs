@@ -13,10 +13,12 @@ endif::ai[]
 Returns `true` if the argument has a numerical type, `false` otherwise.
 
 
+[#_parameters]
 == Parameters
 value:: 			A value to test
 
 
+[#_examples]
 == Examples
 [source,javascript]
 isNumber(2.3); // returns true

@@ -9,6 +9,7 @@ endif::ai[]
 
 There are a variety of ways to access the data of a data block from within an expression.  See xref:dataworksheet:CreateNewDataField.adoc[] for information on how to add an expression to a data block.
 
+[#_access_data_in_the_current_row]
 == Access Data in the Current Row
 Formulas run in the scope of the current row. Each cell value on the current row can be accessed by indexing into the `+field+` array using the appropriate column name or column index. The syntax is as follows:
 
@@ -28,6 +29,7 @@ field['quantity'] * field['price']
 
 to produce the product “quantity*price” for every row of the ‘quantity’ and ‘price’ columns.
 
+[#_access_data_on_a_previous_row]
 == Access Data on a Previous Row
 You can reference the values of preceding rows by their relative offset from the current row. This feature is useful when creating differential formulas. The syntax is as follows:
 [source,javascript]
@@ -43,11 +45,13 @@ If you want to compute a running total,  period-over-period difference, or perce
 
 
 
+[#_access_a_column_of_any_data_block]
 == Access a Column of Any Data Block
 You can reference a column with name ‘columnheader’ in a data block having name ‘Tablename’ as follows:
 [source,javascript]
 Tablename['columnheader']
 
+[#_access_data_by_row_index]
 == Access Data by Row Index
 To reference an arbitrary cell in any data block, you can specify the row location with a numeric index:
 [source,javascript]
@@ -63,6 +67,7 @@ Customers['CompanyName'][5]
 
 specifies the value in the 5th row (using 0-based indexing) of the ‘CompanyName’ column in the ‘Customers’ data block.
 
+[#_access_data_by_value_lookup]
 == Access Data by Value Lookup
 
 Since most data blocks are dynamic, referencing a cell by row index (see above) should only be used when a data block contains a single row, or when rows are ranked. It is generally more useful to reference a cell by lookup using the data block’s primary key, as shown here:

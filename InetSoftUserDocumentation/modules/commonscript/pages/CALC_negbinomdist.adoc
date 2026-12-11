@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the negative binomial distribution, the probability that there will be `number_f` failures before the `number_s`-th success in a series of independent Bernoulli trials, when the constant probability of a success is `probability_s`. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 number_s::			Number of successes in trials
 number_f::			Number of failures preceding the `number_s`-th success
@@ -20,6 +21,7 @@ probability_s::			Probability of success on each trial
 
 
 
+[#_example]
 == Example
 Probability that there will be 10 failures preceding the fifth success in a series of trials having 25% chance of success on any given trial:
 

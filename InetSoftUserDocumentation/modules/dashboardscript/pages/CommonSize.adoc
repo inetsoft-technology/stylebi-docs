@@ -12,9 +12,11 @@ endif::ai[]
 
 Specifies the width and height of a component in terms of pixels. Fractional values for width and height are rounded down to the next lowest integer. This property does not take effect in the design view of Visual Composer and does not apply to components within a Selection Container.
 
+[#_type]
 == Type
 https://download.oracle.com/javase/7/docs/api/index.html?java/awt/Dimension.html[java.awt.Dimension]::			`java.awt.Dimension(width,height)`
 
+[#_example]
 == Example
 [source,javascript]
 ----

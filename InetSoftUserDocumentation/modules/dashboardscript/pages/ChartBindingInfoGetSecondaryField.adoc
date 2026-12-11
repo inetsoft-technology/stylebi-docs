@@ -14,6 +14,7 @@ xref:dashboardscript:ChartBindingInfoSetSecondaryField.adoc[]  to set the bindin
 
 Get the secondary field used in a bivariate aggregation method (e.g., correlation, covariance, etc.).
 
+[#_parameter]
 == Parameter
 col::			Field for which to obtain secondary field
 binding::			Field binding, one of the following constants:
@@ -25,11 +26,13 @@ include::commonscript:partial$fieldBindingConstant.adoc[]
 
 
 
+[#_returns]
 == Returns
 String::			Field name
 
 
 
+[#_example]
 == Example
 For primary field "`Price`" bound to the Y-axis:
 [source,javascript]

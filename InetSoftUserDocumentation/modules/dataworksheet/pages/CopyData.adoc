@@ -9,6 +9,7 @@ endif::ai[]
 
 There are two ways to copy a data block, by using a regular copy, or by using a mirror copy.  The following sections explain these methods.
 
+[#_create_a_regular_copy]
 == Create a Regular Copy
 
 To create a *regular copy* of an existing data block or data block flow, follow these steps:
@@ -25,6 +26,7 @@ The new data block(s) are an exact copy of the existing data block(s), but are c
 
 NOTE: You can also create a copy by clicking and dragging on the selected data block or data blocks while holding down the {buttonCtrl} key.
 
+[#_create_a_mirror_copy]
 == Create a Mirror Copy
 
 A mirrored table looks just like a regular copy, but remains linked to the original table. A mirrored table is useful when you want to manipulate data in a table without affecting dependent assets. In this case, you can mirror the original table and then work with the mirrored copy instead of the original.

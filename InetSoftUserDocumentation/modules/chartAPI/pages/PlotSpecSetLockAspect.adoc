@@ -10,6 +10,7 @@ endif::ai[]
 
 Specifies that the original image aspect ratio should be retained, with coordinate scaling adapted to the image. If set to `false` (default), the image is resized to fit the existing coordinate scaling.
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: keep original aspect ratio +
 `false`: change ratio to fit plot area (default)
@@ -19,6 +20,7 @@ Boolean:: `true`: keep original aspect ratio +
 
 
 
+[#_example]
 == Example
 
 

@@ -12,10 +12,12 @@ Separates the slices of a xref:dashboard:PieChart.adoc[] by a small gap.
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: explode pie +
 `false`: do not explode pie
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.pieExploded = true

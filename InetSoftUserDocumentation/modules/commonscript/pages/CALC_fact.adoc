@@ -12,6 +12,7 @@ endif::ai[]
 
 Returns the factorial of a number. (The factorial of 0 is 1 by definition.) {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 number::			Non-negative value stem:[n] for which to compute factorial stem:[n!]. Any fractional component is ignored.
 
@@ -19,6 +20,7 @@ number::			Non-negative value stem:[n] for which to compute factorial stem:[n!].
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

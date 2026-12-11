@@ -10,6 +10,7 @@ endif::ai[]
 
 The `createTreeMap()` function generates a xref:dashboard:TreemapChart.adoc[].
 
+[#_parameters]
 == Parameters
 colorDim::			Name of dimension column whose values should be represented by color.
 sizeCol::	Name of measure column whose values should determine the box size.
@@ -25,6 +26,7 @@ ydims:: Array of dimensions (from among `colorDim` and `treeDims`) to be used to
 
 
 
+[#_example]
 == Example
 
 

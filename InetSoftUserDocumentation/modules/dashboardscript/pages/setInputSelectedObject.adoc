@@ -27,11 +27,13 @@ TIP: To open the '`Dashboard Properties`' dialog box, right-click on the embedde
 If you place the script that accesses `setInputSelectedObject()` in the  *Script* tab of the '`Dashboard Properties`' dialog box (shown above), you do not need to qualify it with the Dashboard name.
 
 
+[#_parameters]
 == Parameters
 componentName:: Name of a Form component in the embedded Dashboard.
 
 value:: Value to set in the Form component. This should be one of the valid values for that Form component (i.e., one of the values specified in the *List Values* section of the component '`Properties`' dialog box).
 
+[#_example]
 == Example
 Set Form component '`metricRadioButton`' in *embedded Dashboard* '`Dashboard3`'  to the *value selected* in Form component '`parentRadioButton`' in the host Dashboard.  See xref:dashboardscript:CommonSelectedObject.adoc[] for more information on obtaining Form selection:
 [source,javascript]

@@ -10,12 +10,14 @@ include::ROOT:partial$rightClickOptions.adoc[]
 
 The following sections describe ways that you can modify the columns of a data block.
 
+[#_find_a_column]
 == Find a Column
 
 To *search for a column*, press the {buttonSearchColumns}  in the bottom panel toolbar, and type the column name or any part of the column name. This will scroll the table to a matching column. If there are multiple matches, press the arrows to cycle through the matches. Press the {buttonClearSearch}  to clear the search term.
 
 image::searchColumn.png[alt="press Search Columns button and type column name to find a column"]
 
+[#_change_a_column_name]
 == Change a Column Name
 To *change a column name*, select the data block and double-click the column header in the bottom panel. To display long column names, press the {buttonWrapColumnHeaders}. Press again to hide long names.
 
@@ -88,6 +90,7 @@ To *reposition multiple columns*, press the {buttonReorderTableColumns}  in the 
 
 image::reorderColumns.png[alt="Reorder Columns dialog with Up Down Move to Top and Bottom buttons"]
 
+[#_hide_a_column]
 == Hide a Column
 
 To *hide a column*, press the {buttonVisibility}  in the column header, or press the {buttonActions}  and select ‘Hide Column’ from the menu. To show the column again, press the {buttonVisibility}  again or press the {buttonActions}  and select ‘Show Column’ or ‘Show All Columns’ from the menu.

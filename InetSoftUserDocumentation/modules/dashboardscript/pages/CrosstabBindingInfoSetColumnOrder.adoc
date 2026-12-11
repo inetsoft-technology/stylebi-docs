@@ -15,6 +15,7 @@ image::commonscript:bindingInfoSetColumnOrder.png[alt="crosstab editor showing s
 
 
 
+[#_parameters]
 == Parameters
 sort_field::			String: Name of a column to sort
 header::			`StyleConstant.ROW_HEADER` or +
@@ -61,6 +62,7 @@ measure::			String: Formula for by-value sorting:
 
 
 
+[#_example]
 == Example
 
 . Create a new Dashboard based on the ‘Sales Explore’ Data Worksheet.

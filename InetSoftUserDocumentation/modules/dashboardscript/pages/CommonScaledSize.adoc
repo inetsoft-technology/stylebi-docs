@@ -12,10 +12,12 @@ include::partial$readOnly.adoc[]
 
 For cases when the ‘Scale to Screen’ option (see xref:dashboard:DashboardOptions.adoc[]) is enabled, returns the final rendered size of  a component in terms of pixels.   This property returns `null` within the design view of Visual Composer and whenever ‘Scale to Screen’ is not enabled.
 
+[#_type]
 == Type
 {javaawtDimension} object: `java.awt.Dimension(width,height)`
 
 
+[#_example]
 == Example
 [source,javascript]
 alert(Chart1.scaledSize)

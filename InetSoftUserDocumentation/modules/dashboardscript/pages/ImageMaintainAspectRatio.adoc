@@ -16,12 +16,14 @@ endif::ai[]
 When xref:ImageScaleImage.adoc[] is enabled, `maintainAspectRatio` specifies that the overall proportions of the image are maintained during scaling. When disabled, the image will scale to the dimensions of the component boundary using the 9-cell method (see xref:ImageScale9.adoc[]).
 
 
+[#_type]
 == Type
 Boolean:: `true`: keep proportions constant +
 `false`: allow image to fill component boundary
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.maintainAspectRatio = false;

@@ -10,6 +10,7 @@ endif::ai[]
 
 The summarization formulas below are available for Crosstab and Chart scripting.
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants below:
 
@@ -32,6 +33,7 @@ xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants b
 
 
 
+[#_example]
 == Example
 [source,javascript]
 formula = StyleConstant.AVERAGE_FORMULA;

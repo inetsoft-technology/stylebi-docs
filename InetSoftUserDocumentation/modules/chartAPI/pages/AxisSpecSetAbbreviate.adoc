@@ -11,10 +11,12 @@ endif::ai[]
 Specifies that the common prefix of xref:chartAPI:TimeScale.adoc[] labels should be omitted to conserve space. This property is only observed when a *Date format* is specified. {noGetter}
 
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: drop common prefixes +
 `false`: do not drop prefixes
 
+[#_example]
 == Example
 
 

@@ -10,10 +10,12 @@ endif::ai[]
 
 Specifies the fields to which the xref:Scale.adoc[] should be applied.  The corresponding “getter” function is `getFields()`.
 
+[#_parameter]
 == Parameter
 field::			One or more comma-separated strings, each containing a column name, or an array of column names. If the field names were already passed to the xref:Scale.adoc[] constructor, *do not* call `setFields`.
 
 
+[#_example]
 == Example
 
 .Chart Component Script

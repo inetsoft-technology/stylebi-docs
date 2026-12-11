@@ -10,11 +10,13 @@ endif::ai[]
 
 Forces the immediate computation of the automatic scale attributes. The `init()` method is only required if you need to access automatically-computed xref:Scale.adoc[] attributes within your Chart script. These attributes are not available within a script until the scale is initialized via the `init()` method.
 
+[#_parameter]
 == Parameter
 dataset::			The Chart xref:Dataset.adoc[] attribute
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

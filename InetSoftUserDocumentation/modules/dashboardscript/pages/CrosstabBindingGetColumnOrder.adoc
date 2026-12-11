@@ -17,11 +17,13 @@ image::commonscript:bindingInfoSetColumnOrder_1.png[alt="crosstab editor showing
 
 
 
+[#_parameters]
 == Parameters
 sort_field::			String: Name of a sorted column
 header::			`StyleConstant.ROW_HEADER` or +
 `StyleConstant.COLUMN_HEADER`
 
+[#_returns]
 == Returns
 Integer
 
@@ -30,6 +32,7 @@ Integer
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if(Crosstab1.bindingInfo.getColumnOrder('Category',StyleConstant.ROW_HEADER)==StyleConstant.SORT_VALUE_DESC) {

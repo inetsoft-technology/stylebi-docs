@@ -15,6 +15,7 @@ Draws a set of horizontal or vertical lines on the chart to mark the specified n
 include::ROOT:partial$targetLinesGraphForm.adoc[]
 
 
+[#_parameter]
 == Parameter
 measure::			Name of measure on which to draw standard deviation lines
 colors::			Color (see xref:PlotValueColor.adoc[]) or array of colors to fill areas between standard deviation lines
@@ -37,6 +38,7 @@ labelColor::				The color (see xref:PlotValueColor.adoc[]) to apply to all line 
 
 
 
+[#_example]
 ==  Example
 [source,javascript]
 ----

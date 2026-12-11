@@ -11,12 +11,14 @@ endif::ai[]
 Sets the format for data values displayed within a shape-key legend (on charts that have *multiple* shape legends).
 
 
+[#_type]
 == Type
 include::commonscript:partial$dataFormats.adoc[]
 
 For the Date, Decimal, and Message formats, use the xref:CommonFormatSpec.adoc[]  property to assign a format specification using the appropriate masks: `[formatType, formatSpec]`.  See the examples below.
 
 
+[#_examples]
 == Examples
 
 [source,javascript]

@@ -16,6 +16,7 @@ xref:dashboard:GaugeProperties.adoc[] for general information about Output compo
 
 Specifies whether the Gauge displays a digital representation of the current reading. (This applies only to Gauge faces that support a digital display.)
 
+[#_type]
 == Type
 Boolean::	`true`: display digital measure (default) +
 `false`: hide digital display
@@ -24,6 +25,7 @@ Boolean::	`true`: display digital measure (default) +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Gauge1.labelVisible = false;

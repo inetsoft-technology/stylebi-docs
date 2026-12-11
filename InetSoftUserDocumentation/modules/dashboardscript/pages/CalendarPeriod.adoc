@@ -15,12 +15,14 @@ IMPORTANT: This property is retained for backwards compatibility.  To perform da
 Specifies whether the two panels of a Calendar in xref:CalendarDoubleCalendar.adoc[] mode represent a period comparison or a simple date range.
 
 
+[#_type]
 == Type
 Boolean::	`true`: display date comparison +
 `false`: disable date range (default)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.period = true;

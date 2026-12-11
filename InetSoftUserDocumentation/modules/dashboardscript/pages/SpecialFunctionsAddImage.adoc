@@ -16,11 +16,13 @@ image::commonscript:addImage1.png[alt="Image Properties dialog box showing Uploa
 
 After the image is added to the ‘Uploaded’ folder, you can display the image in any Image component by selecting its label the ‘Image Properties’ dialog box, or by assigning the label to the Image component’s xref:ImageImage.adoc[] property, as shown in the example below.
 
+[#_parameters]
 == Parameters
 
 name:: Label under which the image should be listed in the ‘Uploaded’ folder
 image::			An image object, such as provided by xref:commonscript:getImage.adoc[]
 
+[#_example]
 == Example
 
 .Make inetsoft.png available in Uploads  with label “Logo”

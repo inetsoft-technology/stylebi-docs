@@ -16,9 +16,11 @@ endif::ai[]
 
 Retrieves the size of the “hole” used with the `PolarCoord.PLUS` option for xref:PolarCoordSetType.adoc[].  The corresponding “setter” function is xref:chartAPI:PolarCoordSetHoleRatio.adoc[].
 
+[#_returns]
 == Returns
 A number between 0 and 1, indicating the fraction of the outer plot radius occupied by the center hole.
 
+[#_example]
 == Example
 
 .Chart Component Script

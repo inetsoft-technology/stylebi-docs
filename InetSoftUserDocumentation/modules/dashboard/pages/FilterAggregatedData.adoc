@@ -18,6 +18,7 @@ xref:dataworksheet:FilterData.adoc[], in xref:dataworksheet:PrepareYourData.adoc
 Filter components such as Selection Lists (see xref:AddFilterComponents.adoc[]) and filter Conditions (see xref:AddConditions.adoc[]) generally apply to data before it has been grouped and aggregated in a Chart or Crosstab. To filter data *_after_* it has been grouped and aggregated, use an aggregate-type Range Slider or use an ad hoc filter, as described below.
 
 
+[#_filter_aggregated_data_with_range_slider]
 == Filter Aggregated Data with Range Slider
 You can use a Range Slider to filter the post-aggregate data displayed by a Chart or Crosstab. To do this, follow the steps below:
 
@@ -36,6 +37,7 @@ image::Range Slider Assemblies.png[alt="select components node in range slider d
 This Range Slider will now filter the post-aggregate values in the selected Chart or Crosstab.
 
 
+[#_filter_aggregated_data_with_ad_hoc_filter]
 == Filter Aggregated Data with Ad Hoc Filter
 
 [.videotitle]

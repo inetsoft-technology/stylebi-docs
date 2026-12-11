@@ -14,11 +14,13 @@ endif::ai[]
 Replace the specified label on the axis with an alias.
 include::partial$axisShortcut.adoc[]
 
+[#_parameters]
 == Parameters
 value::			Value (string) to be replaced
 alias::			Replacement string
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Customer:City'].setLabelAlias('New Brunswick','New Bruns');

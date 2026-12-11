@@ -18,6 +18,7 @@ To modify the basic properties of a Chart element, simply specify the desired pr
 
 TIP: Whenever possible, use the syntax auto-completion feature to enter legitimate property names and values.
 
+[#_modify_chart_style]
 == Modify Chart Style
 To modify the style of a chart in script (e.g., line, bar, pie, etc.), use the xref:dashboardscript:PlotChartStyle.adoc[] attribute:
 
@@ -37,6 +38,7 @@ else if (parameter['Chart Style'] == 'line') {
   Chart1.chartStyle = Chart.CHART_LINE;
 }
 
+[#_modify_axis_title_text]
 == Modify Axis Title Text
 To modify axis title text, use xref:dashboardscript:AxisXTitleText.adoc[] (xref:dashboardscript:AxisX2TitleText.adoc[]) and xref:dashboardscript:AxisYTitleText.adoc[]  (xref:dashboardscript:AxisY2TitleText.adoc[]).
 
@@ -47,6 +49,7 @@ Chart1.x2Title.text = 'Text to go above top X-axis';
 
 TIP: Use auto-complete for correct syntax.
 
+[#_modify_axis_properties]
 == Modify Axis Properties
 [WARNING, caption=see Also]
 ====

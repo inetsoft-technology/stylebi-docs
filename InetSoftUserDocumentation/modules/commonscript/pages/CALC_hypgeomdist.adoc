@@ -12,6 +12,7 @@ endif::ai[]
 Returns the value of the *hypergeometric distribution*, the probability of `sample_s` successes in a sample of size `number_sample` (drawn without replacement), where the population of size `number_population` has `population_s` successes. {CALCExcelFunctionPage}
 
 
+[#_parameters]
 == Parameters
 sample_s::				Number of successes in sample
 number_sample::				Sample size
@@ -20,6 +21,7 @@ number_population::	Population size
 
 
 
+[#_example]
 == Example
 Probability of 1 success in a sample of size 4 (drawn without replacement), where the population of size 20 has 8 successes:
 

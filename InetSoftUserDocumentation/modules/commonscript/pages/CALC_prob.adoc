@@ -10,6 +10,7 @@ endif::ai[]
 
 Returns the probability that a value falls between `lower_limit` and `upper_limit` (inclusive) based on the discrete probabilities in `arrayProb`. The probability is computed by adding together the probabilities in `arrayProb` corresponding to the values in `array_x` that fall in the specified range. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array_x::			Array of values corresponding to probabilities in `arrayProb`
 arrayProb::			Array of probabilities corresponding to values in `array_x`. Sum of probabilities must be 1 or less.
@@ -18,6 +19,7 @@ arrayProb::			Array of probabilities corresponding to values in `array_x`. Sum o
 
 
 
+[#_example]
 == Example
 Given values pass:[{0,1,2,3}] with associated probabilities pass:[{0.2, 0.3, 0.1, 0.4}], find the probability that a value lies between 1 and 3 (inclusive).
 

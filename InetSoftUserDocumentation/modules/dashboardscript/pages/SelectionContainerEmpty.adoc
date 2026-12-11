@@ -22,12 +22,14 @@ Returns `true` if the Selection Container contains no filters. Returns `false` i
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: Selection Container is empty +
 `false`: Selection Container is not empty
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if(CurrentSelection1.empty) {

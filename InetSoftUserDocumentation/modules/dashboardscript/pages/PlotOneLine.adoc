@@ -14,10 +14,12 @@ NOTE: Requires the ‘Show Lines’ property to be enabled for the Chart.
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: use single line +
 `false`: use separate lines
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.oneLine = true;

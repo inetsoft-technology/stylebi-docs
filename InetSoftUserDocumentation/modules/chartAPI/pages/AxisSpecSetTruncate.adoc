@@ -10,10 +10,12 @@ endif::ai[]
 
 Specifies whether axis labels are truncated with [`..`] when there is insufficient space to display the full text. When `false`, crowded labels may instead be hidden, overlapped, or rotated. {noGetter}
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: truncate labels that do not fit (default) +
 `false`: do not truncate labels (crowded labels may be hidden or rotated)
 
+[#_example]
 == Example
 
 .Chart Component Script

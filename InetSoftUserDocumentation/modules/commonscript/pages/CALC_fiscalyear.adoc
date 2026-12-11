@@ -11,6 +11,7 @@ endif::ai[]
 
 For a fiscal calendar defined by an arbitrary start date, returns the fiscal year corresponding to the specified `date` as a number, e.g., “2014”. The `startMonth` and optional `startDay` determine the starting point of the fiscal year.
 
+[#_parameters]
 == Parameters
 date:: 			Date object to be converted to fiscal year.
 startMonth:: 			Integer specifying the starting month of the fiscal calendar.
@@ -24,6 +25,7 @@ timeZone::			Time zone for fiscal year start date, a valid time zone identifier 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

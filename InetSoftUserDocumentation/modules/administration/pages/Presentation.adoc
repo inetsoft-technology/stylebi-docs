@@ -696,6 +696,7 @@ image::Figure 45.png[alt="PDF settings page with compress and font options"]
 
 . Press btn:[Apply].
 
+[#_pdf_options]
 === PDF Options
 Compress Options::
 [square]
@@ -719,6 +720,7 @@ Other Options::
 * *Keep Hyperlinks in PDF*: Specifies that hyperlinks will be created in the PDF file. Disabling this option will turn off hyperlink generation and speed up the PDF generation process.
 
 
+[#_pdf_security]
 === PDF Security
 To add security encryption to a PDF file exported by StyleBI, use the following script in the onRefresh handler.
 

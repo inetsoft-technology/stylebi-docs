@@ -13,12 +13,14 @@ xref:StringObjectLastIndexOf.adoc[] to find the final occurrence of a string.
 
 Returns the starting index of the first occurrence of `find_string` within `search_string`. The function returns `-1` if `find_string` is not found. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 find_string::			The substring to locate within `search_string`
 search_string::			The string in which to search
 start_num::			Index in `search_string` at which to begin searching
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

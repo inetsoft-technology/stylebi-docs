@@ -13,9 +13,11 @@ Manage physical views in script by using the `:physicalmodel` or equivalent `:pm
 include::partial$adminConsoleOptionalParams.adoc[]
 
 
+[#_list_available_physical_views]
 == List Available Physical Views
 The `list-models` action lists the available physical views. {connectRepositoryNote}
 
+[#_parameters]
 === Parameters
 datasource:: Data source for which to list views (optional)
 
@@ -23,6 +25,7 @@ physicalmodel:: Physical view for which to list extended physical views (optiona
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples]
 === Examples
 [source,groovy]
 ----
@@ -41,9 +44,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_rename_physical_view]
 == Rename Physical View
 The `rename-model` action renames a  physical view. {connectRepositoryNote}
 
+[#_parameters_2]
 === Parameters
 datasource:: Data source on which physical view is defined
 
@@ -56,6 +61,7 @@ description:: Description for physical view (optional)
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_2]
 === Examples
 [source,groovy]
 ----
@@ -69,9 +75,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_create_physical_view]
 == Create Physical View
 The `create-model` action creates a  physical view. {connectRepositoryNote}
 
+[#_parameters_3]
 === Parameters
 
 datasource:: Data source on which new physical view should be defined
@@ -88,6 +96,7 @@ connection:: Connection for multi-tenant environment. (See xref:EnableMultiTenan
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_3]
 === Examples
 [source,groovy]
 ----
@@ -95,9 +104,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 :pm create-model "f1/org1" 'pv_org111' --organizationid organization1
 ----
 
+[#_remove_physical_view]
 == Remove Physical View
 The `remove-model` action deletes a  physical view. {connectRepositoryNote}
 
+[#_parameters_4]
 === Parameters
 
 
@@ -111,6 +122,7 @@ parentModel:: Name of base physical view for extended physical view. (optional)
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_4]
 === Examples
 [source,groovy]
 ----
@@ -123,9 +135,11 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 
 
 
+[#_open_physical_view]
 == Open Physical View
 The `open-model` action opens a  physical view for editing. {connectRepositoryNote}
 
+[#_parameters_5]
 === Parameters
 
 datasource:: Data source on which  physical view is defined
@@ -136,6 +150,7 @@ parentModel:: Name of base physical view for extended physical view. (optional)
 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
+[#_examples_5]
 === Examples
 [source,groovy]
 ----
@@ -146,66 +161,80 @@ organizationid:: Organization ID for multi-tenant environment.  (See xref:Enable
 :pm open-model 'Examples/Orders' '(Default Connection)' --parentModel 'Order View' --organizationid organization1
 ----
 
+[#_get_physical_view]
 == Get Physical View
 The `get-model` action returns a handle to the  physical view. {connectRepositoryNote}
 
+[#_parameters_6]
 === Parameters
 
 id:: Physical view ID
 
 
+[#_examples_6]
 === Examples
 [source,groovy]
 ----
 :pm get-model 1
 ----
 
+[#_save_physical_view]
 == Save Physical View
 The `save-model` action save a  physical view. {connectRepositoryNote}
 
+[#_parameters_7]
 === Parameters
 
 id:: Physical view ID
 
 
+[#_examples_7]
 === Examples
 [source,groovy]
 ----
 :pm save-model 1
 ----
 
+[#_close_physical_view]
 == Close Physical View
 The `close-model` action closes a  physical view. {connectRepositoryNote}
 
+[#_parameters_8]
 === Parameters
 
 id:: Physical view ID
 
 
+[#_examples_8]
 === Examples
 [source,groovy]
 ----
 :pm close-model 1
 ----
 
+[#_add_table_to_physical_view]
 == Add Table to Physical View
 The `add-table` action adds a new table to the   physical view. {connectRepositoryNote}
 
+[#_parameters_9]
 === Parameters
 
 id:: Physical view ID
 baseTable:: Table to add
 
 
+[#_examples_9]
 === Examples
 [source,groovy]
 ----
 :pm add-table 1 "CUSTOMERS"
 ----
 
+[#_remove_table_from_physical_view]
 == Remove Table from Physical View
 The `remove-table` action removes a  table from the   physical view. {connectRepositoryNote}
 
+[#_parameters_10]
 === Parameters
 
 id:: Physical view ID
@@ -213,6 +242,7 @@ qualifiedName:: The fully qualified name of the table to remove
 name:: The name of the table to remove
 
 
+[#_examples_10]
 === Examples
 [source,groovy]
 ----
@@ -220,9 +250,11 @@ name:: The name of the table to remove
 ----
 
 
+[#_create_inline_view]
 == Create Inline View
 The `create-view` action creates an inline view from provided SQL. {connectRepositoryNote}
 
+[#_parameters_11]
 === Parameters
 
 id:: Physical view ID
@@ -230,15 +262,18 @@ name:: Name for inline view
 sql:: SQL instruction to generate inline view
 
 
+[#_examples_11]
 === Examples
 [source,groovy]
 ----
 :pm create-view id cview1 'select * from SA.ORDERS'
 ----
 
+[#_create_join]
 == Create Join
 The `create-join` action creates a join between tables in the physical view. {connectRepositoryNote}
 
+[#_parameters_12]
 === Parameters
 
 id:: Physical view ID
@@ -246,6 +281,7 @@ table:: Fully-qualified name of the table
 join:: The join definition
 
 
+[#_examples_12]
 === Examples
 [source,groovy]
 ----
@@ -267,9 +303,11 @@ join1 = PhysicalTableDelegate.join {
 :pm create-join id cview1 join1
 ----
 
+[#_remove_join]
 == Remove Join
 The `remove-join` action deletes a join. {connectRepositoryNote}
 
+[#_parameters_13]
 === Parameters
 
 id:: Physical view ID
@@ -277,6 +315,7 @@ table:: Name of the table containing the join
 index:: Index of join to remove
 
 
+[#_examples_13]
 === Examples
 [source,groovy]
 ----
@@ -285,9 +324,11 @@ index:: Index of join to remove
 ----
 
 
+[#_create_an_alias_table]
 == Create an Alias Table
 The `create-alias` action creates an alias table.  See xref:user:EditPhysicalView.adoc#AliasSingleTable[Alias a Single Table] for information about the role of aliases in a physical view. {connectRepositoryNote}
 
+[#_parameters_14]
 === Parameters
 
 id:: Physical view ID
@@ -295,6 +336,7 @@ table:: Name of table to alias
 alias:: Name of alias table
 
 
+[#_examples_14]
 === Examples
 [source,groovy]
 ----
@@ -303,9 +345,11 @@ alias:: Name of alias table
 ----
 
 
+[#_rename_an_alias_table]
 == Rename an Alias Table
 The `rename-alias` action renames an alias table.  See xref:user:EditPhysicalView.adoc#AliasSingleTable[Alias a Single Table] for information about the role of aliases in a physical view. {connectRepositoryNote}
 
+[#_parameters_15]
 === Parameters
 
 id:: Physical view ID
@@ -313,6 +357,7 @@ oldName:: Old name of alias table
 newName:: New name of alias table
 
 
+[#_examples_15]
 === Examples
 [source,groovy]
 ----
@@ -320,9 +365,11 @@ newName:: New name of alias table
 :pm rename-alias 2 cview1_alias1 cview1_alias1_rename
 ----
 
+[#_update_auto_alias_properties]
 == Update Auto-Alias Properties
 The `update-auto-aliasing` action changes properties of auto-alias tables.  See xref:user:EditPhysicalView.adoc#AliasSingleTable[Alias a Single Table] for information about the role of aliases in a physical view. {connectRepositoryNote}
 
+[#_parameters_16]
 === Parameters
 
 id:: Physical view ID
@@ -330,6 +377,7 @@ table:: Table that has been aliased
 aliases:: Auto-alias information
 
 
+[#_examples_16]
 === Examples
 [source,groovy]
 ----
@@ -343,9 +391,11 @@ aliases = [PhysicalTableDelegate.autoAlias {
 :pm update-auto-aliasing 0 'SA.CUSTOMERS' aliases
 ----
 
+[#_list_tables]
 == List Tables
 The `list-tables` action lists tables of an extended physical view.  See xref:user:ExtendPhysicalView.adoc[] for more information about extended physical views. {connectRepositoryNote}
 
+[#_parameters_17]
 === Parameters
 
 datasource:: Datasource name for which to list tables
@@ -356,6 +406,7 @@ name:: The name of the table to match (optional)
 organizationid:: Organization ID (optional)
 
 
+[#_examples_17]
 === Examples
 [source,groovy]
 ----
@@ -370,9 +421,11 @@ organizationid:: Organization ID (optional)
 ----
 
 
+[#_list_table_column]
 == List Table Column
 The `list-columns` action lists the columns of specified tables {connectRepositoryNote}
 
+[#_parameters_18]
 === Parameters
 
 
@@ -380,6 +433,7 @@ tablepath:: Path to the table
 organizationid:: Organization ID (optional)
 
 
+[#_examples_18]
 === Examples
 [source,groovy]
 ----

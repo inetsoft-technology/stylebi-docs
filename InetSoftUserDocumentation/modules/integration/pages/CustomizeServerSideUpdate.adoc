@@ -11,6 +11,7 @@ To force a Dashboard to refresh its data at a specified interval, simply select 
 
 You can further customize the update behavior by configuring the Dashboard to refresh in response to a particular external event. For example, your database can issue a refresh command to a Dashboard in response to a database event such as a data update.
 
+[#_custom_server_side_update]
 == Custom Server-Side Update
 To customize server-side update, follow the steps below:
 
@@ -115,6 +116,7 @@ public class DataChangeClient {
 +
 This will update the specified Dashboard after the interval specified by the ‘Refresh delay’ field in the ‘Dashboard Options’ dialog box.
 
+[#_walkthrough_custom_server_side_update]
 == Walkthrough: Custom Server-Side Update
 
 In the following example, you will create a Dashboard that receives its data from an Embedded Table in a Data Worksheet. You will then configure the Dashboard to automatically update when the `DataChangeClient` is triggered.

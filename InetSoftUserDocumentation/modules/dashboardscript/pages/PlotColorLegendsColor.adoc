@@ -10,9 +10,11 @@ endif::ai[]
 
 Sets the label color within a color-key legend (on charts that have *multiple* color legends).
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.colorLegends['Sum(Product:Quantity Purchased)'].color = 'red';

@@ -10,6 +10,7 @@ endif::ai[]
 
 This section explains how to restrict the actions that a user can perform in the User Portal based on user, group, or role.
 
+[#_built_in_role_permissions]
 == Built-In Role Permissions
 
 StyleBI includes the following built-in roles with predefined permissions. You can create additional roles and customize permissions as needed. See xref:CreateRole.adoc[] and the sections below for more information.
@@ -50,6 +51,7 @@ a|
 
 |===
 
+[#_set_new_permissions]
 == Set New Permissions
 
 The procedure for setting object permissions (Actions) is the same for all components.  For example, to set permissions for the ‘Bookmark’ feature, follow the steps below:
