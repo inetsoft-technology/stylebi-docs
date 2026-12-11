@@ -17,6 +17,7 @@ endif::ai[]
 Specifies the static texture for graphical elements in element script . If the data in the column assigned by the inherited xref:VisualFrameSetField.adoc[] function are `GTexture` numbers, these data values are used instead of the `setTexture()` setting. You can also set this using the `bindingInfo.textureFrame.texture`  property syntax in *onRefresh* script . See xref:#Example2[] below.  The corresponding “getter” function is `getTexture()`.
 
 
+[#_parameter]
 == Parameter
 value::
 include::commonscript:partial$gTexture.adoc[]
@@ -35,6 +36,7 @@ include::commonscript:partial$gTexture.adoc[]
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

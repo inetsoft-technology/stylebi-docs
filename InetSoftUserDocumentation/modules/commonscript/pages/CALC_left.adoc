@@ -10,12 +10,14 @@ endif::ai[]
 
 Returns `num_char` number of characters from the *left side* of `string`. {CALCExcelFunctionPage} To extract a substring with arbitrary starting and ending indexes, use xref:StringObjectsubString.adoc[] or xref:CALC_mid.adoc[].
 
+[#_parameters]
 == Parameters
 string::			A string from which to extract characters
 num_chars::			Size of substring to extract, starting from left-most character
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

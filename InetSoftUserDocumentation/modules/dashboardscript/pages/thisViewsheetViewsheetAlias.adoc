@@ -13,6 +13,7 @@ include::partial$readOnly.adoc[]
 
 Returns the Dashboard alias.  See xref:administration:Repository.adoc[] in xref:administration:ManageServer.adoc[] for information on how to set an alias for a Dashboard. See xref:parameter.adoc[] to obtain other environment information in script.
 
+[#_example]
 == Example
 [source,javascript]
 alert('This Dashboard is displayed in the repository as ' + thisViewsheet.viewsheetAlias);

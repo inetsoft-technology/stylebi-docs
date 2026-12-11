@@ -18,11 +18,13 @@ Specifies the highest value in the range. For xref:PointElement.adoc[] and xref:
 
 For example, if `largest=50` and `max=100`, the largest value in the bound column is displayed at one half of the maximum allowable size. The value of `largest` should be less than the value of `max`. You can also set this using the `bindingInfo.sizeFrame.largest`  property syntax in *onRefresh* script. See xref:#Example2[] below.  The corresponding “getter” function is `getLargest()`.
 
+[#_parameter]
 == Parameter
 value::			Number of pixels, or relative size
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

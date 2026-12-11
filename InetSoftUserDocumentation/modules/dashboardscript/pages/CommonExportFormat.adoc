@@ -20,9 +20,11 @@ The `exportFormat` property obtains a value only when the Dashboard is actively 
 NOTE: If you want a component have same the visibility setting for *all export types*, it is simpler to use the ‘Hide on Print and Export’ setting of the component’s ‘Visible’ property. See xref:dashboard:GeneralTab.adoc[] for more information.
 
 
+[#_type]
 == Type
 String: `'pdf'`, `'pptx'`, `'xlsx'`, `'html'`, or `'png'`
 
+[#_example]
 == Example
 .Expression script placed on the 'Visible' property
 [source,javascript]

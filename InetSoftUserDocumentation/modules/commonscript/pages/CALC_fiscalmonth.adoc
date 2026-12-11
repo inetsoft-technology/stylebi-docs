@@ -17,6 +17,7 @@ If the start of the fiscal year is on the 29th, 30th, or 31st day of a month, th
 
 
 
+[#_parameters]
 == Parameters
 date:: 			Date object to be converted to fiscal month.
 startMonth:: 			Integer specifying the starting month of the fiscal calendar.
@@ -25,6 +26,7 @@ timeZone::			Time zone for fiscal year start date, a valid time zone identifier 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

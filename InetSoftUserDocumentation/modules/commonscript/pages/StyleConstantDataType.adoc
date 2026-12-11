@@ -10,6 +10,7 @@ endif::ai[]
 
 The following data type constants are available.
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants below:
 +
@@ -31,6 +32,7 @@ xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants b
 |TIME_INSTANT|time and date
 |===
 
+[#_example]
 == Example
 [source,javascript]
 RangeSlider1.rangeType = StyleConstant.DATE;

@@ -12,6 +12,7 @@ endif::ai[]
 Returns the value of the *exponential* distribution for specified value of random variable `x` and rate parameter `lambda`. Value `x` typically represents the time interval between events in a Poisson process. {CALCExcelFunctionPage}
 
 
+[#_parameters]
 == Parameters
 x::			Time interval for which to compute probability
 lambda::			Rate parameter (number of events per unit time)
@@ -21,6 +22,7 @@ cumulative (Boolean)::			`true`: computes cumulative distribution function +
 
 
 
+[#_example]
 == Example
 Probability that the interval between successive events is at most 0.2 seconds for a Poisson process with a constant rate of 10 events per second.
 

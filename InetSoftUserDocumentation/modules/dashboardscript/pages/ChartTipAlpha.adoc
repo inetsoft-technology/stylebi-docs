@@ -14,6 +14,7 @@ endif::ai[]
 
 Sets the transparency (alpha) of the data tip for the Chart. A *data tip* is a graphical form of tooltip that  displays a specified Dashboard component  when the user hovers the mouse over a group on the Chart. See xref:dashboard:AddTipsToChart.adoc[] for more details.
 
+[#_type]
 == Type
 Integer::			Value between 0 (transparent) and 100 (opaque)
 
@@ -22,6 +23,7 @@ Integer::			Value between 0 (transparent) and 100 (opaque)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.tipAlpha = 35; // mostly transparent

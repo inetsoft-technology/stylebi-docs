@@ -14,6 +14,7 @@ include::partial$readOnly.adoc[]
 
 Returns the path of the Dashboard.  See xref:administration:Repository.adoc[] in xref:administration:ManageServer.adoc[] for information on how to set the path  of a Dashboard.
 
+[#_example]
 == Example
 [source,javascript]
 alert('This path to this Dashboard is  ' + thisViewsheet.viewsheetPath);

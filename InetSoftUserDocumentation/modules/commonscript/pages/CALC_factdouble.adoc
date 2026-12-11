@@ -23,11 +23,13 @@ Returns the double factorial stem:[n!!] of a number stem:[n], as shown below:
 |stem:[n]  is odd|stem:[n!! = n(n-2)(n-4)...(3)(1)]
 |===
 
+[#_parameters]
 == Parameters
 number::			Non-negative value (n) for which to compute double factorial (n!!). Any fractional component is ignored.
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

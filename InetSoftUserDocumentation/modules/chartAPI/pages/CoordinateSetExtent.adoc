@@ -10,12 +10,14 @@ endif::ai[]
 
 Sets the extent of a geographical coordinate system (for a map-type chart) to the specified latitudes and longitudes.
 
+[#_parameter]
 == Parameter
 minX::			the minimum longitude
 minY::			the minimum latitude
 maxX::			the maximum longitude
 maxY::			the maximum latitude
 
+[#_example]
 == Example
 Create a map of the United States. (See xref:dashboard:MapChart.adoc[] in xref:dashboard:VisualizeYourData.adoc[] for more information about adding a map to a Dashboard.) To restrict the range of the map to the region between Washington and Boston, first obtain the latitude and longitude of these cities:
 

@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *accrued interest* for a security that pays periodic interest. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 issue::			Date object: The security’s issue date
 interest::			Date object: The security’s first interest date
@@ -27,6 +28,7 @@ include::partial$basisTable.adoc[]
 
 
 
+[#_example]
 == Example
 Interest accrued for a $1000 par value security with a 10% annual rate and bi-annual payment, issue date of March 1, 2008, first interest date of August 31, 2008, and settlement date of May 1, 2008.
 [source,javascript]

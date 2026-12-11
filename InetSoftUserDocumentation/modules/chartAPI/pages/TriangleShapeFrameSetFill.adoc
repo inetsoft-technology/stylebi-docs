@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies whether the triangular elements should be filled.  You can also set this using the `bindingInfo.shapeFrame.fill`  property syntax in *onRefresh* script. See xref:#Example2[] below.
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: fill triangle +
 `false`: do not fill triangle
@@ -26,6 +27,7 @@ Boolean:: `true`: fill triangle +
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

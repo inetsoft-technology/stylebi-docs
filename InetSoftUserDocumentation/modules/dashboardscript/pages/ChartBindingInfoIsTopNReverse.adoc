@@ -23,11 +23,13 @@ Returns the state of the Top-N/Bottom-N filter.
 
 
 
+[#_parameter]
 == Parameter
 col::			Name of the filtered field
 
 
 
+[#_return]
 == Return
 Boolean:: `true`: filter is bottom N +
 `false`: filter is top N
@@ -40,6 +42,7 @@ Boolean:: `true`: filter is bottom N +
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

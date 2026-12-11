@@ -10,6 +10,7 @@ endif::ai[]
 
 Specifies, when `true`, that the entire map should be displayed within the element’s borders. Otherwise, only regions of the map representing data are displayed, and other regions are cropped.
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: fit entire map in chart borders (default) +
 `false`: fit only data regions in chart borders
@@ -17,6 +18,7 @@ Boolean:: `true`: fit entire map in chart borders (default) +
 
 
 
+[#_example]
 == Example
 Create the map below. See the example for  xref:dashboardscript:SelectionListTreeDrillMembers.adoc[] in xref:dashboardscript:AdvancedDashboardScripting.adoc[]. To zoom the map to display only the selected regions, add the following script to the Chart component:
 

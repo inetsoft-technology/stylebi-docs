@@ -19,12 +19,14 @@ endif::ai[]
 
 Forces items set via the ‘Embedded List Values’ dialog box to the end of the list (i.e., following any query-retrieved items).
 
+[#_type]
 == Type
 Boolean:: `true`: place embedded items after query-retrieved items +
 `false`: integrate embedded items with query-retrieved items
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.embeddedDataOnBottom = true;

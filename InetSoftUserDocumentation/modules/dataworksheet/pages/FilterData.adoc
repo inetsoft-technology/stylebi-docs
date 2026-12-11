@@ -37,6 +37,7 @@ include::ROOT:partial$dataRowLimit.adoc[]
 
 
 
+[#_open_the_condition_panel]
 === Open the Condition Panel
 
 . Create the data block you want to filter. See xref:CreateNewWorksheet.adoc[]  for information on how to create a data block.
@@ -69,6 +70,7 @@ include::ROOT:partial$notEqualNullNote.adoc[]
 +
 If the condition you specify references data model attributes that do not already exist in the data block, these attributes are automatically added to the data block as hidden columns.
 
+[#_add_and_combine_conditions]
 === Add and Combine Conditions
 
 [start=6]
@@ -84,6 +86,7 @@ image::commonscript:Ad Hoc Filtering11_ws.png[alt="use Indent and Unindent butto
 +
 Clauses are evaluated in order of indentation, the most indented clauses being evaluated first.
 
+[#_edit_the_condition_and_save]
 === Edit the Condition and Save
 
 [start=10]
@@ -493,6 +496,7 @@ For example, to retrieve orders placed before today, you can use one of the foll
 
 . Press btn:[OK] to close the ‘Condition’ panel.
 
+[#_use_a_subquery_in_a_condition]
 === Use a Subquery in a Condition
 
 You can use a subquery to specify a filter condition that is constructed dynamically at runtime based on data supplied by a desired query. To enter a subquery in a filter condition, follow these steps:
@@ -680,6 +684,7 @@ Note that the filtered ‘Sales this week’ data block now contains only the ca
 +
 . Press btn:[OK] to close the ‘Subquery’ dialog box, and press btn:[OK] to close the ‘Condition’ panel.
 
+[#_filter_materialized_view_data]
 == Filter Materialized View Data
 
 You can create conditions for a data block that determine how and when the data block’s materialized view is updated. A materialized view is a high-performance caching mechanism for Dashboards. (See xref:administration:MaterializedView.adoc[]  for background on incremental updates.)

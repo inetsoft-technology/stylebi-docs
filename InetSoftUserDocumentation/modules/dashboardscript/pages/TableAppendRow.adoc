@@ -18,9 +18,11 @@ endif::ai[]
 
 For an *Editable Table*, inserts a new blank row following the row specified by integer parameter `row`, and adds this new row to the array returned by `getFormRows(ADDED)`.  See xref:dashboard:TableProperties.adoc[] for information on making a Table editable.
 
+[#_parameters]
 == Parameters
 row::			integer row index
 
+[#_example]
 == Example
 [source,javascript]
 ----

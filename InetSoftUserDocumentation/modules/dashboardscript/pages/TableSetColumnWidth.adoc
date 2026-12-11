@@ -16,6 +16,7 @@ xref:dashboard:AddFreehandTable.adoc[] for more information about Freehand Table
 Sets the width of the specified Table column in pixels. For an expanding table column in a Freehand Table, this affects only the first instance of the specified expanding column. To address all instances of an expanding column, use xref:TableSetColumnWidthAll.adoc[].
 
 
+[#_parameters]
 == Parameters
 col::			column index (first column is index 0)
 width::			Positive integer:  column width in pixels +
@@ -24,6 +25,7 @@ width::			Positive integer:  column width in pixels +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

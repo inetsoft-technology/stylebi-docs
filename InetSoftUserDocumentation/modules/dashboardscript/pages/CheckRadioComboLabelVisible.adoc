@@ -16,11 +16,13 @@ endif::ai[]
 
 Specifies whether a label is displayed (Combo Box component *only*). See xref:dashboard:RadioCheckBoxComboProperties.adoc[] for information on the '`Show Label`' option.
 
+[#_type]
 == Type
 Boolean:: `true`: label is displayed +
 `false`: label is not displayed
 
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.labelVisible = true;

@@ -12,6 +12,7 @@ endif::ai[]
 
 You can add annotations to a Dashboard, to an individual Dashboard component, and even to an individual data point. The following sections explain how to do this.
 
+[#_annotate_the_dashboard]
 == Annotate the Dashboard
 To add annotations to the body of the Dashboard, follow the steps below:
 
@@ -39,6 +40,7 @@ image::AnnotationViewsheet3_1.png[alt="annotation added to dashboard"]
 +
 NOTE: Annotations are always saved together with a bookmark.
 
+[#_annotate_a_dashboard_component]
 == Annotate a Dashboard Component
 To add an annotation to one of the Data View components (Table, Chart, Crosstab), Output components (Gauge, Image, Text, etc.), or Shape components (Rectangle, etc.), follow the steps below:
 
@@ -99,6 +101,7 @@ NOTE: Annotations are always saved together with a bookmark.
 
 
 
+[#_annotate_a_table_cell]
 == Annotate a Table Cell
 To add an annotation to a data cell in a Table, follow the steps below:
 
@@ -128,6 +131,7 @@ image::AnnotationCell4_1.png[alt="annotation added with callout line to table ce
 +
 NOTE: Annotations are always saved together with a bookmark.
 
+[#_edit_an_annotation]
 == Edit an  Annotation
 include::dashboard:partial$annotationEditing.adoc[]
 
@@ -141,6 +145,7 @@ include::partial$annotationFormat.adoc[]
 
 include::dashboard:partial$annotationPosition.adoc[]
 
+[#_hide_and_show_annotations]
 == Hide and Show Annotations
 When a Dashboard or component annotation is hidden, it appears on the Dashboard or component as a small “note” icon.
 

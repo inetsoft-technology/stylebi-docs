@@ -14,6 +14,7 @@ xref:dashboardscript:ChartBindingInfoGetColumnOrder.adoc[]  to obtain existing b
 
 Specifies the sorting order for a specified dimension. To sort a dimension by measure value, set `order` to `SORT_VALUE_ASC` or `SORT_VALUE_DESC`, and use the `sortCol` string to supply the column and aggregation by which to sort.
 
+[#_parameter]
 == Parameter
 col::			Name of field on which to apply sorting
 order::			The sort order, one of the following constants:
@@ -52,6 +53,7 @@ sortCol::			String: Formula for sorting:
 
 
 
+[#_examples]
 == Examples
 [source,javascript]
 ----

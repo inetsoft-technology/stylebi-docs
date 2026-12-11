@@ -12,11 +12,13 @@ You can add advanced interactivity to your Dashboards by attaching scripts to co
 The following sections provide a brief overview of Dashboard programming with JavaScript. A basic JavaScript reference is provided in the xref:commonscript:UserFunctions.adoc[] section. To find more complete information about the JavaScript language, please refer to a JavaScript book or tutorial website (e.g., https://www.w3schools.com/js). If you are already familiar with the JavaScript language, you can skip ahead to xref:dashboardscript:AddScriptToDashboard.adoc[], which explains the different areas of a Dashboard to which you can add script.
 
 
+[#_server_side_vs_client_side_script]
 == Server-Side vs. Client-Side Script
 In Web development, JavaScript is used to add client-side scripting to HTML pages. Scripts are embedded into the contents of a Web page and executed inside the client browser. Traditionally, these client-side scripts deal exclusively with user-browser interactions, and have limited server-side actions (e.g., HTTP requests).
 
 In contrast, Dashboard scripting is *server-side scripting*. The scripts contained in a Dashboard are executed as part of the Dashboard generation process on the server. StyleBI scripts can also control certain client-side interactions through event handlers and hyperlinks.
 
+[#_object_oriented_concepts]
 == Object-Oriented Concepts
 JavaScript is an object-oriented programming (OOP) language, and provides various objects and methods, as well as the ability to create user-defined methods. To use JavaScript effectively, it is important to understand the following concepts:
 
@@ -24,12 +26,14 @@ Properties:: Properties are predefined attributes associated with an object. You
 Methods:: Methods are predefined functions associated with an object. In general, these functions operate on the object itself.
 Events:: Events are predefined actions that are recognized by an object, such as a mouse movement or clicking.
 
+[#_script_language_basics]
 == Script Language Basics
 
 include::partial$scriptAccessDashboardData.adoc[]
 
 JavaScript's syntax is very similar to that of C++ and Java. It uses the same construct for all loops and has similar syntax for operators. The following sections cover the basics of programming with JavaScript.
 
+[#_comments_and_names]
 === Comments and Names
 JavaScript uses double slashes `//` to start a single line comment and `/* */` to enclose a multi-line comment.
 
@@ -49,6 +53,7 @@ k = parseInt(123);
 
 Variable names can only contain alphanumeric characters plus the underscore character (`_`). They cannot start with a digit and cannot use reserved JavaScript words. All symbols in JavaScript are *case-sensitive*.
 
+[#_declaration_and_assignment]
 === Declaration and Assignment
 JavaScript is a weakly-typed language. This means variables are not assigned a type. A variable can be assigned any value. The type of the variable is determined by the value currently assigned to it. Consequently, a local variable does not need to be declared before it is used.
 
@@ -81,6 +86,7 @@ x += y;  // same as "x = x + y"
 
 
 
+[#_comparison_operators]
 === Comparison Operators
 A comparison operator compares two values and returns `true` or `false` depending on the comparison result.
 
@@ -102,6 +108,7 @@ Note that these operators *cannot* be used to compare Date objects. Use date fun
 
 
 
+[#_object_type_and_scope]
 === Object Type and Scope
 JavaScript is an object-based language. This means that every value in JavaScript is an object. As with any Object Oriented language, the properties and methods are associated with each object and need to be invoked by qualifying the names with the object name.
 
@@ -140,6 +147,7 @@ with(Text1) {
   text = "contents of this text element";
 }
 
+[#_number_type]
 === Number Type
 The JavaScript number type can store both integers and doubles.
 
@@ -166,6 +174,7 @@ p_number = 2.456 // Floating point number
 
 Numbers can be used in computation using the usual operators, `\+`, `*`, `/`, `-`. The increment and decrement operators (`++`, `--`) are also available in JavaScript.
 
+[#_boolean_type]
 === Boolean Type
 A Boolean has a value of `true` or `false`.
 
@@ -181,6 +190,7 @@ if(parameter['start_time']) {
     // do something
 }
 
+[#_string_type]
 === String Type
 Enclose String constants with a single or double quote.  Use `\n` to introduce a carriage return (line feed).
 [source,javascript]
@@ -208,6 +218,7 @@ str = 'this is a test of regular expression';
 re = /test/; // create a regular expression
 var idx = str.search(re); // return the position of the regular expression
 
+[#_date_type]
 === Date Type
 Date is represented as milliseconds since EPOC (Equipment Point of Connection). Creating a date object with no parameter gives the current time:
 
@@ -221,6 +232,7 @@ str = formatDate(now, 'yyyy-MM-dd'); // 2002-02-21
 
 The date format is described in xref:dashboard:DataFormat.adoc[].
 
+[#_arrays]
 === Arrays
 An array  is a list contained in a single variable. Each item in the list is known as an array element and is enclosed in square brackets (`[]`). When you create an array, it is initialized with the specified values as its elements. Its length is set to the number of elements specified. The following example creates the `coffeelist` array with three elements and a length of three:
 
@@ -232,9 +244,11 @@ Multidimensional arrays are represented by an array of arrays. A multidimensiona
 [source,javascript]
 monthly_rain = [['Jan', 'Feb', 'Mar'],[100,10,30],[30,10,300],[10,10,10]];
 
+[#_control_structures]
 === Control Structures
 Control structures allow you to control the flow of a script based on logic that you specify.
 
+[#_conditionals]
 ==== Conditionals
 The '`if/else`' statement tests a Boolean expression to decide between two alternative actions.  The  statements within the ‘if’ block execute only when the specified condition is `true`. Alternative conditions can be tested by using one or more optional ‘else if’ blocks (similar to  xref:#Switch[]). An optional final ‘else’ block will be executed if all other conditions evaluate `false`.
 
@@ -305,6 +319,7 @@ finally {
 
 The `err` parameter contains the exception message that was generated by the '`try`' block. Use the `stack` property to log explicit information about script errors, as shown above. The '`finally`' block contains code to be executed whether an error occurred or not. The '`catch`' block and '`finally`' block are optional, but cannot both be omitted.
 
+[#_for]
 ==== For
 A *for loop* is an iteration statement that instructs the computer to repeat an action a specific number of times. the ‘for’ loop consists of three optional expressions, enclosed in parentheses and separated by semicolons.
 
@@ -337,6 +352,7 @@ for(var item in obj) {
 }
 
 
+[#_while]
 ==== While
 A  *while loop* is an iteration statement that instructs the computer to repeat an action until a specified condition becomes `false`.
 
@@ -415,6 +431,7 @@ default:
 
 
 
+[#_custom_functions]
 === Custom Functions
 As a general rule, use built-in CALC/Excel-style functions  whenever your calculation can be expressed as a single formula. (See xref:commonscript:CalcObjectFunctions.adoc[]). You can also create your own custom functions to help modularize your scripts. Once you define such a function, you can  call it from other parts of your script to perform the specified operations, as needed. See xref:dashboardscript:CreateScriptFunction.adoc[] for more details on how to define a function.
 
@@ -471,6 +488,7 @@ var myTotal = sumarray(myArray);
 == Useful Text Functions
 Two common string operations are changing case and searching for substrings.
 
+[#_change_case]
 === Change Case
 To change a string to upper/lower case, use xref:commonscript:CALC_upper.adoc[] and xref:commonscript:CALC_lower.adoc[], respectively.
 
@@ -487,6 +505,7 @@ for(var col = 0; col < Table1.table.size; col++) {
   Table1.table[0][col] = Table1.table[0][col].toUpperCase();
 }
 
+[#_search_within_string]
 === Search within String
 To find one string within another string, use xref:commonscript:StringObjectIndexOf.adoc[]. The `indexOf()` function returns the starting index of the substring within the parent string. If the substring is not found, it returns a value of -1.
 
@@ -507,6 +526,7 @@ Other common string search functions include xref:commonscript:StringObjectSearc
 
 This section discusses several basic date functions.
 
+[#_finding_date_difference]
 === Finding Date Difference
 Use  xref:commonscript:DateGlobalDateDiff.adoc[] to find the difference between two dates in days/months/years.
 
@@ -521,6 +541,7 @@ For example, if you have a table bound to a query which contains the date field 
 [source,javascript]
 dateDiff('yyyy', field['Birth Date'], CALC.today())
 
+[#_find_pastfuture_date]
 === Find Past/Future Date
 The xref:commonscript:DateGlobalDateAdd.adoc[] function is used to find a date which is _n_ number of days/months/years before/after another date.
 
@@ -545,6 +566,7 @@ var q = runQuery('ws:global:Sample Queries/Sales by Date Range', [['StartDate', 
 
 NOTE: The example ‘Sales by Date Range’ Data Worksheet (in menu:Data Worksheet[Sample Queries]) defines the `StartDate` and `EndDate` variables used here. To pass parameters to a Data Worksheet, the Data Worksheet must define variables with matching names. See xref:dataworksheet:CreateNewVariable.adoc[].
 
+[#_extract_date_component]
 === Extract Date Component
 When extracting calendar elements within a date (year, month, quarter, etc.) use the date functions within the CALC function library.
 
@@ -570,6 +592,7 @@ var d = CALC.day(todDate); // 21
 var m = CALC.month(todDate); // 2
 ----
 
+[#_format_a_date]
 === Format a Date
 Date fields can be formatted in script using the xref:commonscript:DateGlobalFormatDate.adoc[] function.
 
@@ -578,9 +601,11 @@ Date fields can be formatted in script using the xref:commonscript:DateGlobalFor
 var d = CALC.today();  // e.g., Feb-21-2007
 Text1.text = 'Today is: ' + formatDate(d, 'MM-dd-yy'); // Today is: 02/21/07
 
+[#_protect_dashboard_from_errors]
 == Protect Dashboard from Errors
 Because scripts are executed when the Dashboard is generated on the server, a script error can cause Dashboard generation to fail. To prevent this from happening, you should wrap error-prone code inside a “try-catch” block, which allows you to trap errors before they affect Dashboard execution. See xref:#TryCatch[]  for more information.
 
+[#_debug_a_script]
 == Debug a Script
 
 If a Dashboard generates errors, you can use the Visual Composer Console (see xref:dashboard:VisualComposerConsole.adoc[]) to analyze the errors.  Errors will also be recorded in the server logs. See xref:administration:Logging.adoc[] for more information.

@@ -33,6 +33,7 @@ image::dashboard:Selection Tree 3 Level.png[alt="three-level selection tree show
 If the user’s most specific selection is at the level of region, then drillMember returns `'State'`. If the user’s most specific selection is at the level of state, then drillMember returns `'City'`. If the user’s most specific selection is at the level of city, then because there is no lower level drillMember again returns `'City'`. If the user has not selected any values in the Selection Tree, then `drillMember` returns the highest level, here `'Region'`.
 
 
+[#_type]
 == Type
 String::			field name for child of deepest selected level
 
@@ -45,6 +46,7 @@ String::			field name for child of deepest selected level
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var drillField = SelectionTree1.drillMember;

@@ -15,12 +15,14 @@ xref:dashboard:ImageProperties.adoc[] for general information about Image compon
 Specifies that the animation in an *animated GIF* image should be played. Otherwise, a static image is displayed.
 
 
+[#_type]
 == Type
 Boolean:: `true`: play animation +
 `false`: do not play animation
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.animate = true;

@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the amount *received* at maturity for a fully invested security with no interest payments. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 settlement::			Date object: The security’s settlement date
 maturity::			Date object: Security’s maturity date (date when security expires)
@@ -26,6 +27,7 @@ include::partial$basisTable.adoc[]
 
 
 
+[#_example]
 == Example
 Amount received at maturity for a $1,000,000 investment made at 5.75%, with settlement date of February 15, 2008, maturity date of May 15, 2008, and Actual/360 counting convention.
 

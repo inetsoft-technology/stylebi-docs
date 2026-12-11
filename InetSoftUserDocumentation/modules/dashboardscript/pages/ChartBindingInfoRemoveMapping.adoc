@@ -20,6 +20,7 @@ endif::ai[]
 Returns the mappings that exist between the values in field `col` and defined geographical codes (as a two-dimensional string array).
 
 
+[#_parameter]
 == Parameter
 col::			Field whose mappings should be returned
 
@@ -27,6 +28,7 @@ col::			Field whose mappings should be returned
 
 
 
+[#_example]
 == Example
 Display mappings in column 'city':
 [source,javascript]

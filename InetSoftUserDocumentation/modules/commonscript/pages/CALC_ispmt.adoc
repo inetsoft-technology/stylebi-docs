@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *interest* paid during a given period for a fixed-rate investment in which a constant amount of the principal is paid at the start of each period. This function is provided for compatibility with Lotus 1-2-3. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 rate::			Interest rate per period
 per::			Period for which to return interest (between 1 and `nper`)
@@ -19,6 +20,7 @@ pv::			Present value (positive for a loan, negative for an investment)
 
 
 
+[#_example]
 == Example
 Amount of interest in each of the first ten payments for an $8000 two-year loan with 10% annual interest. (The negative values indicates that these are payments.)
 

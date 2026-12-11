@@ -10,11 +10,13 @@ endif::ai[]
 
 Returns the mean of the interior of a data set by excluding a percentage of data points from the top and bottom tails. This provides a measure of the mean that is not influenced by outliers. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::				Array of values to trim and average
 percent::	Fraction of data points to exclude
 
 
+[#_example]
 == Example
 Mean of data set {4,5,6,7,2,3,4,5,1,2,3} after removing 20% of the most extreme values (10% from each tail).
 

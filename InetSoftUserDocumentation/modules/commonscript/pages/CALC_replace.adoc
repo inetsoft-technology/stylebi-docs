@@ -15,6 +15,7 @@ Replaces a segment of `old_string` with the entirety of `new_string`. The segmen
 
 This function replaces text that occurs at a specific *location* in `old_string`. Use xref:CALC_substitute.adoc[] to replace an occurrence of a particular *substring* in `old_string`.
 
+[#_parameters]
 == Parameters
 old_string::			A string in which to replace characters
 start_num::			Starting index in `old_string` for replacement. (Index of first character is 1.)
@@ -23,6 +24,7 @@ new_string::			String containing replacement text
 
 
 
+[#_example]
 == Example
 Replace the five characters “fghij” in string “abcdefghijkl” with the new string ‘*’.
 

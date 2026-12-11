@@ -22,6 +22,7 @@ image::Figure 15.png[alt="repository tab in content page showing asset tree"]
 . Perform the desired operations described in the following sections.
 
 
+[#_sort_the_repository]
 == Sort the Repository
 
 Assets in the ‘Repository’ tree (both in Enterprise Manager and User Portal) are listed in alphabetical order according to the Dashboard name specified in the ‘Name’ field. To reverse the listing, use the ‘Sort Repository Tree’ option on the *Look and Feel* page. (See xref:Presentation.adoc[].) To display assets in an arbitrary order, use the  ‘Name’ to control the ordering, and use the  ‘Alias’ to specify the displayed names.
@@ -39,6 +40,7 @@ Assets in the ‘Repository’ tree (both in Enterprise Manager and User Portal)
 This forces the Dashboards to appear in the desired logical order (First Dashboard, Middle Dashboard, Last Dashboard), which is different from the alphabetical order.
 ====
 
+[#_create_a_repository_folder]
 == Create a Repository Folder
 
 To create a new folder, follow the steps below:
@@ -77,6 +79,7 @@ image::reportSecurity2.png[alt="add permissions to folder security tab"]
 To move an asset such as a  Dashboard into the folder, simply drag the asset into the folder in the Repository tree.
 
 
+[#_delete_an_asset]
 == Delete an Asset
 
 IMPORTANT: *End users* can also delete an asset  if they have ‘delete’ permission on the asset. (See xref:SetRepositoryPermissions.adoc[].)
@@ -113,6 +116,7 @@ To export an asset from the Recycle Bin, see xref:ImportExportAssets.adoc[].
 
 
 
+[#_configure_a_dashboard]
 == Configure a Dashboard
 
 To add a Dashboard to the Repository, use Visual Composer to save the Dashboard into a global scope (see xref:dashboard:SavePublicDashboard.adoc[]) or import the Dashboard (see xref:ImportExportAssets.adoc[]).To modify properties of a Dashboard, follow the steps below:

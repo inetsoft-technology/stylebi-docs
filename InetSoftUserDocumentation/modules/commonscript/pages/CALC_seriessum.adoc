@@ -13,6 +13,7 @@ endif::ai[]
 
 Returns the  power series sum stem:[a_0x^n + a_1x^(n+m)  + a_2x^(n+2m) + ... + a_ix^(n+im)]. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 x::			The base x
 n::		Integer exponent in first term
@@ -22,6 +23,7 @@ coefficients::			Array of coefficients `[a0, a1, a2, ..., ai]`
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

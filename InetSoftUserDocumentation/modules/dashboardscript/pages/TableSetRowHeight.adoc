@@ -17,6 +17,7 @@ xref:dashboard:AddFreehandTable.adoc[] for more information about Freehand Table
 
 Sets the height of the specified Table row in pixels. Row index `0` is the *column header* row. Setting the height for any *body* row has the effect of setting the same height for all body rows.
 
+[#_parameter]
 == Parameter
 row::			row index (column header row is index `0`)
 height::			positive integer: row height in pixels +
@@ -30,6 +31,7 @@ height::			positive integer: row height in pixels +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

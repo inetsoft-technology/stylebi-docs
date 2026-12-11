@@ -22,6 +22,7 @@ For Combo Box *only*, enables formatting of dates sent to the database in the Co
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: formatting on  +
 `false`: formatting off
@@ -29,6 +30,7 @@ Boolean:: `true`: formatting on  +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.queryDateFormat = true;

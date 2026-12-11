@@ -15,9 +15,11 @@ Displays bands of the specified color on a categorical or timescale Y-axis.
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.yBandColor = [220,220,255];

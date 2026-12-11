@@ -17,6 +17,7 @@ endif::ai[]
 
 Specifies the position of the legend’s bottom-left corner (in pixels or proportion) for cases when “in place” layout is used. (Positive values specify distance from left/bottom. Negative values specify distance from right/top.)  The corresponding “getter” function is `getPosition()`.
 
+[#_paramater]
 == Paramater
 value::			a subclass of {javaawtgeomPoint2D} +
 (e.g., {javaawtPoint} for pixels, {javaawtgeomPoint2DDouble} for proportion)
@@ -28,6 +29,7 @@ value::			a subclass of {javaawtgeomPoint2D} +
 
 
 
+[#_example]
 == Example
 
 

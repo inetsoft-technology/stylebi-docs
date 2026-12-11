@@ -10,11 +10,13 @@ endif::ai[]
 
 Counts the number of elements in the `array` that meet a certain condition, such as `>100` or `==21` or `=='desk'`. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::			Array of numeric or non-numeric values
 condition::			Condition against which elements should be compared
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

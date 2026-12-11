@@ -18,6 +18,7 @@ image::commonscript:bindingInfoSetTopN.png[alt="crosstab editor showing Rank N o
 This function should always be used in conjunction with  xref:CrosstabBindingInfoSetTopNSummaryCol.adoc[] and  xref:CrosstabBindingInfoSetTopNReverse.adoc[].
 
 
+[#_parameters]
 == Parameters
 field::			String: Name of a column to rank
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
@@ -31,6 +32,7 @@ number::			Integer: Number of groups to select
 
 
 
+[#_example]
 == Example
 
 . Create a new Dashboard based on the ‘Sales Explore’ Data Worksheet.

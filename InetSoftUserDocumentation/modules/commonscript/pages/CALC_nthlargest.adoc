@@ -10,6 +10,7 @@ endif::ai[]
 
 Returns the __n__th largest value in the specified `array`. Use n=1  to return the maximum, equivalent to xref:CALC_max.adoc[]. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::				Array of values
 n::	Size rank (1=largest, 2=second largest, etc.)
@@ -17,6 +18,7 @@ n::	Size rank (1=largest, 2=second largest, etc.)
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

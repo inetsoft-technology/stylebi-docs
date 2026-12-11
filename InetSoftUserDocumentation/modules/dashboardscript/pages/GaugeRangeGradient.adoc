@@ -14,6 +14,7 @@ xref:dashboard:GaugeProperties.adoc[] for general information about Output compo
 
 Specifies smooth blending for range color boundaries. If `false`, the color boundaries are sharp and well-defined.
 
+[#_type]
 == Type
 Boolean:: `true`: blend colors at boundaries (default) +
 `false`: do not blend colors
@@ -25,6 +26,7 @@ Boolean:: `true`: blend colors at boundaries (default) +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Gauge1.rangeColors = ['green','yellow','red'];

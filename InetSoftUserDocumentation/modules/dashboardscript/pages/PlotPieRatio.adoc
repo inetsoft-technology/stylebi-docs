@@ -12,11 +12,13 @@ A value in the range [0.1,1] that determines the proportion of the plot area occ
 
 CAUTION: Large  ratio settings may leave less area for the display of values on the Chart and cause truncation of text.
 
+[#_type]
 == Type
 Number between 0.1 and 1
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.pieRatio = 0.8;

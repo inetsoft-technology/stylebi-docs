@@ -16,10 +16,12 @@ endif::ai[]
 
 Determines the scale range from the stacked values of largest single group, based on the specified grouping field.  The corresponding “getter” function is `getGroupField()`.
 
+[#_parameter]
 == Parameter
 value::			the field name, a String
 
 
+[#_example]
 == Example
 
 .Chart Component Script

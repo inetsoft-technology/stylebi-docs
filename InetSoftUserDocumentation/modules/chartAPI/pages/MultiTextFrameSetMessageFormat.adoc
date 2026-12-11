@@ -18,6 +18,7 @@ Specifies the formatting for the xref:MultiTextFrame.adoc[].
 
 
 
+[#_parameter]
 == Parameter
 str::			String using {JavaTextMessageFormat} syntax, where `pass:[{0}]` represents the first field in the `MultiTextFrame`,  `pass:[{1}]` represents the second field in the `MultiTextFrame`, and so on. You can specify a format for each field using the patterns described in xref:dashboard:DataFormat.adoc[].
 
@@ -26,6 +27,7 @@ str::			String using {JavaTextMessageFormat} syntax, where `pass:[{0}]` represen
 
 
 
+[#_example]
 == Example
 
 Use `MultiTextFrame` to place multiple measures/dimensions as labels on a Chart.  Follow the steps below:

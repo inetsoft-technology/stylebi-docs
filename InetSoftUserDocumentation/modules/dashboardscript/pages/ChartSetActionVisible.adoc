@@ -18,6 +18,7 @@ Sets the visibility/accessibility of end-user Chart features. To disable a featu
 
 
 
+[#_parameters]
 == Parameters
 name::			name of chart function (String):
 +
@@ -80,6 +81,7 @@ name::			name of chart function (String):
 Boolean:: `false`: hide the specified function +
 `true`: show the specified function
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.setActionVisible("Show Details", false);

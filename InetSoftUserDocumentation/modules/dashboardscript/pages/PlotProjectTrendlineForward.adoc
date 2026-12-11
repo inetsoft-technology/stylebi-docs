@@ -11,11 +11,13 @@ endif::ai[]
 
 Sets the number of axis increments to project the trend line forward (into the future).
 
+[#_type]
 == Type
 Positive integer
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.projectTrendLineForward = 3;

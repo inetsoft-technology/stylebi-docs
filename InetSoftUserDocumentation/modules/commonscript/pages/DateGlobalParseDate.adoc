@@ -11,6 +11,7 @@ endif::ai[]
 Parse a string into a date.
 
 
+[#_parameters]
 == Parameters
 string::			String representation of the date
 format::			Boolean  `true` to parse a timeInstant object, or  a format pattern using the following symbols:
@@ -24,6 +25,7 @@ include::partial$dateFormatTable.adoc[]
 
 
 
+[#_examples]
 == Examples
 [source,javascript]
 ----

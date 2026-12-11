@@ -17,6 +17,7 @@ Return the number of days between the `start_date` and the `end_date`, using 12 
 
 
 
+[#_parameters]
 ==  Parameters
 start_date::			Date object: date from which to begin counting
 end_date::			Date object: date at which to end counting
@@ -27,6 +28,7 @@ method (Boolean)::			`false` for US NASD method (default) +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

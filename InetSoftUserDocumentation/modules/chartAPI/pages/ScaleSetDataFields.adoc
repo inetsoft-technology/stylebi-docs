@@ -10,10 +10,12 @@ endif::ai[]
 
 Specifies the fields to use for initializing the xref:Scale.adoc[]; i.e., determining the maximum and minimum values. If left unspecified, the values in the xref:ScaleSetDataFields.adoc[] property are used for this purpose.  The corresponding “getter” function is `getDataFields()`.
 
+[#_parameter]
 == Parameter
 arr::			Array of Strings
 
 
+[#_example]
 == Example
 
 .Chart Component Script

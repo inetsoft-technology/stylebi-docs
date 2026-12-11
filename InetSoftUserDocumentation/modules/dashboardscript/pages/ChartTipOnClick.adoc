@@ -12,11 +12,13 @@ xref:dashboard:ChartProperties.adoc[] to set this property using the '`On Click 
 
 Specifies, when `true`,  that the data tip view for a Chart is displayed only when the user clicks on the Chart, rather than on hover. If the clicked element has a hyperlink, you must {buttonCtrl}-click to show the data tip.  See xref:dashboard:AddTipsToChart.adoc[] for more information about data tips.
 
+[#_type]
 == Type
 Boolean:: `true`: show data tip on mouse click +
 `false`: show data tip on mouse hover (default)
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.tipOnClick = true;

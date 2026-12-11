@@ -15,6 +15,7 @@ TIP: Use  xref:CALC_ppmt.adoc[] to calculate the portion of capital in a given p
 
 
 
+[#_parameters]
 == Parameters
 rate::			Interest rate per period
 per::			Period for which to return interest (between 1 and `nper`)
@@ -31,6 +32,7 @@ type::			Timing of payment +
 
 
 
+[#_example]
 == Example
 Amount of interest in each of the first ten payments for an $8000 two-year loan with 10% annual interest and payment at end of period. (The negative values indicates that these are payments.)
 

@@ -22,11 +22,13 @@ When a user adds or changes a row in an *Editable Table*, the new or modified ro
 
 
 
+[#_parameters]
 == Parameters
 type:: Type of rows to commit: `ADDED`, `CHANGED`,			`DELETED`, or the index of a particular row
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

@@ -10,15 +10,18 @@ endif::ai[]
 You can use a simple text mapping to localize  data source names, data model names (entity/attribute), and query (column) names.
 
 
+[#_create_sreebundle_mapping_file]
 == Create SreeBundle Mapping File
 Create a mapping file  that specifies the text substitutions for data source names.  (This is *the same file* that you use to map Dashboard element text.  See xref:LocalizeDashboard.adoc[].)
 
 
 IMPORTANT: A localization can not take effect until you register the locale in Enterprise Manager.  See xref:RegisterLocale.adoc[].
 
+[#_file_name]
 === File Name
 See xref:LocalizeDashboard.adoc[] for information on how to name the *SreeBundle* mapping file.
 
+[#_file_contents]
 === File Contents
 Each data source translation is specified by a single line of text in the  localization file:
 
@@ -45,6 +48,7 @@ The above mapping translates the '`Orders`' data source and '`All Sales`' Data W
 ====
 
 
+[#_find_available_localization_targets]
 == Find Available Localization Targets
 include::administration:partial$DownloadBundle.adoc[]
 

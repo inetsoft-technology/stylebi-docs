@@ -10,6 +10,7 @@ endif::ai[]
 
 Rounds a number to a specified number of digits. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 number::			Number to round
 num_digits::			Number of digits (to right of decimal point) to preserve after rounding
@@ -17,6 +18,7 @@ num_digits::			Number of digits (to right of decimal point) to preserve after ro
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

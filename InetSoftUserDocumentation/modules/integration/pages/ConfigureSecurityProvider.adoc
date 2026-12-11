@@ -9,6 +9,7 @@ endif::ai[]
 
 The security provider is responsible for authentication and authorization. Choose your security provider based on your SSO implementation and your security framework.
 
+[#_select_a_security_provider]
 == Select a Security Provider
 The following sections provide guidance on using the various security options.
 
@@ -33,6 +34,7 @@ Implement a custom security provider if your setup requires the security provide
 
 
 
+[#_security_provider_functions]
 == Security Provider Functions
 
 The security provider includes the following key functions for authentication and authorization:

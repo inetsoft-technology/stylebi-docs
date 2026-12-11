@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *future value* of an investment based on periodic, constant payments and a constant interest rate. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 rate::			Interest rate per period
 nper::			Total number of payment periods in an annuity
@@ -27,6 +28,7 @@ type::			Timing of payment +
 
 
 
+[#_example]
 == Example
 Future value of a $5000 loan with 6% annual interest rate, 10 payment periods, and $300 payment at start of each period. (Note that payments are entered as negative values.)
 

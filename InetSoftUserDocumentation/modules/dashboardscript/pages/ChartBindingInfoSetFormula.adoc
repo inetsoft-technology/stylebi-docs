@@ -21,6 +21,7 @@ Sets the aggregation method for a measure (Chart series). The measure can be bou
 
 
 
+[#_parameter]
 == Parameter
 col::			Field to summarize
 formula:: A xref:commonscript:StyleConstantSummarizationFormula.adoc[]
@@ -28,6 +29,7 @@ binding:: The field’s binding, one of the following:
 +
 include::commonscript:partial$fieldBindingConstant.adoc[]
 
+[#_return]
 == Return
 The formula name (String)
 
@@ -39,6 +41,7 @@ The formula name (String)
 
 
 
+[#_examples]
 == Examples
 For a field "`Total`" bound to the Y-axis:
 [source,javascript]

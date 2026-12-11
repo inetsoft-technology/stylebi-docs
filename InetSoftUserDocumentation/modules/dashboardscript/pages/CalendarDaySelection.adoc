@@ -12,12 +12,14 @@ xref:dashboard:CalendarProperties.adoc[] for more information on user selection 
 
 Specifies that the user can select individual days of the week (when the Calendar is in ‘Monthly’ view mode). Otherwise, the user must select the week in its entirety.
 
+[#_type]
 == Type
 Boolean::	`true`: enable individual day selection +
 `false`: disable day selection (default)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.daySelection = true;

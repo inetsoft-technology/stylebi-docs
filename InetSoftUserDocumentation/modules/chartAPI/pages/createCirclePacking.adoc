@@ -12,6 +12,7 @@ The `createCirclePackingGraph()` function generates a xref:dashboard:CirclePacki
 
 
 
+[#_parameters]
 == Parameters
 colorDim::			Name of dimension column whose values should be represented by color.
 sizeCol::	Name of measure column whose values should determine the circle size.
@@ -28,6 +29,7 @@ ydims:: Array of dimensions (from among `colorDim` and `treeDims`) to be used to
 
 
 
+[#_example]
 == Example
 
 

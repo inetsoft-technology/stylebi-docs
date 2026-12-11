@@ -11,6 +11,7 @@ endif::ai[]
 Sets the color of the dimension or measure axis line.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
@@ -19,6 +20,7 @@ include::partial$colorSyntax.adoc[]
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Company'].lineColor = [255,0,0];

@@ -17,12 +17,14 @@ endif::ai[]
 
 Specifies the index of the currently-selected tab.
 
+[#_type]
 == Type
 Integer::			index of active tab
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Tab1.selectedIndex == 0) {

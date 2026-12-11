@@ -12,6 +12,7 @@ endif::ai[]
 Returns the *net present value* for a schedule of cash flows that is not necessarily periodic, based on a 365-day year. {CALCExcelFunctionPage}
 
 
+[#_parameters]
 == Parameters
 rate::			Discount rate to apply to the cash flows
 values::			Array of numbers representing a series of payments (negative values) and income (positive values) occurring at the specified dates. Must contain at least one positive value and one negative value. Typically, for an investment, the first value is the (negative) amount of the investment, and subsequent values are (positive) payments.
@@ -19,6 +20,7 @@ dates::			Array of dates on which payments are made (first value must be the ear
 
 
 
+[#_example]
 == Example
 Net present value for a $10,000 investment made on January 1, 2008 at a 9% interest rate, where the following subsequent payment are made:
 

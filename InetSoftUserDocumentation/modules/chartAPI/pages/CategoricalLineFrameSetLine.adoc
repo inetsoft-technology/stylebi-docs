@@ -17,6 +17,7 @@ endif::ai[]
 
 Assigns a line style to the specified value.  The corresponding “getter” function is `getLine(val)`. You can also set this using the `bindingInfo.lineFrame.setLine`  property syntax in *onRefresh* script. See the xref:#Example2[] below.
 
+[#_parameter]
 == Parameter
 val::			a data value
 line::			A xref:GLine.adoc[] constant:
@@ -28,6 +29,7 @@ include::partial$gLineConstants.adoc[]
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

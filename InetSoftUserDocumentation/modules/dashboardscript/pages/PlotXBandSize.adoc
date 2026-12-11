@@ -10,6 +10,7 @@ endif::ai[]
 
 Specifies the width of the bands on a categorical or timescale X-axis.
 
+[#_type]
 == Type
 integer::				Number of category groups (for a categorical axis) or the number of date groups (for a timescale axis) to be spanned by each band
 
@@ -21,6 +22,7 @@ integer::				Number of category groups (for a categorical axis) or the number of
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.xBandSize = 2;

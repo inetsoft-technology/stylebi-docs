@@ -9,6 +9,7 @@ endif::ai[]
 
 The line style constants can be used in all properties requiring line style constants, such as separator style, tab fill style, and table borders.
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants below:
 
@@ -37,6 +38,7 @@ xref:commonscript:StyleConstant.adoc[] object:: One of the (integer) constants b
 
 
 
+[#_example]
 == Example
 [source,javascript]
 style = StyleConstant.DOT_LINE;

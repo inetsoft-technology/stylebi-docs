@@ -17,6 +17,7 @@ Specifies the sort order for the Selection List or Tree. You can list choices in
 
 
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[]  integer::
 +
@@ -25,6 +26,7 @@ StyleConstant.SORT_ASC: Ascending order
 StyleConstant.SORT_DESC: Descending order
 StyleConstant.SORT_HIDE_OTHERS: Hide incompatible choices
 
+[#_example]
 == Example
 [source,javascript]
 SelectionList1.sortType = StyleConstant.SORT_ASC;

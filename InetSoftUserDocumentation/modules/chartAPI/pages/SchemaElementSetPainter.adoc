@@ -17,6 +17,7 @@ endif::ai[]
 Specifies the `SchemaPainter` object to be used in drawing the visual chart elements.  The corresponding “getter” function is `getPainter()`.
 
 
+[#_parameter]
 == Parameter
 painter::
 `BoxPainter`: Box and whiskers plot +
@@ -33,6 +34,7 @@ painter::
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

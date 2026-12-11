@@ -16,10 +16,12 @@ endif::ai[]
 
 Specifies the gap in pixels between the Spinner component and its label. See xref:dashboard:SliderSpinnerProperties.adoc[] for information on the '`Gap (px)`' option.
 
+[#_type]
 == Type
 Integer::	Gap in pixels between the component and the label (default: 5)
 
 
+[#_example]
 == Example
 [source,javascript]
 Spinner1.labelVisible = true;

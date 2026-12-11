@@ -11,9 +11,11 @@ endif::ai[]
 
 The area over which to calculate density for a  xref:dashboard:ScatterContourChart.adoc[] or xref:dashboard:ContourMapChart.adoc[]. A larger number produces contours that span larger areas.
 
+[#_type]
 == Type
 Integer
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.contourBandwidth = 10;

@@ -12,6 +12,7 @@ To create a desired chart or table in a Dashboard, you may sometimes need to “
 * Convert multiple measures into a single measure by creating a new dimension. (The new dimension uses the measure labels as dimension values.)
 * Convert a single measure into multiple measures by using existing dimension values. (The new measures use the dimension values as  the measure labels.)
 
+[#_change_multiple_measures_into_a_single_measure]
 == Change Multiple Measures into a Single Measure
 Consider the data block below, which contains one dimension (‘Name’) and three salary measures (‘Year 1’, ‘Year 2’, ‘Year 3’).
 
@@ -35,6 +36,7 @@ image::pivotMeasure4.png[alt="unpivoted data block showing measure labels as dim
 
 . Change the column names as desired. (See xref:ModifyColumn.adoc[] for information on how to modify columns properties.)
 
+[#_change_a_single_measure_into_multiple_measures]
 == Change a Single Measure into Multiple Measures
 Consider the data block below, which contains two dimensions (‘Name’ and ‘Year’) and one measure (‘Salary’).
 

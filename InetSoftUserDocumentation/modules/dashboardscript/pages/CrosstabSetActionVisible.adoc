@@ -18,6 +18,7 @@ Sets the visibility/accessibility of end-user Crosstab features. To disable a fe
 
 NOTE: The 'Sort Column' setting overrides the `sort.crosstab.aggregate` and `sort.crosstab.dimension` property settings in Enterprise Manager.
 
+[#_parameters]
 == Parameters
 name::			Name of Crosstab function (String):
 +
@@ -36,6 +37,7 @@ name::			Name of Crosstab function (String):
 Boolean:: `false`: hide the specified function +
 `true`: show the specified function
 
+[#_example]
 == Example
 [source,javascript]
 Crosstab1.setActionVisible("Show Details", false);

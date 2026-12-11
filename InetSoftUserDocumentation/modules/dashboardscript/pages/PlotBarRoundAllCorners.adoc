@@ -11,10 +11,12 @@ When `true`, rounds all four corners of each bar equally using the radius set by
 
 NOTE: For an xref:dashboard:IntervalChart.adoc[], this is `true` by default, but can be changed by setting `barRoundAllCorners=false`.
 
+[#_type]
 == Type
 Boolean:: `true`: round all four corners +
 `false`: round only the open (value) end
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.barCornerRadius = 0.5;

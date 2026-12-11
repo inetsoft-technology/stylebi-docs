@@ -21,12 +21,14 @@ Specifies whether the Selection Container displays the current state of all Dash
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: display all current selections +
 `false`: do not display current selections
 
 
 
+[#_example]
 == Example
 [source,javascript]
 CurrentSelection1.showCurrentSelection = false;

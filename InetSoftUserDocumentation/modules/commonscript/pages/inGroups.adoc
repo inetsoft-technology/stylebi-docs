@@ -12,6 +12,7 @@ endif::ai[]
 
 In a Freehand Table expression, returns `true` when the values in the list match any group cells in the context.  See xref:dashboardscript:FreehandTable.adoc[] for more information.
 
+[#_parameter]
 == Parameter
 list::			An array of pairs. The first item of each pair is the group name, the second item is the column.
 others::			The label of the “Others” group.
@@ -19,6 +20,7 @@ others::			The label of the “Others” group.
 
 
 
+[#_example]
 ==  Example
 Sum the values in the ‘Total’ column where the group in the ‘Company’ column is "`AMG Logistics`"  and the group in the ‘Salesperson’ column is "`Annie`":
 

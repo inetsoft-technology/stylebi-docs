@@ -20,10 +20,12 @@ include::partial$readOnly.adoc[]
 
 Specifies the selected *label* of the component (not the value). Applies to single value input elements (Slider, Spinner, Radio Button, Combo Box).
 
+[#_type]
 == Type
 String:: 		label of the selected option
 
 
+[#_example]
 == Example
 [source,javascript]
 Text1.text = 'Displaying data for ' + RadioButton1.selectedLabel;

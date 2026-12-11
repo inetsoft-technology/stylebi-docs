@@ -13,6 +13,7 @@ Creates a Chart background based on a requested Google Map. Note that the `maxWi
 
 TIP: You can also configure web map backgrounds without scripting. See xref:administration:Presentation.adoc#WebMap[Web Map] for more information.
 
+[#_parameter]
 == Parameter
 graph::			A graph object
 urlPrefix:: 			The Google maps URL prefix
@@ -24,6 +25,7 @@ maxHeightPx::			The maximum height in pixels within which the data points should
 widthPx::		The actual width of the map image in pixels
 heightPx::		The actual height of the map image in pixels
 
+[#_example]
 ==  Example
 The example below uses Chart API scripting.  See xref:chartAPI:ChartScriptTutorial.adoc[] for  more details about API script.
 

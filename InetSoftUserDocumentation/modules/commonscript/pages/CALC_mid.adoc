@@ -10,11 +10,13 @@ endif::ai[]
 
 Returns `num_chars` consecutive characters from `string`, starting with the location given by `start_num`.  {CALCExcelFunctionPage} To extract a substring with arbitrary starting and ending indexes, use xref:StringObjectsubString.adoc[].
 
+[#_parameters]
 == Parameters
 string::			A string from which to extract characters
 start_num::			Starting index of extracted string. (Index of first character is 1.)
 num_chars::			Number of consecutive characters to extract, starting from `start_num`
 
+[#_example]
 == Example
 [source,javascript]
 ----

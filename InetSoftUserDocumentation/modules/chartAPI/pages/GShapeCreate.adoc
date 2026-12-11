@@ -10,6 +10,7 @@ endif::ai[]
 
 Creates a GShape object. (See xref:GShapeSetFillColor.adoc[] to set the interior color of the shape.)
 
+[#_parameters]
 == Parameters
 outline:: `true`:  draw a border for the shape +
 `false`:  suppress border
@@ -24,6 +25,7 @@ fill::		`true` to fill the shape with color +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

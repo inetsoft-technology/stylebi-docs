@@ -40,6 +40,7 @@ If you select ‘Shared’, select ‘All Users’ to share the bookmark with al
 
 . Press btn:[OK] to save the bookmark.
 
+[#_load_a_bookmark]
 == Load a Bookmark
 To restore a Dashboard to the settings saved in a bookmark, follow the steps below:
 
@@ -63,6 +64,7 @@ image::dashboard:Browse Bookmark Dialog.png[alt="select bookmark to restore"]
 
 The Dashboard is updated with the settings previously saved in the bookmark.
 
+[#_update_a_bookmark]
 == Update a Bookmark
 To update a bookmark with new settings, follow the steps below:
 
@@ -83,6 +85,7 @@ image::dashboard:Browse Bookmark Dialog.png[alt="select bookmark to update"]
 
 NOTE: You can only update a bookmark for which you have write permission. You can only update the *default bookmark* (the bookmark shown in italics or the ‘Home’ bookmark) if you have write permission for the Dashboard and you are the *first user* (among all active users of the Dashboard) to have opened the Dashboard.
 
+[#_delete_a_bookmark]
 == Delete a Bookmark
 To delete a bookmark, follow the steps below:
 
@@ -96,6 +99,7 @@ image::dashboard:AddBookmark.png[alt="press Bookmarks button"]
 
 NOTE: You can only delete a bookmark for which you are the owner. An administrator can also follow xref:administration:LoginAsDifferentUser.adoc[] to delete a bookmark. (The ‘Home’ bookmark cannot be deleted.)
 
+[#_delete_all_bookmarks]
 == Delete All Bookmarks
 To delete all bookmarks based on their age since creation or last access, follow the steps below:
 
@@ -118,6 +122,7 @@ image::dashboard:BookmarkDelete2.png[alt="select Older than or Not accessed sinc
 
 NOTE: You can only delete a bookmark for which you are the owner. An administrator can also follow xref:administration:LoginAsDifferentUser.adoc[] to delete a bookmark. (The ‘Home’ bookmark cannot be deleted.)
 
+[#_modify_bookmark_name_and_sharing]
 == Modify Bookmark Name and Sharing
 To change the name or sharing settings for a bookmark, follow the steps below:
 
@@ -137,6 +142,7 @@ image::dashboard:BookmarkProps.png[alt="press Edit to open Bookmark Properties"]
 
 NOTE: You can only modify a bookmark that you have created yourself. (The ‘Home’ bookmark cannot be modified.)
 
+[#_set_a_default_bookmark]
 == Set a Default Bookmark
 The _default bookmark_ for a Dashboard specifies the settings (filter selections, menu choices, annotations) that will be in effect each time you re-open the Dashboard in the Portal. This is the “starting state” of the Dashboard.
 

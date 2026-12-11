@@ -15,6 +15,7 @@ include::dashboard:partial$availableToEndUsers.adoc[]
 
 A *target line* is a horizontal or vertical line drawn on the Chart that denotes an ideal value (goal or threshold) or representative value (average, minimum, etc.). A *target band* is a horizontal or vertical band drawn on the Chart that denotes either an ideal range (e.g., goal zone) or representative range (e.g., span of maximum to minimum). A *statistical measure* is a line or region drawn on the Chart to represent one or more statistical quantities derived from the data (confidence intervals, percentiles, etc.). A *trend line* (curve fit) is curve that is fit to the data based on a selected model (linear, quadratic, etc.).
 
+[#_add_a_target_line]
 == Add a Target Line
 
 [.videotitle]
@@ -103,6 +104,7 @@ By default, the target line appears on the chart even if its value is greater th
 
 include::ROOT:partial$targetLinesGraphForm.adoc[]
 
+[#_add_a_target_band]
 == Add a Target Band
 
 A _target band_ is a horizontal or vertical band drawn on the chart that generally denotes either an ideal range (e.g., goal zone) or representative range (e.g., span of maximum to minimum). The region within the target band, as well as the regions above and below, can be assigned independent colors.

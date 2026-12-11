@@ -13,6 +13,7 @@ xref:dashboard:GeneralTab.adoc[] for more information about visibility.
 
 Specifies the visibility of the component. This property can be used to dynamically hide elements in a Dashboard.
 
+[#_type]
 == Type
 Boolean::
 `true`: display the component +
@@ -22,6 +23,7 @@ Boolean::
 
 
 
+[#_example]
 == Example
 .Hide or show text based on Gauge value
 [source,javascript]

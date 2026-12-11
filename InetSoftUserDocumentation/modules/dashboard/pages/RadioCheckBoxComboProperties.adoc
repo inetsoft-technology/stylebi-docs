@@ -22,6 +22,7 @@ endif::ai[]
 The ‘Properties’ panel for Radio Button, Check Box, or Combo Box provides *General*, *Data*, and  *Script* tabs. The next sections discuss the Form-specific properties available under these tabs.
 
 
+[#_general_tab]
 == General Tab
 The *General* tab in the ‘Properties’ panel provides the following unique properties for Radio Button, Check Box, and Combo Box.
 
@@ -40,6 +41,7 @@ Select First Item:: For Check Box, selects the first item when the Dashboard loa
 
 image::Capture_062.png[alt="radio button check box combo box general tab"]
 
+[#_data_tab]
 == Data Tab
 The *Data* tab in the ‘Properties’ panel provides the following unique property for  Combo Box only. Other properties are the same as for Sliders and Spinners.  See xref:SliderSpinnerProperties.adoc[].
 
@@ -77,6 +79,7 @@ Format Date Values Sent to Query::  A Date format code that should be used to fo
 
 image::ComboBoxDataTab.png[alt="Data tab in Combo Box Properties dialog"]
 
+[#_label_tab]
 == Label Tab
 The *Label* tab in the ‘Properties’ panel provides the following unique properties for Combo Box.
 
@@ -85,5 +88,6 @@ Label Text:: The contents of the label. You can enter static text, or use Form c
 Label Position:: The position of the label relative to the component.
 Gap:: The gap in pixels between the component and the label.
 
+[#_script_tab]
 == Script Tab
 {commonScript}

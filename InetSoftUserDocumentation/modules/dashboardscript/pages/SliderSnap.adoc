@@ -19,6 +19,7 @@ Specifies whether the Slider handle snaps to the specified increment.
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: Snap to increment +
 `false`: Do not snap  (default)
@@ -28,6 +29,7 @@ Boolean::	`true`: Snap to increment +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Slider1.snap = true;

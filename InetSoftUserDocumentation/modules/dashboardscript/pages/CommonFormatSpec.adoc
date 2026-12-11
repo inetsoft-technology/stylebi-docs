@@ -15,9 +15,11 @@ xref:dashboard:VisualFormat.adoc[] for more information about format specificati
 Specifies a formatting instruction to be used for representing data on the screen.
 
 
+[#_type]
 == Type
 The formatting instruction is specific to the format type, Date, Number, or Text.
 
+[#_date]
 === Date
 Date masks use the symbols shown below.  See  xref:dashboard:DataFormat.adoc#DateFormat[Date Format] for more examples.
 
@@ -43,6 +45,7 @@ Therefore, mask 'MMM-dd-yyyy' yields “Nov-08-2006.”
 ====
 
 
+[#_numeric]
 === Numeric
 Numeric masks use the symbols shown below.  See  xref:dashboard:DataFormat.adoc#NumberFormat[Number Format] for more examples.
 
@@ -58,6 +61,7 @@ For the number 124521.63:
 ====
 
 
+[#_text]
 === Text
 For text formatting, use `pass:[{0}]` as a placeholder for the string data.
 
@@ -75,6 +79,7 @@ Salesperson: {0} yields 'Salesperson: Susan'
 
 
 
+[#_examples]
 == Examples
 [source,javascript]
 ----

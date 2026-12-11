@@ -13,6 +13,7 @@ Sets the zoom level for a xref:dashboard:MapChart.adoc[] with a Google Map backg
 NOTE: This property *does not apply* to maps that use the default background or Mapbox background. Use the xref:PlotZoom.adoc[] property instead.
 
 
+[#_type]
 == Type
 Non-negative integer. Zoom levels up to 18 may be supported, but the available level of detail depends on the geographical region. See https://developers.google.com/maps/documentation[Google Maps Platform Documentation] for more details about zoom levels.
 
@@ -27,6 +28,7 @@ Non-negative integer. Zoom levels up to 18 may be supported, but the available l
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.zoomLevel = 5;

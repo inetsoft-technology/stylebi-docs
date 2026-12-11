@@ -15,6 +15,7 @@ Draws a set of horizontal or vertical target bands in the plot area using the sp
 include::ROOT:partial$targetLinesGraphForm.adoc[]
 
 
+[#_parameter]
 == Parameter
 measure::			Name of measure on which to draw target bands
 colors::			Color (see xref:PlotValueColor.adoc[]) or array of colors to fill area of bands
@@ -43,6 +44,7 @@ labelColor::				The color (see xref:PlotValueColor.adoc[]) to apply to all band 
 
 
 
+[#_examples]
 ==  Examples
 .Single Target Band
 [source,javascript]

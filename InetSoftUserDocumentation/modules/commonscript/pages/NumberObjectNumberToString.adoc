@@ -17,10 +17,12 @@ Convert a number to a string.  You can also convert a number to a string by simp
 
 
 
+[#_parameters]
 == Parameters
 value:: 			A numerical value to convert to a string value
 
 
+[#_examples]
 == Examples
 [source,javascript]
 numberToString(35) + ' years old'; // returns “35 years old”

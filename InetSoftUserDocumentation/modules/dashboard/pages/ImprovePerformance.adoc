@@ -12,6 +12,7 @@ The best method for boosting Dashboard performance is to create a _materialized 
 
 IMPORTANT: If a VPM is in use, materialized views can only be created in Enterprise Manager.  See xref:administration:MaterializedView.adoc[] in xref:administration:ManageServer.adoc[] for more details.
 
+[#_create_materialized_view]
 == Create Materialized View
 
 [.videotitle]
@@ -52,6 +53,7 @@ image::Materialized View Portal3.png[alt="assets listed for materialized view cr
 +
 If you select the ‘Run in Background’ option, the materialized view will be scheduled to begin generation. You can check the status of the task under the *Schedule* page. (See xref:user:ScheduleDashboard.adoc[]. for more information about managing scheduled tasks).
 
+[#_delete_materialized_view]
 == Delete Materialized View
 To *delete* the materialized view for a Dashboard that is displayed with the {buttonMaterializationIcon}, follow the steps below:
 

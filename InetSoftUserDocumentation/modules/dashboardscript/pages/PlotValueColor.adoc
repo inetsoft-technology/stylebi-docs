@@ -12,9 +12,11 @@ xref:PlotValueFormats.adoc[] to set the color of a value on a multi-style chart.
 
 Sets the color for data values displayed in the chart plot area.
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.valueColor = [255,0,255];

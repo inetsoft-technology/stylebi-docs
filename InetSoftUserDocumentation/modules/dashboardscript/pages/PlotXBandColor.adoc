@@ -15,9 +15,11 @@ Displays bands of the specified color on a categorical or timescale X-axis.
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.xBandColor = [150,150,200];

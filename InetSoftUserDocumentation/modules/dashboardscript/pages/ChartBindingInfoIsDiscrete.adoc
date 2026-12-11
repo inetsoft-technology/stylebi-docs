@@ -16,11 +16,13 @@ Returns the state of the specified column, designated as ‘discrete’ or not.
 
 
 
+[#_parameter]
 == Parameter
 col::			Name of field to test for discrete
 
 
 
+[#_return]
 == Return
 Boolean:: `true`: Field is set as discrete +
 `false`: Field is not set as discrete
@@ -33,6 +35,7 @@ Boolean:: `true`: Field is set as discrete +
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

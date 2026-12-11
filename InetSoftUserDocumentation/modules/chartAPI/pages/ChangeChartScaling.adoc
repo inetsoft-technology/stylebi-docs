@@ -16,6 +16,7 @@ A xref:chartAPI:Scale.adoc[] object determines how abstract data values are mapp
 
 NOTE: Some objects, such as xref:chartAPI:IntervalElement.adoc[], create an implicit xref:chartAPI:Scale.adoc[].
 
+[#_change_chart_axis_scaling]
 == Change Chart Axis Scaling
 
 [WARNING,caption=see also]
@@ -121,6 +122,7 @@ image::commonscript:Axis Range Example 4.png[alt="Category selection list added 
 . Select different combinations of categories from the ‘Category’ Selection List, and observe how the Chart axis updates.
 ====
 
+[#_change_visualframe_scaling]
 == Change VisualFrame Scaling
 
 A xref:chartAPI:VisualFrame.adoc[] object contains information about how data values are mapped to physical properties of Chart elements. For example, a xref:chartAPI:BrightnessColorFrame.adoc[] contains information about how data values in a field map to the brightness of corresponding Chart elements. Mappings of this type require a xref:chartAPI:Scale.adoc[].

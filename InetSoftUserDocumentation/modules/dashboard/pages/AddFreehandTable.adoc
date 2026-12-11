@@ -13,6 +13,7 @@ xref:dashboardscript:AccessComponentData.adoc[] in xref:dashboardscript:Advanced
 
 A Freehand Table is an advanced component that provides greater layout flexibility than a Table or Crosstab, and also allows the use of formulas in table cells.
 
+[#_why_create_a_freehand_table]
 == Why Create a Freehand Table?
 A Freehand Table is an advanced component that enables you to perform  groupings and layouts *that are not possible*  in a Crosstab or Regular Table.  Most Freehand Tables strongly resemble Crosstabs, but have the following features that you *cannot* create in a Crosstab.
 
@@ -75,6 +76,7 @@ video::306617295#chapter=16541283[vimeo,640,400]
 
 To create a new Freehand Table, follow the steps below:
 
+[#_add_the_freehand_table]
 === Add the Freehand Table
 . Drag a Freehand Table from the *Toolbox* panel into the Dashboard.
 +
@@ -88,6 +90,7 @@ This opens the Freehand Table Editor.
 +
 image::Freehand Table Binding Dialog.png[alt="freehand table editor binding dialog"]
 
+[#_bind_data_to_the_freehand_table]
 === Bind Data to the Freehand Table
 [start=3]
 . Drag the desired fields from the data source into the table diagram in the binding dialog box.
@@ -99,6 +102,7 @@ image::Freehand Table Binding New1.png[alt="drag fields from data source into ta
 +
 include::dashboard:partial$bindToComponent.adoc[]
 
+[#_edit_a_dimension]
 === Edit a Dimension
 [start=4]
 . *_Optional:_* Click on any *dimension* that you want to group, and select the ‘Group’ option. Press the {buttonEdit} next to the ‘Group’ option.
@@ -167,6 +171,7 @@ image::Freehand Table Group7.png[alt="press Finish Editing to close the editor"]
 
 ****
 
+[#_edit_a_measure]
 === Edit a Measure
 [start=6]
 . *_Optional:_* Click on any *measure* that you want to aggregate, and select the ‘Summarize’ option. Press the {buttonEdit} next to the ‘Summarize’ option.
@@ -187,6 +192,7 @@ video::306617295#chapter=16540190[vimeo,640,400]
 
 . Press btn:[OK].
 
+[#_change_cell_expansion]
 === Change Cell Expansion
 [start=8]
 . For any field that returns an array of values, Select ‘Expand Cell’ and set the expansion direction (‘Horizontal’ or ‘Vertical’).
@@ -260,6 +266,7 @@ See the following sections for more information on how to reference data within 
 * xref:dashboardscript:RunQueryFromScript.adoc[] for more information on using `runQuery()` to reference data from an arbitrary  Data Worksheet.
 ****
 
+[#_add_rows_and_columns]
 === Add Rows and Columns
 [start=10]
 . To *add* rows and columns, right-click on a cell in the table diagram and select the desired option from the context menu ('`Insert Rows/Columns`', '`Insert Row`', '`Append Row`', '`Insert Column`', '`Append Column`'). To *remove* a row or column,  right-click on a cell in the table diagram and select the desired option from the context menu ('`Delete Row`' or  '`Delete Column`').
@@ -280,6 +287,7 @@ image::Freehand Table Binding New3.png[alt="right-click cell to add or remove ro
 +
 To *combine* multiple cells into a single cell, {buttonCtrl}-click to select the desired cells in the table diagram, then right-click and select '`Merge Cells`'.  This is useful when the addition of new rows or columns creates undesired blank cells. Merge these cells together so that a single label or value can be placed in the merged cell.  This is typically used  for static cells; see above for information on merging *expanding cells*.
 
+[#_add_formatting]
 === Add Formatting
 [start=11]
 . To add formatting to any cell (column or row), select the desired cell or cells, and then select the *Format* tab in the left panel.  See xref:VisualFormat.adoc[] and xref:DataFormat.adoc[] for more information about formatting options.

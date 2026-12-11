@@ -11,9 +11,11 @@ endif::ai[]
 
 Sets the transparency of the contour *edge* for a  xref:dashboard:ScatterContourChart.adoc[] or xref:dashboard:ContourMapChart.adoc[]. (The transparency of the contour *center* is determined by the xref:PlotPlotAlpha.adoc[] property.) A value of `0` indicates complete transparency (edge not visible), and a value of `1` indicates complete opacity.
 
+[#_type]
 == Type
 Number	between	0 and 1
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.contourEdgeAlpha = 0.7;

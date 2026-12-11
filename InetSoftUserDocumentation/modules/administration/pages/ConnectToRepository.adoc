@@ -12,6 +12,7 @@ include::ROOT:partial$enterpriseOnly.adoc[]
 
 You must use the *Administration Console* to  connect to a repository before running certain commands, and you can only be connected to one repository at a time.
 
+[#_open_the_administration_console]
 == Open the Administration Console
 
 To run the  *Administration Console*, use the following command:
@@ -40,9 +41,11 @@ To download or upload files from a *running server* (where '_/local/directory/pa
 
 
 
+[#_connect_to_a_repository]
 == Connect to a Repository
 The `:connect` command makes the connection to a repository.
 
+[#_parameter]
 === Parameter
 path:: 			File-system path to a local repository or URL of a remote repository.
 +
@@ -61,6 +64,7 @@ password:: The password used to authenticate with the repository.
 ====
 
 
+[#_disconnect_from_a_repository]
 == Disconnect from a Repository
 
 The `:disconnect` command disconnects the current repository connection (if one exists).

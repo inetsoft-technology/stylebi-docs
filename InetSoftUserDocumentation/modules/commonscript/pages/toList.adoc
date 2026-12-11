@@ -12,10 +12,12 @@ endif::ai[]
 
 Remove duplicate entries from input array to yield a list of unique elements with optional sorting and grouping. See xref:dashboardscript:SpecialFreehandFunctions.adoc#toList[toList] in xref:dashboardscript:SpecialFreehandFunctions.adoc[] for application to Freehand Table.
 
+[#_parameters]
 == Parameters
 list::			array to filter
 options::			a comma-separated *Options String* specifying 			property-value pairs below
 
+[#_options_string]
 == Options String
 sort:: 			Return sorted values {`asc`,`desc`,`false`}
 sorton::			Measure by which to sort, e.g., `sum(Total)`, prior to filtering by `maxrows`
@@ -33,6 +35,7 @@ timeseries:: When `true`, specifies that gaps in Date data should be retained. F
 
 
 
+[#_example]
 ==  Example
 [source,javascript]
 Array1 = [2,3,1,2,3,3,2,2,1,0];

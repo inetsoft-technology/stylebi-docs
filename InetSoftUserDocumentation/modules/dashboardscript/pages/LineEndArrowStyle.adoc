@@ -17,6 +17,7 @@ endif::ai[]
 Specifies the style of arrow to place at the end of the line.
 
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[] integer::		`0`: No arrow +
 `StyleConstant.ARROW_LINE_1`: Solid arrow +
@@ -25,6 +26,7 @@ xref:commonscript:StyleConstant.adoc[] integer::		`0`: No arrow +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Line1.endArrowStyle = StyleConstant.ARROW_LINE_3;

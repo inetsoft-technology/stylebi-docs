@@ -12,10 +12,12 @@ xref:dashboard:GeneralTab.adoc[] for more information about enabling a component
 
 Specifies whether the user can interact with the component. A disabled component appears dimmed when the user opens the Dashboard.
 
+[#_type]
 == Type
 Boolean (`true`: enable, `false`: disable)
 
 
+[#_example]
 == Example
 [source,javascript]
 enabled = false;

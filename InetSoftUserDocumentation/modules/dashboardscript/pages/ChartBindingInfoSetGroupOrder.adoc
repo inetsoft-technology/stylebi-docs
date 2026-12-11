@@ -15,6 +15,7 @@ xref:dashboardscript:ChartBindingInfoGetGroupOrder.adoc[]  to set the binding in
 Specifies the grouping level for a specified Date dimension.
 
 
+[#_parameters]
 == Parameters
 col::			Date field to group
 grouping:: One of the following constants.
@@ -45,6 +46,7 @@ The distinction between grouping levels such as `Chart.MONTH_INTERVAL` and `Char
 The same distinction obtains for `Chart.DAY_INTERVAL`, `Chart.DAY_OF_MONTH_PART`, and other similar pairs.
 
 
+[#_example]
 == Example
 
 [source,javascript]

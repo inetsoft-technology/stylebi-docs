@@ -16,6 +16,7 @@ You can configure an Embedded Table to be *editable* by users and  save user mod
 An *editable* table is a table whose data can be modified by the user and written back to the Data Worksheet. The following sections explain how to create an Editable Table.
 
 
+[#_set_a_table_as_editable]
 === Set a Table as  Editable
 To set a table as *editable*, follow the steps below:
 
@@ -49,6 +50,7 @@ Each type of column editor provides settings which allow you to restrict the val
 
 You can apply formatting to an editable column in the usual manner (see xref:DataFormat.adoc[]). Formatting is applied to existing column data as well as to any data that a user adds or edits in the column.
 
+[#_set_visibility_for_a_column]
 === Set Visibility for a Column
 You can choose to hide specific table columns, for example when the table includes a primary key column (used to write data back to the database) that should not be displayed to the user. See xref:AddTable.adoc[] or xref:AddCrosstab.adoc[] for information about how to hide table columns.
 
@@ -59,6 +61,7 @@ To retrieve the value of a hidden column, use the script function xref:dashboard
 ==  Validate User Input
 You can configure TextInput components and Editable Table columns  with different types of input controls and validation features. (See xref:#SetEditOptionsforColumn[] above for information on how to make a Table editable and set these column options.) The following sections describe the available editors.
 
+[#_boolean_data]
 === Boolean Data
 The ‘Boolean Editor’ provides the user with a simple checkbox input. This allows the user to enter `true` (checked) or `false` (unchecked) into an Editable Table cell or a TextInput component.
 
@@ -66,6 +69,7 @@ image::dashboard:Column Boolean Editor.png[alt="boolean editor checkbox for true
 
 
 
+[#_categorical_data]
 === Categorical Data
 The ‘ComboBox Editor’ provides the user with standard menu input. This allows a user to simply select a value from a predefined list.
 
@@ -98,6 +102,7 @@ image::dashboardscript:Radio query.png[alt="select query data block and label va
 
 Enable both the ‘Embedded’ and ‘Query’ options to merge together the values retrieved from both sources into a single list.
 
+[#_date_data]
 === Date Data
 The ‘Date Editor’ provides the user with a pop-up calendar on which to select a date. This allows a user to enter date values into an Editable Table cell or a TextInput component.
 
@@ -109,6 +114,7 @@ Minimum:: Specifies the start date for the permitted time interval. If the user 
 Maximum:: Specifies the end date for the permitted time interval. If the user enters a date later than the maximum, the error message will be displayed.
 Error Message:: A text message to display when the user enters a date outside the specified interval. The placeholder `pass:[{0}]` can be used to insert the user-entered value at a desired location in the error message. Example error message: `The value you entered, pass:[{0}], is not acceptable.`
 
+[#_decimal_data]
 === Decimal Data
 
 The ‘Float Editor’ provides the user with a standard floating point field input. This allows a user to type decimal values into an editable table cell or a TextInput component.
@@ -124,6 +130,7 @@ Minimum:: Specifies the lowest allowed floating point value. If the user enters 
 Maximum:: Specifies the highest allowed floating point value. If the user enters a value higher than the maximum, the error message will be displayed.
 Error Message:: A text message to display when the user enters a value outside the specified interval. The placeholder `pass:[{0}]` can be used to insert the user-entered value at a desired location in the error message. Example error message: `The value you entered, pass:[{0}], is not acceptable.`
 
+[#_integer_data]
 === Integer Data
 
 
@@ -231,6 +238,7 @@ and saved for use by certain methods.
 The following sections explain how to access user-modified data so that it can be written back to the database.
 
 
+[#_access_user_modified_data_in_table]
 === Access User-Modified Data in Table
 
 
@@ -258,6 +266,7 @@ Table1.commit(idx):: Removes the row returned by `getFormRows(idx)` from the arr
 
 
 
+[#_access_user_modified_data_from_textinput]
 === Access User-Modified Data from TextInput
 To acquire the data that a user has entered in a TextInput component (see xref:TextInputProperties.adoc[]), simply reference the component’s `value` property:
 

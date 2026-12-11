@@ -63,6 +63,7 @@ To *undo a grouping*, right-click the Container  and select ‘Ungroup’ from t
 
 
 
+[#_align_and_distribute_components]
 == Align and Distribute Components
 
 You can align, distribute, and match sizes of multiple components on the Dashboard. To align multiple components, first *select* the desired components. (See xref:#SelectComponents[].) Then press the {buttonArrange} on the toolbar and choose the desired alignment.
@@ -89,6 +90,7 @@ See xref:SelectionContainerProperties.adoc[] for information about additional Se
 
 
 
+[#_combine_multiple_components_in_a_tabbed_interface]
 == Combine Multiple Components in a Tabbed Interface
 A Tabbed Interface allows you to stack components onto distinct pages that are accessed by tabs. Since only one tab is visible at a time, this allows you to comfortably display many components in the same space on the Dashboard.
 
@@ -106,6 +108,7 @@ Note that each component is placed in the top-left corner within its own tab. To
 
 To apply a unique style to the active (currently selected) tab, click on a tab to make it active, and then apply the desired styling from the *Format* panel. (See xref:TabbedInterfaceProperties.adoc[]   for additional information.)
 
+[#_pop_or_tip_a_component]
 == Pop or Tip a Component
 In some cases, you may want display a component only when the user takes a specific action, and otherwise keep it hidden.  There are several ways to do this:
 
@@ -119,9 +122,11 @@ To *hide* a Dashboard component, set the '`Visible`' property on the *General* t
 
 Use Form controls to allow the user to selectively hide and show various components on the Dashboard. For example, you can provide a Form component that lets the user choose whether to see data displayed in a Table or Chart (by dynamically controlling the '`Visible`' property of a Table and Chart that occupy the same space on the Dashboard). See xref:DynamicallySetProperties.adoc[]  for more information.
 
+[#_adapt_component_data_display]
 == Adapt Component Data Display
 Use Form controls to allow the user to modify the data displayed on  data view components such as  Charts or Crosstabs. For example, rather than adding several different Charts to the Dashboard, provide  Form components that let the user choose from a set of dimensions and measures to display on a single Chart (by dynamically controlling the fields bound in the 'X' and 'Y' regions of the Chart Editor). See xref:DynamicallySetProperties.adoc[]  for more information.
 
+[#_enable_user_editing]
 == Enable User Editing
 Provide the user with access to the Chart Editor and Crosstab Editor so that the user can change the properties of a Chart or Crosstab to suit their own needs, thus  eliminating the need for multiple Charts and Crosstabs. End-user access to these tools is enabled by default. See xref:EndUserChartControl.adoc[] for more information.
 

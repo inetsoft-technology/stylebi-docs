@@ -11,9 +11,11 @@ endif::ai[]
 
 JavaScript function to compare sort order of this string and another string given by `compare_string`.   See https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare[String.prototype.localeCompare()] in the {JavaScriptRef} for details on usage.
 
+[#_parameters]
 == Parameters
 compare_string:: The string to compare to this string
 
+[#_returns]
 == Returns
 Negative number:: If this string comes *before* the `compare_string` in sorting
 Zero:: If strings are identical
@@ -23,6 +25,7 @@ Positive number:: If this string comes *after* the `compare_string` in sorting
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var str = 'réservé';

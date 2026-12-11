@@ -19,12 +19,14 @@ xref:dashboard:TableProperties.adoc[] to set the property without using script.
 Specifies that users can delete rows of an *Editable Table*. See xref:dashboard:WriteBackToStorage.adoc#AccessUserModifiedData[Access User-Modified Data] for more details. (Use xref:TableForm.adoc[] to make a Table editable.)
 
 
+[#_type]
 == Type
 Boolean:: `true`: allow row deletion +
 `false`: do not allow row deletion
 
 
 
+[#_example]
 == Example
 [source,javascript]
 TableView1.del = true;

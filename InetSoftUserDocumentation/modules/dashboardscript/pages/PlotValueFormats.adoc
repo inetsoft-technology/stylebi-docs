@@ -25,9 +25,11 @@ Provides access to value formatting for Charts that have ‘Multiple Styles’ e
 
 
 
+[#_type]
 == Type
 See the following properties for the appropriate value type: xref:PlotValueColor.adoc[], xref:PlotValueFont.adoc[], xref:PlotValueFormat.adoc[], xref:PlotValueRotation.adoc[].
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.valueFormats['Sum(Quantity Purchased)'].color = [255,0,0];

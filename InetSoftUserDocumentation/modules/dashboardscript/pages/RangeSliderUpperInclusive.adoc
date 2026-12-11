@@ -31,6 +31,7 @@ The range display on the slider reflects the status of the `upperInclusive` prop
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: Include upper limit in selection (default) +
 `false`: Exclude upper limit from selection
@@ -39,6 +40,7 @@ Boolean::	`true`: Include upper limit in selection (default) +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 RangeSlider1.upperInclusive=false;

@@ -16,6 +16,7 @@ xref:ChartBindingInfoGetStockBindingField.adoc[]  to obtain the binding informat
 
 Configure the binding for a xref:dashboard:StockChart.adoc[], also known as an open-hi-low-close (OHLC) chart. A stock chart displays four different measures, “low,” “high,” “opening,” and “closing,” and is most often used to plot trading information.
 
+[#_parameter]
 == Parameter
 arr::			Array of properties for a stock chart measure:
 +
@@ -47,6 +48,7 @@ field2::			Optional second operand for a bivariate formula (e.g., correlation).
 
 
 
+[#_example]
 == Example
 To create a stock chart that displays the average high, low, opening, and closing prices by quarter, follow the steps below:
 

@@ -20,9 +20,11 @@ image::commonscript:bindingInfoSetFormula_2.png[alt="crosstab editor Trend and C
 
 
 
+[#_parameters]
 == Parameters
 measure::			String: Name of a measure
 
+[#_returns]
 == Returns
 Integer::		`0`: No percent representation +
  `2`: Percent of grand total
@@ -31,6 +33,7 @@ Integer::		`0`: No percent representation +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if(Crosstab1.bindingInfo.getPercentageType('Total')==StyleConstant.PERCENTAGE_OF_GRANDTOTAL){

@@ -18,12 +18,14 @@ xref:ChartBindingInfoGeoFields.adoc[] to associate fields with the ‘Geographic
 Returns the names of the query fields (as an array) that are currently assigned to the ‘Geographic’ binding at runtime. This property is read-only.
 
 
+[#_type]
 ==  Type
 Array of Strings
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Chart1.geoFields[0] == 'State') {

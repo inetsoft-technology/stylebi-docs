@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the clean *price* per $100 face value of a security that pays periodic interest. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 settlement::			Date object: The security’s settlement date
 maturity::			Date object: Security’s maturity date (date when security expires)
@@ -26,6 +27,7 @@ include::partial$basisTable.adoc[]
 
 
 
+[#_example]
 == Example
 Clean price for a security with coupon rate of 5.75%, annual yield of 6.5%, redemption price of $100, settlement date of February 15, 2008, maturity date of October 15, 2017, two coupon payments per year, and US 30/360 counting convention.
 

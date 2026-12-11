@@ -20,6 +20,7 @@ Sets the visibility/accessibility of end-user Selection List or Selection Tree f
 
 
 
+[#_parameter]
 == Parameter
 name::			Name of toolbar button (String):
 +
@@ -45,6 +46,7 @@ Boolean:: `false`: hide the specified function +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 SelectionList1.setActionVisible("Reverse", false);

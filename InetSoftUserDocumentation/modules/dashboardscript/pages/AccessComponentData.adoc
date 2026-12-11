@@ -220,9 +220,11 @@ image::commonscript:DrillMemberExample4.png[alt="chart editor with drillMember e
 image::commonscript:DrillMemberExample5.png[alt="chart filtered by state selection showing city dimension on X-axis"]
 ====
 
+[#_output_components]
 == Output Components
 You can access the data in Output components within the Dashboard using the  xref:GaugeValue.adoc[] keyword, for example, `Gauge1.value`, `Text1.value`, `Image1.value`.
 
+[#_chart_components]
 == Chart Components
 You can access Chart data in scripts by referencing the Chart’s `data` or `table` properties. See xref:chartAPI:AccessChartData.adoc[] in xref:chartAPI:ChartScriptTutorial.adoc[] for full details.
 

@@ -41,9 +41,11 @@ include::partial$readOnly.adoc[]
 
 Returns an array of groups to which the current user belongs. You can use this  for  conditional logic such as  showing, hiding, or labeling UI components based on the user's group.
 
+[#_type]
 === Type
 Array of Strings:: Groups to which current user belongs
 
+[#_example]
 === Example
 [source,javascript]
 alert('User belongs to: ' + parameter._GROUPS_.join(', '))
@@ -52,56 +54,68 @@ include::ROOT:partial$vpmSecurityNote.adoc[]
 
 
 
+[#_parameter_roles]
 == pass:[parameter._ROLES_]
 include::partial$readOnly.adoc[]
 
 Returns an array of roles possessed by the current user. You can use this  for  conditional logic such as  showing, hiding, or labeling UI components based on the user's roles.
 
+[#_type_2]
 === Type
 Array of Strings::	Roles possesed by current user
 
+[#_example_2]
 === Example
 [source,javascript]
 alert('User roles: ' + parameter._ROLES_.join(', '))
 
 include::ROOT:partial$vpmSecurityNote.adoc[]
 
+[#_parameter_user]
 == pass:[parameter._USER_]
 include::partial$readOnly.adoc[]
 
 Returns the username of the current user. You can use this  for  conditional logic such as  showing, hiding, or labeling UI components based on the username.
 
+[#_type_3]
 === Type
 String:: Username of current user
 
+[#_example_3]
 === Example
 [source,javascript]
 alert('Logged in as ' + parameter._USER_)
 
 include::ROOT:partial$vpmSecurityNote.adoc[]
 
+[#_parameter_link_host]
 == pass:[parameter.__LINK_HOST__]
 include::partial$readOnly.adoc[]
 
 Returns the hostname and port of the  server hosting the dashboard.
 
+[#_type_4]
 === Type
 String:: Server hostname
 
+[#_example_4]
 === Example
 [source,javascript]
 alert('This server is named ' + parameter.__LINK_HOST__)
 
 image::dashboardscript:parameterLINKHOST.png[alt="alert dialog displaying server hostname from LINK_HOST parameter"]
 
+[#_parameter_link_uri]
 == pass:[parameter.__LINK_URI__]
 include::partial$readOnly.adoc[]
 
 Returns the root URL at which the current dashboard is being accessed.
 
+[#_type_5]
 === Type
 String:: Dashboard URI
 
+[#_example_5]
 === Example
 [source,javascript]
 
@@ -111,6 +125,7 @@ alert('This dashboard is served from ' + parameter.__LINK_URI__)
 image::dashboardscript:parameterLINKURI.png[alt="alert dialog displaying dashboard root URL from LINK_URI parameter"]
 
 
+[#_parameter_principle]
 == pass:[parameter.__principle__]
 include::partial$readOnly.adoc[]
 
@@ -118,34 +133,42 @@ include::partial$readOnly.adoc[]
 Returns the `SRPrincipal` object, which contains session information. See xref:integration:AccessUserSession.adoc[]  in xref:integration:AdvancedServerIntegration.adoc[]  for details on writing user data to SRPrincipal.
 
 
+[#_type_6]
 === Type
 Object::				SRPrincipal object
 
+[#_example_6]
 === Example
 [source,javascript]
 var p = parameter.__principal__;
 p.setParameter('State', ['NJ', 'NY', 'CT']);
 
+[#_parameter_length]
 == parameter.length
 include::partial$readOnly.adoc[]
 
 Returns the number of currently defined parameters.
 
+[#_type_7]
 === Type
 Integer::				Number of currently defined parameters
 
+[#_example_7]
 === Example
 [source,javascript]
 alert(parameter.length)
 
+[#_parameter_parameternames]
 == parameter.parameterNames
 include::partial$readOnly.adoc[]
 
 An array containing the current parameter names.
 
+[#_type_8]
 === Type
 String::				Parameter Name
 
+[#_example_8]
 === Example
 [source,javascript]
 alert(parameter.parameterNames[0])

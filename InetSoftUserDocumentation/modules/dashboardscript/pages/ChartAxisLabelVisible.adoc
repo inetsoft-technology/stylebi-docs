@@ -11,11 +11,13 @@ endif::ai[]
 Sets the visibility of the dimension or measure axis labels.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 Boolean
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Company'].labelVisible = false;

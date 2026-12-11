@@ -21,6 +21,7 @@ Specifies whether server or client time should be used when the ComboBox is conf
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: user server time  +
 `false`: use client time
@@ -28,6 +29,7 @@ Boolean:: `true`: user server time  +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.serverTimeZone = true;

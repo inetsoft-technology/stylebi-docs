@@ -12,9 +12,11 @@ Sets the Y-axis title font.
 
 
 
+[#_type]
 == Type
 {javaawtfont} or font description
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.yTitle.font = new java.awt.Font('Serif', java.awt.Font.BOLD, 12);

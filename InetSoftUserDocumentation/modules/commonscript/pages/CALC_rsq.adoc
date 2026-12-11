@@ -12,11 +12,13 @@ Returns the square of the Pearson product moment correlation coefficient (*R^2^*
 
 The R^2^ coefficient indicates the degree to which variance in `array2` can be accounted for by variance in `array1` (or vice versa). An R^2^ value near 0 indicates that the values in `array1` and `array2` have little linear relationship. An R^2^ value near 1 indicates that the values in `array1` and `array2` have a strong linear relationship, such that the variance in `array2` can be largely explained by variance in `array1` using a linear model.
 
+[#_parameters]
 == Parameters
 array1::			Array of real values
 array2::			Array of real values
 
 
+[#_example]
 == Example
 
 [source,javascript]

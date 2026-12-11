@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the sum of the elements in `array2` corresponding to elements in `array1` that satisfy the condition given by `conditionString`.  {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array1::				Array of elements to test against condition
 conditionString:: Condition to test. Examples of valid condition strings are `'>30000'`, `'=4000'`, and `'<3500'`.
@@ -20,6 +21,7 @@ array2::				Array containing values to sum
 
 
 
+[#_example]
 == Example
 Sum the values in array `[1,2,3,4,5]` having same positions as the values in array `[10,25,30,15,45]` that are greater than 20.
 [source,javascript]

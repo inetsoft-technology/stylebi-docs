@@ -18,12 +18,14 @@ Specifies a tooltip to be displayed on the Image component. Use placeholder `pas
 
 
 
+[#_type]
 == Type
 String::			The tooltip to display
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.toolTip = "<b>Total Sales</b>: {0,number,$##,###.00}";

@@ -19,6 +19,7 @@ Specifies how collisions (labels occupying the same location) should be handled.
 
 
 
+[#_parameter]
 == Parameter
 value::			One of the following constants:
 +
@@ -28,6 +29,7 @@ VLabel.MOVE_FREE  // move label any direction
 VLabel.MOVE_RIGHT // move label right
 VLabel.MOVE_UP    // move label up
 
+[#_example]
 == Example
 
 

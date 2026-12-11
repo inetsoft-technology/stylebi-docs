@@ -17,11 +17,13 @@ Returns the state of the specified Date column, designated as time-series or not
 
 
 
+[#_parameter]
 == Parameter
 col::			Name of field to test for time-series
 
 
 
+[#_return]
 == Return
 Boolean:: `true`: Field is set as time-series +
 `false`: Field is not set as time-series
@@ -34,6 +36,7 @@ Boolean:: `true`: Field is set as time-series +
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

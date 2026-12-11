@@ -19,6 +19,7 @@ endif::ai[]
 
 The Selection List component’s ‘Properties’ dialog box provides *General*, *Data*, and *Script* tabs. The next sections discuss the component-specific properties available under these tabs.
 
+[#_general_tab]
 == General Tab
 The *General* tab in the ‘Selection List Properties’ dialog box provides the following Selection List-specific properties.
 
@@ -38,6 +39,7 @@ Action::
 * *Select First Item*: Selects the first item when the Dashboard loads (if no items are preselected).
 * *Allow toggle between single and multi-selection*: This allows the user to switch between single-selection and multi-selection by using the {buttonSelectionSingle} or {buttonSelectionMulti}, respectively.
 
+[#_data_tab]
 == Data Tab
 
 The *Data* tab in the ‘Selection List Properties’ dialog box provides the following Selection List-specific properties.
@@ -57,5 +59,6 @@ include::ROOT:partial$measureAndDimensionTip.adoc[]
 
 Compatible Tables:: Lists data blocks with columns compatible for multi-block filtering. To configure this component to filter multiple data blocks simultaneously, see xref:AddFilterComponents.adoc#FilterMultipleDataBlocks[Filter Multiple Data Blocks].
 
+[#_script_tab]
 == Script Tab
 {commonScript}

@@ -17,6 +17,7 @@ xref:dashboard:TextProperties.adoc[] for general information about the Text comp
 
 Sets the transparency (alpha) of the component used as the “pop component”. (See xref:TextPopComponent.adoc[].)
 
+[#_type]
 == Type
 Integer::			Value between `0` (transparent) and `100` (opaque)
 
@@ -24,6 +25,7 @@ Integer::			Value between `0` (transparent) and `100` (opaque)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Text1.popAlpha = 50;

@@ -14,6 +14,7 @@ xref:dashboard:ImageProperties.adoc[] for general information about Image compon
 
 Specifies the name of an individual component or Container to display as a pop-up interface. When the user clicks the Image, the selected component is displayed at the location of the Image. Otherwise, the specified component is not visible in the Dashboard.
 
+[#_type]
 == Type
 String
 
@@ -21,6 +22,7 @@ String
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.popComponent = "Gauge1";

@@ -9,6 +9,7 @@ include::ROOT:partial$rightClickOptions.adoc[]
 
 This section explains how to create a query by using the '`Database Query`' dialog box.
 
+[#_when_to_use]
 == When to Use
 This approach may produce the most efficient queries in the following cases:
 
@@ -19,6 +20,7 @@ This approach may produce the most efficient queries in the following cases:
 
 If you *are* using a data model, or need to join diverse datasources, it may be simpler to use the approach described in xref:JoinData.adoc[].
 
+[#_basic_steps]
 == Basic Steps
 To create a data set by defining a new query in the User Portal, follow the steps below.  These instructions show how to do this for a *generic* relational database.  For other data sources, see xref:QuerySpecificDataSource.adoc[].
 
@@ -165,6 +167,7 @@ The '`Advanced Query`' option provides some additional query design features suc
 
 CAUTION: After you switch to '`Advanced Query`', you cannot return to the '`Basic Query`' interface.
 
+[#_create_a_new_query]
 === Create a New Query
 To create a new query for a relational database, follow the steps below:
 

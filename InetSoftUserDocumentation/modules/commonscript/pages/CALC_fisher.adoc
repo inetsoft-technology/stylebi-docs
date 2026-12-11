@@ -12,11 +12,13 @@ endif::ai[]
 Returns the Fisher z-transformation at numeric value `x`. This transformation produces a function that is normally distributed rather than skewed, and can be used to perform hypothesis testing on the sample correlation coefficient. {CALCExcelFunctionPage}
 
 
+[#_parameters]
 == Parameters
 x::			Value to transform
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

@@ -14,6 +14,7 @@ Sets the transparency (alpha) of the data tip for the Table or Crosstab. A *data
 
 
 
+[#_type]
 == Type
 Integer::			Value between `0` (transparent) and `100` (opaque)
 
@@ -21,6 +22,7 @@ Integer::			Value between `0` (transparent) and `100` (opaque)
 
 
 
+[#_type_2]
 == Type
 String
 
@@ -29,6 +31,7 @@ String
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Table1.tipAlpha = 35; // mostly transparent

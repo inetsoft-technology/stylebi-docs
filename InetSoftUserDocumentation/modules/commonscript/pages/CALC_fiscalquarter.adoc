@@ -13,6 +13,7 @@ For a fiscal calendar defined by an arbitrary start date, returns the fiscal qua
 
 If the start of the fiscal year is on the 29th, 30th, or 31st day of a month, the actual last day of the month is used as the month boundary. For example, if you specify March 31 as the start of the fiscal year, this designates March 31 as the first day of month 1. However, the first day of month 2 *cannot* be April 31 because April has only 30 days. Therefore, the start of month 2 is the actual last day of the month, April 30.
 
+[#_parameters]
 == Parameters
 date:: 			Date object to be converted to fiscal quarter.
 startMonth:: 			Integer specifying the starting month of the fiscal calendar.
@@ -21,6 +22,7 @@ timeZone::			Time zone for fiscal year start date, a valid time zone identifier 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

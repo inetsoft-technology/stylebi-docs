@@ -19,6 +19,7 @@ Specifies whether tick marks are displayed on the Slider scale.
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: Display tick marks (default)			 +
 `false`: Hide tick marks
@@ -28,6 +29,7 @@ Boolean::	`true`: Display tick marks (default)			 +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Slider1.tickVisible = false;

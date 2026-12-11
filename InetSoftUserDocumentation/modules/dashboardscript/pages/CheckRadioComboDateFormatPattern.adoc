@@ -23,6 +23,7 @@ IMPORTANT: The xref:CheckRadioComboQueryDateFormat.adoc[] property must be set t
 
 
 
+[#_type]
 == Type
 String::	A date format code. (See xref:dashboard:DataFormat.adoc#DateFormat[Date Format] for format codes.) The following *restrictions* apply:
 
@@ -55,6 +56,7 @@ String::	A date format code. (See xref:dashboard:DataFormat.adoc#DateFormat[Date
 |===
 ****
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.dateFormatPattern = 'yyyy-MM-dd';

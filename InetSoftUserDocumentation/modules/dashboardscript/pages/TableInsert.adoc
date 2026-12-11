@@ -21,12 +21,14 @@ Specifies that users can insert new rows  in  an *Editable Table*. See xref:dash
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: allow row insertion +
 `false`: do not allow row insertion
 
 
 
+[#_example]
 == Example
 [source,javascript]
 TableView1.insert = true;

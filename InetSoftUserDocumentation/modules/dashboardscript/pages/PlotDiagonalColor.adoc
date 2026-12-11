@@ -10,9 +10,11 @@ endif::ai[]
 
 Sets the color of the diagonal line.
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.diagonalColor = [255,0,0];

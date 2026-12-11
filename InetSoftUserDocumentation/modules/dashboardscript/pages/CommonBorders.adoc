@@ -13,11 +13,13 @@ xref:dashboard:VisualFormat.adoc[] for more information about setting borders.
 
 Specifies the individual line styles for each border of the element, as an array of form `[top,left,bottom,right]`.
 
+[#_type]
 == Type
 Array of xref:commonscript:StyleConstantLineStyle.adoc[]
 
 
 
+[#_example]
 == Example
 [source,javascript]
 borders = [StyleConstant.DOUBLE_LINE,StyleConstant.NO_BORDER,StyleConstant.THIN_LINE,StyleConstant.NO_BORDER];

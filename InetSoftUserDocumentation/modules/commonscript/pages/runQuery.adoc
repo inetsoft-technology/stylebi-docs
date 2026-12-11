@@ -13,10 +13,12 @@ xref:dashboardscript:RunQueryFromScript.adoc[] for examples of executing Data Wo
 
 Returns a query result set as a two-dimensional array.
 
+[#_parameters]
 == Parameters
 name::			string containing the data block name
 parameters::			 two-dimensional string array,			each row containing a name-value pair 			that corresponds to a query parameter (optional)
 
+[#_example]
 == Example
 [source,javascript]
 var rs = runQuery('ws:global:Sample Queries/Sales by Date Range',[['StartDate', new Date(2025,0,1)],['EndDate', new Date(2025,11,31)]]);

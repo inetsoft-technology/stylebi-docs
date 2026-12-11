@@ -13,6 +13,7 @@ xref:SpecialFunctionsConfirm.adoc[] to prompt the user with a choice dialog box.
 
 Opens a box on the screen to display the specified message. This function *does not* pause script execution.
 
+[#_parameters]
 == Parameters
 message::			String containing the message to display
 level::			One of the following strings specifying the alert level:
@@ -32,6 +33,7 @@ NOTE: The term “toast”  refers to the standard auto-expiring notification us
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var arr = ['Sue','Robert','Eric'];

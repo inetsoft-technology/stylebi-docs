@@ -23,3 +23,7 @@ helplinks | v1.0.x | anchor:EMPresentationAIIntegration   # AI integration was a
 # Dead product code: reports and ad hoc reports were removed, and nothing opens these dialogs in a reachable mode.
 helplinks | * | id:ScheduleReport     # simple-schedule-dialog never gets isReport=true
 helplinks | * | id:AdhocNamedGroup    # NamedGroupView is declared but never opened
+
+# Explicit section ids were added on main only (Bug #74217); the release branches keep their generated ids.
+anchors | v2.0.x | *    # not backported
+anchors | v1.1.x | *    # not backported

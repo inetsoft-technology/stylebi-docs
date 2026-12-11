@@ -27,6 +27,7 @@ Charts are unique among all  components in that you can access many Chart proper
 Note that scripted Charts are not good candidates for user-modification, so you should *deselect* ‘Enable Ad Hoc Editing’ in the Chart Properties dialog box for scripted Charts.
 ====
 
+[#_script_evaluation_order]
 == Script Evaluation Order
 Unlike conventional JavaScript on web pages, JavaScript that you embed in a Dashboard is executed as part of the Dashboard generation process on the server, not the client browser. However, scripts can control client-side interactions through event handlers and hyperlinks. The overall sequence of Dashboard script evaluation is as follows.
 
@@ -38,6 +39,7 @@ Unlike conventional JavaScript on web pages, JavaScript that you embed in a Dash
 +
 CAUTION: Because the order in which individual component scripts are initially executed is *undetermined*, you should avoid setting properties of one component from within a script attached to a different component.  *In general*, components scripts are evaluated starting from the top of the Dashboard.
 
+[#_access_java_in_script]
 == Access Java in Script
 You can call both JavaScript and Java functions from within Dashboard scripts. However, scripts are executed in a restricted environment that provides access only to the following Java packages: `java.awt`, `java.text`, `java.util`, `java.sql`, `inetsoft.graph.*,` `inetsoft.report`, `inetsoft.report.lens`, `inetsoft.report.filter`, `inetsoft.uql`, and `inetsoft.report.painter`.
 
@@ -120,6 +122,7 @@ TIP: A component's script can access other components’ properties as well. How
 
 The following sections explain how to add component script, and illustrate some common uses.
 
+[#_attach_script_to_component]
 === Attach Script to Component
 To attach a script to a Dashboard component, follow the steps below.
 
@@ -153,6 +156,7 @@ Components with script have a {buttonJS} in the top-left corner. Press the butto
 image::dashboard:scriptComponentSymbol.png[alt="component with JS symbol in top-left corner indicating attached script"]
 
 
+[#_color_property]
 === Color Property
 Color properties (foreground/text and background/fill) are frequently used to highlight a Text or Textbox element. The simplest way to specify a color property is to assign a string containing one of the constants from the https://download.oracle.com/javase/7/docs/api/index.html?java/awt/Color.html[java.awt.Color] class: `black`, `blue`, `cyan`, `darkGray`, `gray`, `green`, `lightGray`, `magenta`, `orange`, `pink`, `red`, `white`, and `yellow`.
 
@@ -178,6 +182,7 @@ foreground = new java.awt.Color(0.5, 1, 0);
 
 Note that the parameters to the color constructor have type *float*. Because JavaScript treats all numbers as float by default, you have to explicitly convert them to integer if you want to specify the RGB values in the range of 0-255. The default float parameters pass the RGB value in the range of 0-1, where 1 is equivalent to 255 in the integer version.
 
+[#_font_property]
 === Font Property
 [WARNING,caption=See Also]
 xref:commonscript:StyleConstant.adoc[] for commonly-used constant values.
@@ -220,6 +225,7 @@ font = new inetsoft.report.StyleFont('Verdana', java.awt.Font.BOLD | inetsoft.re
 
 The final parameter specifies the line style used to draw the underline.
 
+[#_visibility]
 === Visibility
 You can dynamically hide or show a component using script. Typically, you would test a condition or user input at runtime, and then hide one or more components to present an appropriate view.
 
@@ -232,6 +238,7 @@ if(field['discount'] == 0) {
 
 As for all component properties, you should change the visibility of a component only from within a script attached to the *same* component , or from within the onRefresh Handler. (See xref:#AddDashboardScript[] for more information about this handler.) Otherwise, the position  of the component in the Dashboard may influence the outcome.
 
+[#_alignment]
 === Alignment
 [WARNING,caption=See Also]
 ====
@@ -292,5 +299,6 @@ NOTE: The onRefresh script does not execute when you refresh a Preview by clicki
 
 . To temporarily disable a script (without deleting it entirely), uncheck the ‘Enable Script’ option at the bottom right  of the Script Editor.
 
+[#_add_chart_script]
 == Add Chart Script
 Charts offer many properties that can be accessed in script. See  xref:dashboardscript:DashboardObjectReference.adoc[] for a list of available properties. Charts also provide an extensive API that allows you to modify an existing chart or create a new chart entirely through script. For more information on the Chart API, see xref:chartAPI:ChartScriptTutorial.adoc[] and xref:chartAPI:ChartScriptReference.adoc[].

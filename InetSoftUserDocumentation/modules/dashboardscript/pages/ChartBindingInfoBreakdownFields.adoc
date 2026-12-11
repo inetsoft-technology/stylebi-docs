@@ -14,6 +14,7 @@ endif::ai[]
 Specifies the query fields on which to break down the data. These fields will be bound to the ‘Group By’ region of the Chart Editor.
 
 
+[#_type]
 == Type
 2D Array:: `[[Field1,Type1],[Field2,Type2],...]` +
 `Field`: String +
@@ -28,6 +29,7 @@ Specifies the query fields on which to break down the data. These fields will be
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

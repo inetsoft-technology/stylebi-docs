@@ -15,12 +15,14 @@ xref:dashboardscript:ChartBindingInfoSetFormula.adoc[]  to set the binding infor
 Returns the aggregation method used for a measure. The measure can be bound to the X or Y axis, or to one of the VisualFrames (xref:chartAPI:ColorFrame.adoc[], xref:chartAPI:SizeFrame.adoc[], xref:chartAPI:ShapeFrame.adoc[], xref:chartAPI:TextFrame.adoc[]).
 
 
+[#_parameter]
 == Parameter
 col::			Field for which to obtain summary method
 binding:: The field’s binding, one of the following:
 +
 include::commonscript:partial$fieldBindingConstant.adoc[]
 
+[#_return]
 == Return
 The formula name (String)
 
@@ -32,6 +34,7 @@ The formula name (String)
 
 
 
+[#_example]
 == Example
 For a field '`Total`' bound to the Y-axis:
 

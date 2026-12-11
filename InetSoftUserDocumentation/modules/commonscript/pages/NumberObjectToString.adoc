@@ -10,11 +10,13 @@ endif::ai[]
 
 Convert a number to a string.
 
+[#_parameters]
 == Parameters
 radix:: The number’s base (optional): An integer between 2 and 36. Values outside this range return `null`.
 
 
 
+[#_examples]
 == Examples
 [source,javascript]
 var num = 5;

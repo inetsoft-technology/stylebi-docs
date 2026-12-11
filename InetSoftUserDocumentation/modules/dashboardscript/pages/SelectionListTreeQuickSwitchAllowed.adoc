@@ -14,11 +14,13 @@ xref:dashboard:SelectionListProperties.adoc[] and xref:dashboard:SelectionTreePr
 Specifies whether the user can toggle between single-selection and multi-selection mode using the {buttonSelectionSingle} and {buttonSelectionMulti}.
 
 
+[#_type]
 == Type
 Boolean::	`true`: allows the user to toggle between single and multi-selection mode +
 `false`: disables toggling (default)
 
 
+[#_example]
 == Example
 [source,javascript]
 SelectionList1.quickSwitchAllowed = true;

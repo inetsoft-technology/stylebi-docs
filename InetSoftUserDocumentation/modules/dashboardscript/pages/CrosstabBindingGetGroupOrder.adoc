@@ -15,15 +15,18 @@ Returns the date grouping level  specified by xref:CrosstabBindingInfoSetGroupOr
 image::commonscript:bindingInfoSetGroupOrder_1.png[alt="crosstab editor showing date grouping level set for a row header"]
 
 
+[#_parameters]
 == Parameters
 group_field::			String: Name of a grouped date column
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
 
+[#_returns]
 == Returns
 xref:commonscript:StyleConstant.adoc[] integer
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if(Crosstab1.bindingInfo.getGroupOrder('Date',StyleConstant.ROW_HEADER)==StyleConstant.QUARTER_OF_YEAR_DATE_GROUP) {

@@ -11,6 +11,7 @@ endif::ai[]
 Specifies whether the form should be filled or unfilled. This method is available for the forms that extend xref:GeomForm.adoc[]: xref:LineForm.adoc[], xref:RectForm.adoc[], and xref:DefaultForm.adoc[]. The corresponding “getter” function is `isFill()`.
 
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: fill the shape +
 `false`: do not fill the shape
@@ -18,6 +19,7 @@ Boolean:: `true`: fill the shape +
 
 
 
+[#_example]
 == Example
 
 

@@ -43,6 +43,7 @@ The OpenJUMP application and InetSoft extension are now ready to use.
 == Export a Custom Map
 To prepare and export a shape file for use with InetSoft, follow the steps below.
 
+[#_open_and_consolidate_the_shapefile]
 === Open and Consolidate the Shapefile
 
 . Install OpenJump and the InetSoft plugin. See xref:#InstallOpenJUMP[].
@@ -72,6 +73,7 @@ image::OpenJUMPExp3.png[alt="consolidated map listed in OpenJUMP project tree"]
 
 . *_Optional:_* If you are creating a map of the United States, select   menu:InetSoft[Create U.S. inset]  to inset the regions for Alaska and Hawaii. (This yields a transformed view of Alaska and Hawaii commonly used in published U.S. maps.)
 
+[#_reduce_the_map_size]
 === Reduce the Map Size
 
 [start=7]
@@ -185,6 +187,7 @@ TIP: You may need to experiment with different point thresholds to determine whi
 +
 image::OpenJUMPExp16.png[alt="point removal operation report in Output Window"]
 
+[#_export_and_install_the_map]
 === Export and Install the Map
 
 [start=12]
@@ -243,6 +246,7 @@ image::OpenJUMPExp21.png[alt="upload mapdata.xml to root level of server storage
 == Add a Layer to Custom Map
 There are two ways to add multiple layers to a map. You can create multiple layers based on independent shape files (for example, one layer based on a U.S. *county* shape file, and another layer based on a U.S. *state* shape file). You can also use the OpenJUMP software to create arbitrary larger regions composed from the original regions of a single shape file. The following sections explain these approaches.
 
+[#_add_layer_based_on_shape_file]
 === Add Layer Based on Shape File
 To add a layer from a new shapefile to an existing map (for example, to add a “CensusRegions” layer to a “US2” map that already has a “state” layer), follow the steps below:
 
@@ -267,6 +271,7 @@ This exports the new layer into the existing _mapdata.xml_ file, and associates 
 . Upload _mapdata.xml_ to the root level of server storage. See xref:Storage.adoc[] for information on how to upload a file.
 
 
+[#_add_layer_by_merging_regions]
 === Add Layer by Merging Regions
 To add a new layer by merging together regions within an existing shapefile (for example, by merging together states in a “US2” map to form “CensusDivisions”), follow the steps below:
 
@@ -339,6 +344,7 @@ This exports the new layer into the existing _mapdata.xml_ file, and associates 
 
 . Upload the _mapdata.xml_ file to the root level of server storage. See xref:Storage.adoc[] for information on how to upload a file.
 
+[#_overlay_a_shape]
 == Overlay a Shape
 In some cases you may want to overlay shapes on top of an existing custom map. For example, you may want to overlay shapes corresponding to the four Census Regions on top of an existing U.S. map that already displays data using a ‘State’ layer. In this case, *do not* add the Census Regions as a new layer to the existing map as described in xref:#AddLayertoCustomMap[], because a given map can only have a single data layer. (You would then be forced to choose either ‘State’ or ‘CensusRegions’ as the displayed layer.)
 
@@ -416,6 +422,7 @@ image::CustomMapOverlay2.png[alt="exported overlay files including CSV and mapda
 +
 image::CustomMapOverlay3.png[alt="map chart with Census Region shapes overlaid on states"]
 
+[#_edit_a_custom_map]
 == Edit a Custom Map
 To edit map data from StyleBI in the OpenJUMP application, follow the steps below:
 

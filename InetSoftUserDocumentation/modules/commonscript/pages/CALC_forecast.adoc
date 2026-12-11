@@ -11,6 +11,7 @@ endif::ai[]
 Predicts the future value of a function based on past values using *linear regression*. {CALCExcelFunctionPage}
 
 
+[#_parameters]
 == Parameters
 x::				Value at which to compute function
 known_y_values::				Array of dependent (function) values corresponding to `known_x_values`
@@ -18,6 +19,7 @@ known_x_values::				Array of independent values corresponding to `known_y_values
 
 
 
+[#_example]
 == Example
 For a function with the following (x,y) pairs, {(20,6),(28,7),(31,9),(38,15),(40,21)}, compute the function value at x=30.
 [source,javascript]

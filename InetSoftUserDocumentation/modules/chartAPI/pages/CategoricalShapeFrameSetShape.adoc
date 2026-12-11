@@ -16,6 +16,7 @@ endif::ai[]
 
 Assigns a shape to the specified value.  The corresponding “getter” function is `getShape(val)`. You can also set this using the `bindingInfo.shapeFrame.setShape`  property syntax in *onRefresh* script. See xref:#Example2[] below.
 
+[#_parameter]
 == Parameter
 val::			data value
 shape:: xref:GShape.adoc[] or xref:GShapeImageShape.adoc[] object
@@ -23,6 +24,7 @@ shape:: xref:GShape.adoc[] or xref:GShapeImageShape.adoc[] object
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

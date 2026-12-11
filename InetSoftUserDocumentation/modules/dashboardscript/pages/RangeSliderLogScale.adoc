@@ -18,6 +18,7 @@ Specifies that the slider for a numerical field should use a logarithmic scale. 
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: Use log scale +
 `false`: Use linear scale (default)
@@ -27,6 +28,7 @@ Boolean::	`true`: Use log scale +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 RangeSlider1.logScale = true;

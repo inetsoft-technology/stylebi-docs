@@ -11,11 +11,13 @@ endif::ai[]
 Specifies how date or numeric data should be represented in string format for display.  The corresponding “getter” function is `getFormat()`.
 
 
+[#_parameter]
 == Parameter
 format::
 {JavaTextFormat} or `inetsoft.util.ExtendedDecimalFormat`
 
 
+[#_date_format]
 === Date Format
 
 
@@ -47,6 +49,7 @@ Therefore, the mask `MMM-dd-yyyy` yields the string “Nov-08-2006”.
 
 
 
+[#_number_format]
 === Number Format
 
 For number formatting, use the following numeric masks:
@@ -85,6 +88,7 @@ include::ROOT:partial$extendedDecimalFormat.adoc[]
 ====
 
 
+[#_text_format]
 == Text Format
 
 
@@ -107,6 +111,7 @@ The Text Format `pass:[--{0}--]` yields:
 
 
 
+[#_example]
 == Example
 
 

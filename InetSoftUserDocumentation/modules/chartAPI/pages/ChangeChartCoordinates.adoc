@@ -185,6 +185,7 @@ graph.addElement(elem);
 
 By default, the rectangular coordinate’s X-axis is mapped to the polar coordinate’s angle, and the rectangular coordinate’s Y-axis is mapped to the polar coordinate’s magnitude (radius). To reverse a mapping, use the xref:chartAPI:CoordinateTranspose.adoc[] method.
 
+[#_tailor_polar_coordinate_mapping]
 === Tailor Polar Coordinate Mapping
 When converting rectangular to polar coordinates, you can choose to map only one of the dimensions. Use the xref:chartAPI:PolarCoordSetType.adoc[]  property to do this.
 
@@ -532,10 +533,12 @@ graph.addElement(elem);
 ----
 ****
 
+[#_set_coordinate_background]
 == Set Coordinate Background
 
 You can assign a background color or background image to the coordinate area (plot area) of a chart by defining a xref:chartAPI:PlotSpec.adoc[] object.
 
+[#_set_background_color]
 === Set Background Color
 The following example illustrates how to set a blue background for a chart:
 
@@ -555,6 +558,7 @@ include::partial$scriptThatModifiesGraph.adoc[]
 
 image::commonscript:PlotSpecSetBackground.png[alt="bar chart with blue plot background color"]
 
+[#_set_background_image]
 === Set Background Image
 Use the xref:chartAPI:PlotSpecSetBackgroundImage.adoc[] function to display an image as the plot background. The following example uses a *static* Google map image as a background by aligning the map coordinates with the chart coordinates.
 

@@ -12,9 +12,11 @@ include::dashboardscript:partial$readOnly.adoc[]
 
 Returns the name of the query field that is currently assigned to the ‘Shape’ binding (xref:chartAPI:ShapeFrame.adoc[]) at runtime. This property is read-only.  Use xref:ChartBindingInfoSetShapeField.adoc[] to set the '`Shape`' binding in script.
 
+[#_type]
 == Type
 String
 
+[#_example]
 == Example
 [source,javascript]
 if (Chart1.shapeField == 'State') {

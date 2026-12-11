@@ -10,12 +10,14 @@ endif::ai[]
 
 Specifies the Chart style for a chart with a *single measure*. For a chart with ‘Multiple Styles’ selected from {buttonSelectChartStyle}, use xref:ChartSingleStyle.adoc[].
 
+[#_type]
 == Type
 One of the following constants:
 
 include::ROOT:partial$chartStyle.adoc[]
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.separatedStyle = Chart.CHART_BAR;

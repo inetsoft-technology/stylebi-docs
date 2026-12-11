@@ -15,10 +15,12 @@ xref:dashboard:DrillDownIntoData.adoc[] for more information about flyover views
 
 Returns the Flyover View conditions that are currently in effect on a filtered component. The `dataConditions` property provides an array of attributes, `attr[]`, and an array of values, `value[]`, that contain the conditions for all flyover filters currently being applied to a specified component.
 
+[#_type]
 == Type
 dataConditions.attr[]::					Array of filtered dimension labels
 dataConditions.value[]::					Array of filtered dimension values
 
+[#_example]
 == Example
 Consider a Chart that uses a flyover view to filter a Table named “Query1”. If the ‘On Click Only’ option is set for the Chart flyover (and therefore multiple Chart groups can be selected in the flyover), the Table’s `dataConditions.attr[]` and `dataConditions.value[]` arrays will each contain one item for every group the user selects on the Chart. You can iterate through these arrays to obtain the currently selected dimensions and values.
 

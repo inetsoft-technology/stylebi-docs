@@ -178,9 +178,11 @@ Within this  script, place a call to    `scheduleAction()` to specify whether th
 When this scheduled task executes (as determined by the  settings on the *Conditions* tab), the Scheduler will check to see whether `scheduleAction()` is set to `true` or `false` for the  Dashboard. If the value is `false`, the Scheduler aborts the task actions, and no alerts are issued. If the value is `true`, the Scheduler proceeds to execute the task actions, and any specified alerts are delivered to users.
 
 
+[#_organize_scheduled_tasks]
 == Organize Scheduled Tasks
 To manage scheduled tasks, first open the menu:Schedule[Tasks] page.  (See xref:#CreateScheduledTask[] above.)  Then perform the desired operations below.
 
+[#_create_a_folder]
 === Create a Folder
 To create a new folder for scheduled tasks, press the {buttonMoreOptions} next to a desired folder and select ‘New Folder’.
 
@@ -198,12 +200,15 @@ image::schedulerFolder2.png[alt="select task and press Move Task button"]
 +
 image::schedulerFolder3.png[alt="choose destination folder for task"]
 
+[#_rename_a_folder]
 === Rename a Folder
 To rename a folder, press the {buttonMoreOptions} next to the desired folder and select ‘Edit Folder’.
 
+[#_move_a_folder]
 === Move a Folder
 To move a folder within the hierarchy, simply drag and drop the folder into the desired parent folder.
 
+[#_delete_a_folder]
 === Delete a Folder
 To delete a folder, press the {buttonMoreOptions} next to the desired folder and select ‘Delete Folder’.
 
@@ -225,10 +230,12 @@ You can click a bar on the chart to zoom in.  Press the {buttonBack}  button at 
 image::ScheduleTaskDistribution2.png[alt="zoomed distribution chart view after clicking a bar"]
 
 
+[#_run_a_task]
 === Run a Task
 To run a task immediately, click the box next to the task name to select it. Then press the {buttonMoreOptions} and select ‘Run Now’.
 
 image::schedulerTaskRunNow.png[alt="select Run Now from task more options menu"]
 
+[#_kill_a_task]
 === Kill a Task
 To stop a running task, click the box next to the task name to select it. Then press the {buttonMoreOptions} and select ‘Stop Now’.

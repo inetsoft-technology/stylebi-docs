@@ -15,6 +15,7 @@ Sets the row group for specified cell in a Freehand Table. See xref:dashboard:Ad
 
 
 
+[#_parameter]
 == Parameter
 row:: row index
 col:: column index
@@ -23,6 +24,7 @@ name:: Cell name to use for row group or `'(default)'`
 
 
 
+[#_example]
 == Example
 [source,javascript]
 FreehandTable1.layoutInfo.setRowGroup(1,0,'(default)');

@@ -13,12 +13,14 @@ xref:PlotValueFormats.adoc[] to  format  values on a multi-style chart.
 Sets the format for data values displayed in the chart plot area.
 
 
+[#_type]
 == Type
 include::commonscript:partial$dataFormats.adoc[]
 
 For the Date, Decimal, and Message formats, use the xref:CommonFormatSpec.adoc[]  property to assign a format specification using the appropriate masks: `[formatType, formatSpec]`.  See the examples below.
 
 
+[#_examples]
 == Examples
 
 .Number Format

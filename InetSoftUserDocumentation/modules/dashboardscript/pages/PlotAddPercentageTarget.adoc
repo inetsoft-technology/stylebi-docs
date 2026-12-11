@@ -16,6 +16,7 @@ include::ROOT:partial$targetLinesGraphForm.adoc[]
 
 
 
+[#_parameter]
 == Parameter
 measure::			Name of measure on which to draw percentage lines
 colors::			Color (see xref:PlotValueColor.adoc[]) or array of colors to fill areas between percentage lines
@@ -38,6 +39,7 @@ labelFont::				The font description (e.g., `'Lucida Sans Unicode-BOLD-14'`) to a
 labelColor::				The color (see xref:commonscript:StyleConstantLineStyle.adoc[]) to apply to all line labels
 percentageAggregate::				The basis on which to compute the percentage: `'Average'`, `'Minimum'`, `'Maximim'`, `'Median'`, `'Sum'`.
 
+[#_examples]
 ==  Examples
 .Single Percentage Line
 [source,javascript]

@@ -16,12 +16,14 @@ endif::ai[]
 
 Specifies the initial upper end (right side) of the selected range. This property should be set in the *onInit* handler  (See xref:dashboardscript:AddScriptToDashboard.adoc#AddDashboardScript[Add Dashboard Script] for more information about handlers.)
 
+[#_type]
 == Type
 Number::			Upper end of selected range
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 RangeSlider1.max = 10;

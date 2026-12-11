@@ -11,9 +11,11 @@ endif::ai[]
 
 The number of individual colored contours to draw on a xref:dashboard:ScatterContourChart.adoc[] or xref:dashboard:ContourMapChart.adoc[].
 
+[#_type]
 == Type
 Integer
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.contourLevels = 3;

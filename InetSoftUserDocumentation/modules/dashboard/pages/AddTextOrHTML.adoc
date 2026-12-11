@@ -21,6 +21,7 @@ You can add text, such as titles or descriptions, to any region of a Dashboard. 
 
 TIP: To assemble the text string using script in the *Script* tab, see the xref:dashboardscript:TextText.adoc[] property. To assemble the text string using Expression script on the '`Text`' property in the '`Text Properties`' dialog box, see xref:DynamicallySetProperties.adoc#ControlPropertieswithExpression[Control Properties with Expression].
 
+[#_add_regular_text]
 == Add Regular Text
 To add regular text into a Dashboard, follow the steps below:
 
@@ -55,6 +56,7 @@ video::359874333#chapter=16573561[vimeo,640,400]
 image::textComponentAggregateExp2.png[alt="style text using format tab"]
 
 
+[#_display_html]
 == Display HTML
 There are two ways to display HTML content within a Dashboard. One method is to use the *Basic HTML presenter*, which is available for data elements such as Text and Tables. See xref:VisualFormat.adoc[] for more information.
 
@@ -98,5 +100,6 @@ Your browser does not support the video tag.
 include::ROOT:partial$webAssets.adoc[]
 
 
+[#_display_an_aggregate_as_text]
 == Display an Aggregate as Text
 To display an aggregated measure as text, see xref:AddAKPI.adoc[].

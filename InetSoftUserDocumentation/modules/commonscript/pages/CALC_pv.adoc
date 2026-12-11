@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *present value* of an investment, the lump-sum amount that a series of future payments is worth right now. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 rate::			Interest rate per period
 nper::			Total number of payment periods in an annuity
@@ -26,6 +27,7 @@ type::			Timing of payment: +
 
 
 
+[#_example]
 == Example
 Present value of a 20-year loan with interest rate of 8% and payments of $500 at the end of each period. (Payments are negative, income is positive.)
 

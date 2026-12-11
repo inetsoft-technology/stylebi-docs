@@ -10,9 +10,11 @@ endif::ai[]
 When `true`, displays axis labels on the opposite side of the chart. For a Y-axis, labels move from left to right; for an X-axis, labels move from bottom to top. When `false` (default), labels are displayed on the default side.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 Boolean
 
+[#_example]
 == Example
 [source,javascript]
 ----
@@ -21,6 +23,7 @@ Chart1.yAxis.labelOnSecondaryAxis = true;   // move Y-axis labels to right side
 
 image::commonscript:ChartAxisLabelOnSecondaryAxis.png[alt="chart with Y-axis labels displayed on the right side"]
 
+[#_additional_examples]
 == Additional Examples
 [source,javascript]
 ----

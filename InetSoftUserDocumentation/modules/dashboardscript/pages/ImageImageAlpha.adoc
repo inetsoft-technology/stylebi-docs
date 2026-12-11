@@ -14,12 +14,14 @@ xref:dashboard:ImageProperties.adoc[] for general information about Image compon
 
 Sets the transparency (alpha) of the image displayed by the Image component.
 
+[#_type]
 == Type
 Integer::			Value between 0 (transparent) and 100 (opaque)
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.imageAlpha = 75;

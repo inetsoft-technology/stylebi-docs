@@ -17,6 +17,7 @@ To create a hybrid table chart, follow the basic steps below:
 
 include::partial$chartNewbieTip.adoc[]
 
+[#_select_the_measure_and_dimension]
 == Select the Measure and Dimension
 
 . From the ‘Measures’ folder of the *Data Source* panel, drag a *measure* (e.g., ‘Total’) to the ‘X’ region. This places the selected field onto the chart as a measure.
@@ -36,6 +37,7 @@ image::commonscript:tableLikeChart1_1.png[alt="drag dimension to Y region"]
 +
 TIP: {convertToDimension}
 
+[#_display_data_as_text]
 == Display Data as Text
 
 [start=3]
@@ -71,6 +73,7 @@ Observe that the chart now displays a column of values giving the aggregated mea
 +
 image::commonscript:tableLikeChart9_1.png[alt="chart with two discrete measure columns"]
 
+[#_create_a_tabular_appearance]
 == Create a Tabular Appearance
 
 [start=9]

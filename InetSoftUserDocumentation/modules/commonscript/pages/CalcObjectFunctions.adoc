@@ -7,6 +7,7 @@ endif::ai[]
 
 The CALC library contains implementations of Microsoft Excel^®^ spreadsheet functions.  All these functions are static and can be used without creating an instance of the CALC object.
 
+[#_examples_array_operations]
 == Examples: Array Operations
 
 [source,javascript]
@@ -22,6 +23,7 @@ CALC.average(Sales['Total']);
 ----
 
 
+[#_examples_scalar_operations]
 == Examples: Scalar Operations
 
 [source,javascript]

@@ -19,6 +19,7 @@ where _months_ is the number of months in the year. For the first (fractional) y
 
 Depreciation during the final (fractional) period is the difference between the asset’s value in the previous period and the asset’s salvage value. The function returns 0 for periods after which the asset has already reached its salvage value.
 
+[#_parameters]
 == Parameters
 cost::			Initial cost of the asset
 salvage::			Salvage value at end of asset life
@@ -29,6 +30,7 @@ month::			Number of months in the first year of depreciation (default=12)
 
 
 
+[#_example]
 == Example
 Depreciation on a $1,000,000 asset that has a lifetime of 6 years, and end-of-life salvage value of $100,000, where the first year of depreciation contains 7 months.
 

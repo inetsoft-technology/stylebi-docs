@@ -19,11 +19,13 @@ Specifies the data blocks to be merged in the Range Slider component. (The avail
 image::dataworksheet:dataBlocks_2.png[alt="Toolbox panel showing available data blocks for merging in range slider"]
 
 
+[#_type]
 == Type
 Array
 
 
 
+[#_example]
 == Example
 [source,javascript]
 RangeSlider1.queries = ['LimitedProducts', 'ProductInfo'];

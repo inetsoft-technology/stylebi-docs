@@ -19,9 +19,11 @@ video::359874333#chapter=16573507[vimeo,640,400]
 
 The most common way to represent a Key Performance indicator (KPI) is by using a Gauge component for graphical representation or a Text component for digital representation. The following sections explain how to do this.
 
+[#_add_a_gauge_kpi]
 == Add a Gauge KPI
 A Gauge component allows you to display a single aggregated value (for example, a grand total) in a visually prominent manner.
 
+[#_add_the_gauge_component]
 === Add the Gauge Component
 To add a Gauge component, follow the steps below:
 
@@ -54,6 +56,7 @@ image::outputProperties.png[alt="select gauge face on general tab"]
 +
 image::agileDash43.png[alt="enlarged gauge component on dashboard"]
 
+[#_set_gauge_ranges_optional]
 === Set Gauge Ranges (Optional)
 To set multiple ranges for a Gauge, follow the steps below:
 
@@ -73,6 +76,7 @@ image::Range Colors for Slider.png[alt="set gradient color ranges for gauge"]
 
 . Press btn:[OK] to apply the ranges.
 
+[#_add_a_text_kpi]
 == Add a Text KPI
 In addition to displaying static text (see xref:AddTextOrHTML.adoc[]), a Text component allows you to display a single aggregated value (for example, a grand total). To use a Text component to display aggregate data, follow the steps below:
 
@@ -118,6 +122,7 @@ image::textComponentAggregateExp5.png[alt="add condition to filter aggregate dat
 
 
 
+[#_compute_a_kpi_with_script]
 == Compute a KPI with Script
 
 The easiest way to use a Gauge or Text component to display a KPI is to bind the Gauge or Text to an existing data field as described above. However, you can also compute a KPI using script.

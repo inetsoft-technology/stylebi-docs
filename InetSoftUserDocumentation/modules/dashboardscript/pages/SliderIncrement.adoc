@@ -17,12 +17,14 @@ endif::ai[]
 Specifies the interval between displayed labels on the Slider. For example, a value of 15 indicates that the Slider labels should be placed at positions of 0, 15, 30, 45, etc.
 
 
+[#_type]
 == Type
 Number::			Spacing between Slider labels
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Slider1.increment = 15;

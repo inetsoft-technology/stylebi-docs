@@ -11,12 +11,14 @@ endif::ai[]
 Specifies the style of the axis grid lines.  The corresponding “getter” function is `getGridStyle()`.
 
 
+[#_parameter]
 == Parameter
 value::			A xref:GLine.adoc[] constant:
 +
 include::partial$gLineConstants.adoc[]
 
 
+[#_example]
 == Example
 
 .Chart Component Script

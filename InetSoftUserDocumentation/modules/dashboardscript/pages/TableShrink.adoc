@@ -21,12 +21,14 @@ Reduces the *height* of the Table to match the number of records displayed. For 
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: shrink Table to fit contents +
 `false`: do not shrink Table
 
 
 
+[#_example]
 == Example
 [source,javascript]
 TableView1.shrink = true;

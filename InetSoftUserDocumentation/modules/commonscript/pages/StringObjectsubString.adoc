@@ -15,6 +15,7 @@ xref:CALC_left.adoc[], xref:CALC_right.adoc[], and xref:CALC_mid.adoc[] for an e
 
 Return a substring of a given string.
 
+[#_parameters]
 == Parameters
 indexA:: Starting position of the substring in the original string. The index is zero-based.
 indexB:: Position following the last character in the substring. The index is zero-based.
@@ -22,6 +23,7 @@ indexB:: Position following the last character in the substring. The index is ze
 
 
 
+[#_examples]
 == Examples
 .Example: Return first two letters of a string
 [source,javascript]

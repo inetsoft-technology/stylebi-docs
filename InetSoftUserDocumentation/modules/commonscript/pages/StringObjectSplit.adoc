@@ -14,6 +14,7 @@ xref:ArrayObjectJoin.adoc[] to combine elements of an array into a string.
 
 Split the specified string into an array of string values using the specified delimiter.
 
+[#_parameter]
 == Parameter
 separator:: 			The characters to be used as delimiters when 			splitting the string. (Default is a space.)
 limit:: 			The number of sub-strings to be returned.
@@ -23,6 +24,7 @@ limit:: 			The number of sub-strings to be returned.
 
 
 
+[#_examples]
 == Examples
 
 [source,javascript]

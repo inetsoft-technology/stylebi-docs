@@ -10,10 +10,12 @@ endif::ai[]
 
 Returns the largest value in array, where Booleans are valued as 1 if `true` and 0 if `false`, and string values are valued as 0. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::			Array of values (numeric, Boolean, or string)
 
 
+[#_example]
 == Example
 Largest value in set pass:[{4,5,8,8,4,true,3,yesterday}]:
 

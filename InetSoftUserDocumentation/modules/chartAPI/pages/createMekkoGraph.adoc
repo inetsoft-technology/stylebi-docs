@@ -10,6 +10,7 @@ endif::ai[]
 
 The `createMekkoGraph()` function generates a xref:dashboard:MarimekkoChart.adoc[].
 
+[#_parameter]
 == Parameter
 xdim::	The dimension to place on the X-axis.
 innerDim::	The dimension used to break out each X column.
@@ -25,6 +26,7 @@ textCols::	 Array of dimension column names from which to render labels.
 
 
 
+[#_example]
 == Example
 
 

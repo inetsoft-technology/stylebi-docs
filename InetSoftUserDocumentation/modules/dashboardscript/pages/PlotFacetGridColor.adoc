@@ -10,9 +10,11 @@ endif::ai[]
 
 Sets the color for the global border of a facet-type chart (a chart with multiple dimensions on the axes).
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.facetGrid = true;

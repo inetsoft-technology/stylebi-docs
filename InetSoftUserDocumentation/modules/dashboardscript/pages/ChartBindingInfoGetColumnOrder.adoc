@@ -16,15 +16,18 @@ Returns the sorting order for a specified dimension.
 
 
 
+[#_parameter]
 == Parameter
 col::			Name of field for which to obtain sorting
 
+[#_return]
 == Return
 Number:: 1=ascending +
 2=descending +
 0=none
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

@@ -14,6 +14,7 @@ Returns the capital in a given period’s *payment* for an investment based on *
 TIP: Use xref:CALC_ipmt.adoc[] to calculate the portion of interest in a given payment. Use  xref:CALC_pmt.adoc[] to calculate the total payment (capital and interest).
 
 
+[#_parameters]
 == Parameters
 rate::			Interest rate per period
 per::			Period for which to return capital repayment (between 1 and `nper`)
@@ -26,6 +27,7 @@ type::			Timing of payment: +
 
 
 
+[#_example]
 == Example
 Amount of capital repaid in each of the first ten payments for an $8000 two-year loan with 10% annual interest and payment at end of period. (The negative values indicates that these are payments.)
 

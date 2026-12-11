@@ -15,6 +15,7 @@ image::server22.png[alt="configure database authentication settings"]
 
 IMPORTANT: If multi-tenancy is enabled (see xref:EnableMultiTenant.adoc[]) but the database does not contain organization information, leave the "`Organization`" queries blank.  All members are then processed as belonging to the default Host Organization.
 
+[#_database_connection_settings]
 == Database Connection Settings
 
 Driver:: The driver class name (e.g., `com.mysql.jdbc.Driver`). Corresponding property:  `security.dbap.driver`.
@@ -43,6 +44,7 @@ DSTU7564-512
 
 Append Salt:: Enable to append salt; disable to prepend salt. Corresponding property: `security.dbap.salt.append`.
 
+[#_user_group_and_role_query_settings]
 == User, Group, and Role Query Settings
 
 Users Query:: A query that takes a username as a parameter and returns username, password, optional salt. Corresponding property: `security.dbap.user.query`.
@@ -130,6 +132,7 @@ select distinct "role" from usertable
 select distinct "role",organization from usertable
 ****
 
+[#_organization_query_settings_multi_tenant]
 == Organization Query Settings (Multi-Tenant)
 
 Organization List Query:: *_Optional_*: For a *multi-tenant* environment, a query that returns a list of organizations. Corresponding property:    `security.dbap.organization.list.query`. Press the btn:[Show Organization List] button to display the query  results.
@@ -160,6 +163,7 @@ NOTE: If multitenancy is *enabled* but the database does not contain organizatio
 
 
 
+[#_administrator_role_settings]
 == Administrator Role Settings
 
 System Administrator Roles:: Roles for the system administrator.

@@ -11,10 +11,12 @@ endif::ai[]
 
 Returns the matrix determinant of the specified square matrix (two-dimensional `array`). {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::			A 2D array representing a square matrix
 
 
+[#_example]
 == Example
 Determinant of identity matrix stem:[I_3], stem:[ |[1,0,0\],[0,1,0\],[0,0,1\]\|=1]:
 [source,javascript]

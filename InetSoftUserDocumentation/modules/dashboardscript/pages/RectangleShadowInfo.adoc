@@ -17,6 +17,7 @@ endif::ai[]
 
 Specifies the appearance of the Rectangle's drop shadow, as a `ShapeShadow` object. Turning the shadow on or off is controlled separately by xref:RectangleShadow.adoc[]; `shadowInfo` only affects its appearance once enabled.
 
+[#_type]
 == Type
 Object:: A `ShapeShadow` object with the following properties:
 +
@@ -28,6 +29,7 @@ distance:: How far the shadow is offset from the shape, in pixels, from 0 to 50.
 blur:: The blur radius of the shadow’s edge, in pixels, from 0 to 50. Default is `6`.
 ****
 
+[#_example]
 == Example
 [source,javascript]
 ----

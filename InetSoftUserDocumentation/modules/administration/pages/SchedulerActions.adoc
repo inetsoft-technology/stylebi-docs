@@ -10,6 +10,7 @@ endif::ai[]
 The scheduler action specifies the operations to be performed when the scheduled task runs. (See xref:CreateScheduledTask.adoc[].) There are three types of actions:  ‘Dashboard’, ‘Backup’, and '`Batch`'.
 
 
+[#_dashboard_action]
 == Dashboard Action
 A Dashboard action executes one or more Dashboards, and delivers them as emails, transmits a notification, or saves a snapshot to the server. If the Dashboard requires *parameter values*, assign these parameters in the 'Creation Parameters' table at the bottom of the page.
 
@@ -23,6 +24,7 @@ image::schedulerChooseBookmarks.png[alt="add bookmarks to scheduled Dashboard ac
 
 The following actions are available:
 
+[#_notification_of_task_status]
 === Notification of Task Status
 This option sends notifications to the email addresses that you specify in the '`Notify`' field.  The email notification informs the recipient of whether the Dashboard was generated or not. Enter a comma-separated list of emails, or press the {buttonSelectEmails} next to the email field to open the ‘Select Emails’ dialog box and choose emails from a list.  Select ‘Notify only if failed’ to limit the notification only to the event of a task failure.
 
@@ -32,6 +34,7 @@ To send a test email to the addresses you entered, press the 'Test Mail' button.
 
 Select ‘Include Link’ to include a URL link to the Dashboard in the email. The email recipient can click the link to open the Dashboard in a new browser tab if they possess the appropriate permissions for that Dashboard.
 
+[#_deliver_to_emails]
 === Deliver to Emails
 
 This option sends the Dashboard as an email attachment to the email addresses that you specify.  Enter a comma-separated list of emails in the ‘To’ field, or press the {buttonSelectEmails} next to the email fields to open the ‘Select Emails’ dialog box and choose emails from a list.
@@ -52,6 +55,7 @@ Other Options::
 * The ‘Include Link’ option  includes a URL link to the Dashboard in the email. The email recipient can click the link to open the Dashboard in a new browser tab if they possess the appropriate permissions for that Dashboard.
 
 
+[#_save_to_disk]
 === Save to Disk
 
 This option saves a copy of the Dashboard to the server file system or to an FTP server. Use the '`Format`' menu to choose the format in which to generate the Dashboard: 'PDF', 'PowerPoint', or 'Excel'.
@@ -150,6 +154,7 @@ Locale:: Sets the locale for the scheduled task, which configures language and f
 ****
 
 
+[#_backup_action]
 == Backup Action
 IMPORTANT: The backup action is available only in Enterprise Manager.
 
@@ -163,6 +168,7 @@ image::scheduleBackup1.png[alt="select assets to add to backup task"]
 
 . Press the btn:[Save] button.
 
+[#_batch_action]
 == Batch Action
 
 A ‘Batch’ action allows you to run another task with a ‘Dashboard’ action repeatedly using different sets of parameters. Parameters values can be entered manually or retrieved from a Data Worksheet. Follow the steps below to configure a ‘Batch’ action:

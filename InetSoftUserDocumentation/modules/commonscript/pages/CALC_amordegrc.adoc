@@ -31,6 +31,7 @@ rate * cost
 
 Depreciation during the final (fractional) period is the difference between the asset’s value in the previous period and the asset’s salvage value. The function returns 0 for periods after which the asset has already reached its salvage value.
 
+[#_parameters]
 == Parameters
 cost::				Initial cost of the asset
 date_purchased::				Date object: Asset purchase date
@@ -51,6 +52,7 @@ include::partial$basisTable.adoc[]
 
 
 
+[#_example]
 == Example
 Depreciation over time of a $2400 asset purchased on August 19, 2008, with first depreciation period ending December 31, 2008, end-of-life salvage value of $300, 15% rate of depreciation, and Actual/360 counting method.
 [source,javascript]

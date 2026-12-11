@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *yield* for a Treasury bill using the 360-day year convention. The `settlement` and `maturity` dates must be within one calendar year of each other. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 settlement::			Date object: T-bill’s settlement date
 maturity::			Date object: T-bill’s maturity date
@@ -19,6 +20,7 @@ pr::			T-bill’s issue price per $100 face value
 
 
 
+[#_example]
 == Example
 Yield for a Treasury bill purchased at $98.45 per $100 face value, settlement date of March 31, 2008, and maturity date of June 1, 2008.
 

@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies the fill for the oval elements.  You can also set this using the `bindingInfo.shapeFrame.fill`  property syntax in *onRefresh* script. See xref:#Example2[] below.
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: fill oval  +
 `false`: do not fill oval
@@ -25,6 +26,7 @@ Boolean:: `true`: fill oval  +
 
 
 
+[#_example_1]
 == Example 1
 
 .Chart Component Script

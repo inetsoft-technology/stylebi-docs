@@ -17,6 +17,7 @@ Returns a date that is the specified number of months before or after the date. 
 The result has the same day of the month as the specified date. If that day does not exist in the resulting month, the result is the last day of that month. For example, one month after January 31 is the last day of February. This is true when the result falls in a different year as well. The result is the same as that of xref:DateGlobalDateAdd.adoc[] with the `"m"` interval.
 
 
+[#_parameters]
 == Parameters
 date::			Date object: date from which to begin counting
 months::			Positive integer: Number of months to count forward  +
@@ -30,6 +31,7 @@ Negative integer: Number of months to count backward
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

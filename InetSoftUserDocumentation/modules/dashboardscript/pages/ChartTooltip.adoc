@@ -19,12 +19,14 @@ Specifies a tooltip to be displayed on Chart elements. You can use placeholders 
 
 
 
+[#_type]
 == Type
 String::			The tooltip to display
 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.toolTip = "<b>Company</b>: {0} <br><b>Total Sales</b>: {1,number,$##,###.00}";

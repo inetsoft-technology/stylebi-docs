@@ -21,11 +21,13 @@ xref:dashboard:WriteBackToStorage.adoc#AccessMostRecentUserModification[Access t
 For an *Editable Table*, retrieves the edited row specified by the index. Often the index is provided by the xref:SpecialFunctionsEvent.adoc[] object for the Editable Table. See xref:dashboard:TableProperties.adoc[] or xref:TableForm.adoc[] for information on making a Table editable.
 
 
+[#_parameters]
 == Parameters
 row::			row index
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var changedRow = Table1.getFormRow(row);

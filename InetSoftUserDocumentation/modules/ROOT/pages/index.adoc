@@ -8,6 +8,7 @@ endif::ai[]
 
 InetSoft StyleBI  allows you to explore, analyze, monitor, report, and collaborate on business and operational data, all in real time.  StyleBI is engineered to scale with your enterprise needs, and to seamlessly integrate with a wide variety of data sources and delivery platforms.
 
+[#_about_this_documentation]
 == About This Documentation
 
 This user documentation explains how to use the User Portal to create data sources, Data Worksheets, and Dashboards, as well as how to manage the server with Enterprise Manager.  It contains the following main modules:
@@ -36,6 +37,7 @@ This user documentation explains how to use the User Portal to create data sourc
 * xref:user:UsePortal.adoc[]: Navigate the User Portal as an end-user, and perform common Dashboard functions such as exporting, bookmarking, annotating, and sharing.
 
 
+[#_about_the_api_documentation]
 == About the API Documentation
 include::ROOT:partial$enterpriseOnly.adoc[]
 
@@ -60,12 +62,14 @@ https://www.inetsoft.com/docs/stylebi/web-api/
 
 
 
+[#_about_stylebi_installation]
 == About StyleBI Installation
 StyleBI can be installed on any platform that supports Docker. For information on how to install Docker, see the https://docs.docker.com/engine/install/[Install Docker Engine] documentation.    For information on how to install StyleBI in a Docker container, see the StyleBI https://github.com/inetsoft-technology/stylebi/blob/main/README.md[README] file on GitHub.
 
 To set up the example Dashboards, Data Worksheets, and data used by the examples in this documentation, see xref:SetUpExampleData.adoc[].
 
 
+[#_get_more_help]
 == Get More Help
 If you cannot find the information you are looking for in this documentation, https://www.inetsoft.com/support[InetSoft Support] is ready to help.  Please reach out and contact us for additional guidance.
 

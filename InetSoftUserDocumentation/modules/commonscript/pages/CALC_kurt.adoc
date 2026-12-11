@@ -10,10 +10,12 @@ endif::ai[]
 
 Returns the sample excess *kurtosis* of a data set, which indicates the peakedness or flatness of the data relative to the normal distribution. *Positive* kurtosis indicates relatively peaked, while *negative* kurtosis indicates relatively flat. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::		Array of values
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

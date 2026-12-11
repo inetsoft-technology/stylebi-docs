@@ -17,6 +17,7 @@ endif::ai[]
 
 Return the index of the first occurrence of specified sub-string within the larger string, or return `-1` if the sub-string is not found.
 
+[#_parameters]
 == Parameters
 fromIndex:: Starting position of the search (optional). Indexing starts from 0.
 
@@ -24,6 +25,7 @@ fromIndex:: Starting position of the search (optional). Indexing starts from 0.
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var index = 'Hello'.indexOf('lo'); // returns 3

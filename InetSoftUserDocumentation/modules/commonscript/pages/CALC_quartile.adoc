@@ -10,6 +10,7 @@ endif::ai[]
 
 Returns the specified *quartile* for the values in array. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::			Array of real values
 quart::			Desired quartile code:
@@ -27,6 +28,7 @@ quart::			Desired quartile code:
 
 
 
+[#_example]
 == Example
 First quartile (25th percentile) for dataset pass:[{1,2,4,7,8,9,10,12}]:
 

@@ -11,6 +11,7 @@ endif::ai[]
 Formats a date according to a simple date format and returns the result as a string.
 
 
+[#_parameters]
 == Parameters
 date::				Java or JavaScript date object
 string::	`'LONG'`, `'FULL'`, `'MEDIUM'`,  `'SHORT'`, or a date pattern string, using the symbols below:
@@ -20,6 +21,7 @@ include::partial$dateFormatTable.adoc[]
 
 
 
+[#_examples]
 == Examples
 .Sample usage
 [source,javascript]

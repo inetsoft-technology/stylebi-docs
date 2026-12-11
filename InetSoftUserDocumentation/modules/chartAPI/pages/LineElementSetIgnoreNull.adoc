@@ -22,6 +22,7 @@ Specifies whether null values should be ignored in order to prevent a gap in the
 
 
 
+[#_parameters]
 == Parameters
 Boolean:: `true`: ignore nulls and draw a continuous line +
 `false`:  honor nulls and break line where a null value occurs
@@ -30,6 +31,7 @@ Boolean:: `true`: ignore nulls and draw a continuous line +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script: Break Line at Null

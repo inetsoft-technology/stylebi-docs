@@ -10,11 +10,13 @@ endif::ai[]
 
 Returns the nth smallest value in the specified array. Use n=1  to return the minimum, equivalent to xref:CALC_min.adoc[]. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::				Array of values
 n::	Size rank (1=smallest, 2=second smallest, etc.)
 
 
+[#_example]
 == Example
 
 [source,javascript]

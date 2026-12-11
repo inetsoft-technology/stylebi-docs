@@ -18,6 +18,7 @@ xref:commonscript:indexOf.adoc[] to detect an item in an array.
 Sort the array items according to a *compare function*. If the function is not provided, all items are sorted as strings.
 
 
+[#_parameters]
 == Parameters
 compareFunction::  A function that accepts two parameters and has the following return values:
 +
@@ -29,6 +30,7 @@ compareFunction::  A function that accepts two parameters and has the following 
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

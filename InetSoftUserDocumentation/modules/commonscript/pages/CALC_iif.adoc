@@ -12,6 +12,7 @@ endif::ai[]
 Returns `value_if_true` if condition evaluates to `true`, and returns `value_if_false` if condition evaluates to `false`.  {CALCExcelFunctionPage} This is similar to the https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator[JavaScript ternary operator], which can also be used for this purpose.
 
 
+[#_parameters]
 == Parameters
 condition::			Logical condition to test
 value_if_true::			Expression to evaluate if condition is `true`
@@ -20,6 +21,7 @@ value_if_false::			Expression to evaluate if condition is `false`
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

@@ -12,9 +12,11 @@ Manage repository contents in script by using the `:files` or equivalent `:file`
 
 include::partial$runCommandSiteAdmin.adoc[]
 
+[#_import_assets_into_the_repository]
 == Import Assets into the Repository
 The `import-assets` action imports assets such as  Dashboards and data sources  into the connected repository. (These assets should have been previously exported into a Zip file by Enterprise Manager or the Administration Console.) {connectRepositoryNote}
 
+[#_parameters]
 === Parameters
 path:: The path to the exported asset ZIP file.
 excluded:: List of assets (designated by asset identifier) to be excluded from the import,  as a comma-separated string or the name of a variable containing a Groovy List of strings.
@@ -30,6 +32,7 @@ applyTargetToDependencies::
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_examples]
 === Examples
 
 .Overwrite existing assets
@@ -64,9 +67,11 @@ excluded = [
 
 ====
 
+[#_export_assets_from_the_repository]
 == Export Assets from the Repository
 The `export-assets` action exports assets from the connected repository to the local file system. The exported Zip file can then be imported into a different environment by using Enterprise Manager or the Administration Console.{connectRepositoryNote}
 
+[#_parameters_2]
 === Parameters
 path:: The path to the local Zip file where the export should be written.
 includes:: List of Ant-like patterns that identify the assets to be exported, as a comma-separated string or as the name of a variable containing a Groovy List of pattern strings.
@@ -75,6 +80,7 @@ exclude dependencies:: List of Ant-like patterns that identify the dependencies 
 organizationid:: Organization ID for multi-tenant environment.  (See xref:EnableMultiTenant.adoc[].) (optional)
 
 
+[#_examples_2]
 === Examples
 .Export all
 [example]
@@ -101,12 +107,15 @@ excluded = [
  :file export-assets /arbitrary/container/path/exported.zip included excluded false
 ====
 
+[#_backup_assets_in_server_storage]
 == Backup Assets in Server Storage
 The backup action backs up all server storage into a Zip file. This is a full system backup and  includes *all assets, settings, users, and security configurations*.  To restore, see xref:SetUpServer.adoc[]. {connectRepositoryNote}
 
+[#_parameter]
 === Parameter
 path:: The path to the local Zip file to contain the backed up files.
 
+[#_example]
 === Example
 Backup server storage into _backup.zip_ in _/local/directory/path/_ on the local machine.
 

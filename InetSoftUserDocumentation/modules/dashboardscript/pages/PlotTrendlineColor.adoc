@@ -12,9 +12,11 @@ Sets the color of the trend lines.  This option only applies when the ‘One Per
 
 
 
+[#_type]
 == Type
 include::partial$colorSyntax.adoc[]
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.trendLineColor = 'red';

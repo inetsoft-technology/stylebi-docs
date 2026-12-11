@@ -12,6 +12,7 @@ include::ROOT:partial$enterpriseOnly.adoc[]
 
 This section explains how to create your own scripts using the Groovy DSL. See the following sections (xref:ConnectToRepository.adoc[], xref:ManageDataSources.adoc[], etc.) for information on how to use built-in functions to perform common administrative tasks.
 
+[#_run_a_script]
 == Run a Script
 To run a script against a *running server*, use the following Docker command:
 
@@ -29,6 +30,7 @@ where:
 /arbitrary/container/path/file.groovy::  Arbitrary path of a temporary directory and file to which the  _.groovy_ file should be mapped  in the container.
 
 
+[#_access_command_line_arguments]
 == Access Command Line Arguments
 You can access command line arguments passed to the script runner by using the `commandLine` property.
 
@@ -110,6 +112,7 @@ finally {
 }
 
 
+[#_connect_to_a_non_running_repository]
 == Connect to a Non-Running Repository
 This section explains how to connect to a repository for a server that is *not* currently running.
 
@@ -122,6 +125,7 @@ To connect to a non-running repository, use the following command, where  `-v` i
 TIP: Volume names `inetsoft_blob` and `inetsoft_kv` may vary based on the host environment.
 
 
+[#_use_the_client_service_apis]
 == Use the Client Service APIs
 In the `connect` closure, the DSL provides shorthand functions for accessing the client service APIs. The following functions are available:
 
@@ -137,6 +141,7 @@ In the `connect` closure, the DSL provides shorthand functions for accessing the
 |===
 
 
+[#_create_a_data_structure_with_the_dsl]
 == Create a Data Structure with the DSL
 In the `connect` closure, the DSL provides shorthand functions for creating the data structures required by the client APIs. The following functions are available:
 

@@ -12,10 +12,12 @@ Draws line segments connecting the points on a xref:dashboard:PointChart.adoc[].
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: draw lines +
 `false`: do not draw lines
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.pointLine = true;

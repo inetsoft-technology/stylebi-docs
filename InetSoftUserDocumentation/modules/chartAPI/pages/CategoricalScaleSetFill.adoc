@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies that scale boundaries should be set equal to the extreme data values (leaving no gap at the axis edges).
 
+[#_parameter]
 == Parameter
 Boolean:: `true`: fill axis to edges +
 `false`:  leave gap at edges
@@ -23,6 +24,7 @@ Boolean:: `true`: fill axis to edges +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

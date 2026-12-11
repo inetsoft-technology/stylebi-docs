@@ -22,6 +22,7 @@ endif::ai[]
 
 Specifies the type of polar transformation.  The corresponding “getter” function is `getType()`.
 
+[#_parameter]
 ==  Parameter
 value:: `PolarCoord.THETA` (use only angle) +
 `PolarCoord.THETA_RHO` (use angle and radius) +
@@ -33,6 +34,7 @@ value:: `PolarCoord.THETA` (use only angle) +
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

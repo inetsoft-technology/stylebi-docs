@@ -13,6 +13,7 @@ Sets the visibility of Dashboard toolbar buttons and export options. To hide a b
 
 NOTE: The `setActionVisible` property for individual components is documented with the other component properties.
 
+[#_parameters]
 == Parameters
 name:: name of toolbar button or export option (String):
 +
@@ -23,6 +24,7 @@ name:: name of toolbar button or export option (String):
 
 Boolean:: `false`: hide the specified button, `true`: show the specified button
 
+[#_example]
 == Example
 [source,javascript]
 thisViewsheet.setActionVisible("Export", false);

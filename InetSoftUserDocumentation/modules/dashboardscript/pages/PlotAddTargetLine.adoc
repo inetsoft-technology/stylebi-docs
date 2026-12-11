@@ -15,6 +15,7 @@ Draws a set of horizontal or vertical target lines in the plot area using the sp
 include::ROOT:partial$targetLinesGraphForm.adoc[]
 
 
+[#_parameter]
 == Parameter
 measure::			Name of measure on which to draw target line
 colors::			Color (see xref:PlotValueColor.adoc[]) or array of colors to fill area between target lines
@@ -39,6 +40,7 @@ labelColor::				The color (see xref:PlotValueColor.adoc[]) to apply to all targe
 
 
 
+[#_examples]
 ==  Examples
 .Single Target Line
 [source,javascript]

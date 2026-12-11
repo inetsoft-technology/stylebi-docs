@@ -13,12 +13,14 @@ Populate empty cells of the crosstab table with zeros. (Empty data cells occur w
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: use zeros in empty cells +
 `false`: leave empty cells blank
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Crosstab1.fillBlankWithZero = true

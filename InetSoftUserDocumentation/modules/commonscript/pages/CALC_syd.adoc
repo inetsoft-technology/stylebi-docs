@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *sum-of-years’ digits* depreciation of an asset for a specified period. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 cost::			Initial cost of the asset
 salvage::			Salvage value at end of asset life
@@ -18,6 +19,7 @@ life::			Number of years of depreciation
 per::			Period for which to return depreciation (in range 1 to `life`, inclusive)
 
 
+[#_example]
 == Example
 Depreciation on a $30,000 asset that has a lifetime of 10 years and end-of-life salvage value of $7,500.
 

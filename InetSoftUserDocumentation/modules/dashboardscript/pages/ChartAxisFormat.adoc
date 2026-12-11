@@ -23,15 +23,18 @@ The available formats are shown below:
 
 For the Date, Decimal, and Message formats, optionally specify the format and mask as items in an array.  See xref:dashboard:DataFormat.adoc[] in xref:dashboard:VisualizeYourData.adoc[] for more information about Dashboard formatting.
 
+[#_type]
 == Type
 Constant (format) or Array ([format, mask])
 
+[#_example_number]
 == Example (Number)
 [source,javascript]
  Chart1.axis['Sum(Total)'].format = [Chart.DECIMAL_FORMAT,"#,###.00"];
 
 image::commonscript:dimensionFormatDecimal.png[alt="chart axis labels formatted with decimal number format"]
 
+[#_example_text]
 == Example (Text)
 [source,javascript]
 Chart1.axis['Company'].format = [Chart.MESSAGE_FORMAT,"{0} Inc."]

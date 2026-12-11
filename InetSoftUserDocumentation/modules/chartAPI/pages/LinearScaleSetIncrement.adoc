@@ -16,6 +16,7 @@ endif::ai[]
 
 Specifies the interval between values on the xref:Scale.adoc[]. When the Scale is applied to an axis, this is the interval between values displayed on the axis.  The corresponding “getter” function is `getIncrement()`.
 
+[#_parameter]
 == Parameter
 value::			Number specifying interval between values
 
@@ -24,6 +25,7 @@ value::			Number specifying interval between values
 
 
 
+[#_example]
 == Example
 
 .Chart Component Script

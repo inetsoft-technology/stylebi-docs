@@ -13,6 +13,7 @@ Sets the specified cell to expand to display an array of data (typically supplie
 
 
 
+[#_parameter]
 == Parameter
 row:: row index
 col:: column index
@@ -21,6 +22,7 @@ type:: `1`: Horizontal expansion +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var q = runQuery('ws:global:Sample Queries/sales by state');

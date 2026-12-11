@@ -11,6 +11,7 @@ endif::ai[]
 
 Specifies whether the Dashboard should be executed as part of a scheduled task. This allows you adapt scheduled task execution based on conditions at runtime.  Set to `true` to allow the Dashboard to run as scheduled. Set to `false` to override the scheduled task setting and suppress Dashboard execution. See xref:user:ScheduleDashboard.adoc[] in xref:user:UsePortal.adoc[] and xref:administration:Schedule.adoc[] in xref:administration:ManageServer.adoc[] for more information about scheduling.
 
+[#_parameters]
 == Parameters
 Boolean:: `true` (default): execute task, `false`: do not execute task
 emails:: Array of emails
@@ -22,6 +23,7 @@ The email list that you provide in the emails array supersedes any emails specif
 NOTE: While the `scheduleAction` function facilitates the creation of "`alerts`", an easier method of setting alerts is also available. See xref:administration:CreateScheduledTask.adoc#CreateAlert[Create Alert] in xref:administration:ManageServer.adoc[]  and xref:user:ScheduleDashboard.adoc[] in xref:user:UseDashboard.adoc[] for more information.
 
 
+[#_examples]
 == Examples
 The following script uses the value of a Gauge component to determine whether the Dashboard task should execute as scheduled.
 

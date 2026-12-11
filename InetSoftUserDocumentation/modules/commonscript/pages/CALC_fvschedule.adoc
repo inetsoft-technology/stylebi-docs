@@ -11,6 +11,7 @@ endif::ai[]
 
 Returns the *future value* of an initial principal after applying a specified series of compound interest rates. Use this function to calculate the future value of an investment with a variable or adjustable rate. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 principal::			Present value
 schedule::			Array of interest rates to apply
@@ -20,6 +21,7 @@ schedule::			Array of interest rates to apply
 
 
 
+[#_example]
 == Example
 Future value of a $5000 loan with variable rate of 5%, 6%, and 7% over the three-year term.
 

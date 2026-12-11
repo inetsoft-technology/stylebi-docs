@@ -17,9 +17,11 @@ endif::ai[]
 
 Specifies the data type for items displayed in a Check Box, Radio Button, or ComboBox component via the “Embedded” option.
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[] object:: See xref:commonscript:StyleConstantDataType.adoc[] for available options.
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.datatype = StyleConstant.STRING;

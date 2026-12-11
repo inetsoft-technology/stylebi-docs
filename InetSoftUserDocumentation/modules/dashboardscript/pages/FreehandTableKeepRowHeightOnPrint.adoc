@@ -14,6 +14,7 @@ xref:dashboard:AddFreehandTable.adoc[] for more information about Freehand Table
 
 Preserves the   row heights of the Table *as displayed* when a print layout is used for export.   (See xref:dashboard:CreateDeviceLayout.adoc[].)
 
+[#_type]
 == Type
 Boolean:: `true`: preserve displayed row heights +
 `false`:  automatically adjust row heights for print (default)
@@ -24,6 +25,7 @@ Boolean:: `true`: preserve displayed row heights +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

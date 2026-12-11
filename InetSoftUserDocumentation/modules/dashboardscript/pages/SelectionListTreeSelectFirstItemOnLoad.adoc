@@ -15,6 +15,7 @@ xref:dashboard:SelectionListProperties.adoc[] and xref:dashboard:SelectionTreePr
 
 Selects the first item when the Dashboard loads (if no items are preselected).
 
+[#_type]
 == Type
 Boolean::  `true`: selects first item  +
 `false`: no selection
@@ -22,6 +23,7 @@ Boolean::  `true`: selects first item  +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 SelectionList1.selectFirstItemOnLoad = true;

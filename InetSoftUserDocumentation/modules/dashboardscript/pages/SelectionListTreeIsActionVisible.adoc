@@ -17,6 +17,7 @@ endif::ai[]
 
 Returns the visibility/accessibility of the specified end-user Selection List or Selection Tree feature.
 
+[#_parameter]
 == Parameter
 name::			Name of toolbar button (String):
 +
@@ -40,6 +41,7 @@ name::			Name of toolbar button (String):
 
 
 
+[#_example]
 == Example
 [source,javascript]
 if (Selection1.isActionVisible('Apply')==true) {

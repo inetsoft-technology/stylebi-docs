@@ -34,11 +34,13 @@ Tip::
 
 image::Chart Properties General Tab.png[alt="chart properties general tab"]
 
+[#_advanced_tab]
 == Advanced Tab
 The *Advanced* tab in the ‘Chart Properties’ panel provides the following properties. The available properties depend on the Chart type; some properties are not available for certain chart types.  (See xref:BasicChartingSteps.adoc[] for information on how to select the Chart type.)
 
 image::Advanced Chart Tab_1.png[alt="chart properties advanced tab"]
 
+[#_chart_options]
 === Chart Options
 Glossy Effect:: Applies a 3D effect to the Chart as a whole. (Not available for all Chart styles.)
 Sparkline:: Hides all axes and legends. For a line chart, the ‘Sparkline’ also adds a point to the end of the line, and for a bar chart, displays negative values in red.
@@ -53,6 +55,7 @@ Top N For Each {...}:: When enabled, specifies that the top-N filter for a dimen
 ****
 
 
+[#_plot]
 === Plot
 Background:: The fill color of the plot area on the Chart.
 +
@@ -63,9 +66,11 @@ Border Color:: For xref:CirclePackingChart.adoc[], sets the border color for the
 Pareto Line Color:: The color of the cumulative total line when a field is bound in the ‘Color’ region. If there is no ‘Color’ binding, the Pareto line is the same color as the bars.
 Alpha:: Sets transparency for the Chart elements. If disabled, the default transparency for the particular chart type is used.
 
+[#_banding]
 === Banding
 Banding:: Adds alternating colored bands to a specified categorical or timescale axis. Select the desired band color from the color picker. The band ‘Size’ setting is an integer indicating the number of category groups (for a categorical axis) or the number of date groups (for a timescale axis) to be spanned by each band.
 
+[#_plot_options_general]
 === Plot Options (General)
 The following plot options are typically available for all Chart types.
 
@@ -87,6 +92,7 @@ Fill Time-Series Gaps:: When the ‘As time series’ option is set for a dimens
 
 Stack Measures:: Stacks multiple chart measures together. This may be desirable when the individual measures are fractions of some total. (Example: Component fees on a shipment, such as documentation, packaging, handling, etc.) This option is available only when there are multiple measures on the chart, the ‘Stack’ option is enabled from the {buttonSelectChartStyle}, and single-graph mode has been activated from the {buttonSwitchSingleGraph}.
 
+[#_plot_options_pie_chart]
 === Plot Options (Pie Chart)
 The following plot options are  available for xref:dashboard:PieChart.adoc[] types.
 
@@ -96,23 +102,27 @@ Pie Ratio:: A value in the range [0.1,1] that determines the proportion of the p
 +
 CAUTION: Large  ‘Pie Ratio’ settings may leave less space for the display of values on the Chart.
 
+[#_plot_options_networktree_chart]
 === Plot Options (Network/Tree Chart)
 The following plot option is  available for xref:dashboard:NetworkChart.adoc[], xref:CircularNetworkChart.adoc[] and xref:TreeChart.adoc[] types.
 
 Apply Aesthetics to Source Nodes:: Specifies that node ‘Color’ and ‘Size’ determined by ‘Target’ value should also be applied to source nodes that are not also target nodes.
 
+[#_plot_options_circle_packing_treemap]
 === Plot Options (Circle Packing/ Treemap)
 The following plot option is  available for xref:dashboard:CirclePackingChart.adoc[] and xref:TreeChart.adoc[] types.
 
 
 Include Parent Labels:: This includes the parent category names in the circle labels.
 
+[#_plot_options_word_cloud_chart]
 === Plot Options (Word Cloud Chart)
 The following plot option is available for xref:dashboard:WordcloudChart.adoc[] types.
 
 
 Font Scale:: Multiplies the specified ‘Size’ setting to increase the maximum font size of words in the cloud.
 
+[#_plot_options_line_chart]
 === Plot Options (Line Chart)
 The following plot options are  available for xref:dashboard:LineChart.adoc[], xref:dashboard:AreaChart.adoc[], and xref:RadarChart.adoc[] types.
 
@@ -122,6 +132,7 @@ Fill Missing Data with Dashed Line:: Linearly interpolates missing data using a 
 
 
 
+[#_plot_options_point_chart]
 === Plot Options (Point Chart)
 The following plot options are  available for xref:dashboard:PointChart.adoc[] types.
 
@@ -133,6 +144,7 @@ As One Line:: When a dimension is set in the *Color*, *Shape*, *Size*, or *Text*
 Fill Missing Data with Dashed Line:: When ‘Show Lines’ is enabled, linearly interpolates missing data using a dashed line.
 
 
+[#_plot_options_map_chart]
 === Plot Options (Map Chart)
 The following plot options are  available for xref:dashboard:MapChart.adoc[]  types.
 
@@ -141,6 +153,7 @@ Map Default Color:: Sets the color for map regions that are not assigned a color
 
 Always Show Color in Map:: When a column is bound to the ‘Color’ field of the *Visual* panel in the Chart Editor, this setting ensures that the color is always used to fill the map regions. Otherwise, if another column is simultaneously bound to the ‘Shape’, ‘Size’, or ‘Text’ fields of the *Visual* panel, the color generated for the ‘Color’ binding will be applied to the plotted points rather than to the map regions.
 
+[#_plot_options_contour_mapscatter_contour]
 === Plot Options (Contour Map/Scatter Contour)
 The following plot options are  available for xref:dashboard:ContourMapChart.adoc[] and xref:ScatterContourChart.adoc[] types.
 
@@ -152,6 +165,7 @@ Edge Alpha:: Specifies the transparency of the contour edge. The transparency of
 
 Cell Size:: Specifies the size of the cells that make up the grid on which contour weights are computed. Higher values specify larger cells, and hence broader clusters. Lower values specify smaller cells, and hence smaller clusters.
 
+[#_plot_options_bar_chartinterval_chart]
 === Plot Options (Bar Chart/Interval Chart)
 The following plot options are available for xref:dashboard:BarChart.adoc[] (stacked and non-stacked) and xref:IntervalChart.adoc[] types.
 
@@ -163,6 +177,7 @@ Round All Corners:: When enabled, rounds all four corners of each bar equally us
 NOTE: The ‘Round All Corners’ option only appears once a value has been entered for ‘Bar Corner Radius’ (above).
 
 
+[#_target_lines]
 === Target Lines
 Specify marker lines, bands, or statistical regions to be placed in the plot area. See xref:TrendCompareData.adoc[] for more information.
 
@@ -256,6 +271,7 @@ Note that there may not be any immediate change to the Chart. However, by config
 Consider the following hierarchy: menu:Category[Name>Company]. After you have specified this hierarchy in the ‘Hierarchy’ panel, if you then bind the ‘Category’ field to the ‘X’ or ‘Y’ region in the Chart Editor, the Chart automatically makes a full drill-down hierarchy (menu:Category[Name>Company]) available to users. Likewise, if you bind the ‘Name’ field to the ‘X’ or ‘Y’ region in the Chart Editor, the Chart automatically makes the appropriate partial drill-down hierarchy (menu:Name[Company]) available to users.
 ****
 
+[#_script_tab]
 == Script Tab
 The *Script* tab is common to all components.  (See xref:ScriptTab.adoc[].)  However, Charts provide many special scripting properties.  See xref:chartAPI:ChartScriptTutorial.adoc[] and xref:chartAPI:ChartScriptReference.adoc[] for more details on Chart scripting.
 

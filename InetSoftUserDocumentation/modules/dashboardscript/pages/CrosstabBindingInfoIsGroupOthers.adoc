@@ -19,6 +19,7 @@ image::commonscript:bindingInfoSetGroupOthers_1.png[alt="crosstab editor with Gr
 
 
 
+[#_parameters]
 == Parameters
 field::			String: Name of ranked column
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
@@ -27,6 +28,7 @@ Boolean::			`true`: others are grouped together +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 var others = Crosstab1.bindingInfo.isGroupOthers('Name',StyleConstant.ROW_HEADER);

@@ -18,11 +18,13 @@ Specifies that user selections should be submitted immediately to the server and
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: submit user selections immediately +
 `false`: submit user selections on 'Apply'
 
 
+[#_example]
 == Example
 [source,javascript]
 SelectionList1.submitOnChange = false;

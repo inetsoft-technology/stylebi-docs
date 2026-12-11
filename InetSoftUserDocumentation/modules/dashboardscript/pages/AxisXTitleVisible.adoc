@@ -11,6 +11,7 @@ endif::ai[]
 
 Sets the visibility of the X-axis title.
 
+[#_type]
 == Type
 Boolean
 
@@ -19,6 +20,7 @@ Boolean
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.xTitle.visible = false;

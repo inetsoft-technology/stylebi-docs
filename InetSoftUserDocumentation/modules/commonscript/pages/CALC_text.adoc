@@ -10,6 +10,7 @@ endif::ai[]
 
 Converts a numerical value to a string based on the specified format. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 value::			Numerical value to convert to text
 format::			A  number format pattern constructed
@@ -19,6 +20,7 @@ include::partial$numberFormatTable.adoc[]
 
 
 
+[#_example]
 == Example
 
 [source,javascript]

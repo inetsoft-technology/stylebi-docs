@@ -10,11 +10,13 @@ endif::ai[]
 
 Removes the specified xref:chartAPI:GraphForm.adoc[] from the Chart. See xref:chartAPI:ChartAnnotation.adoc[] for available forms.  `GraphForm` objects are indexed in the order that they are added to the chart, beginning with index 0.  To add a Form, use xref:EGraphAddForm.adoc[].
 
+[#_parameter]
 == Parameter
 idx::			a xref:chartAPI:GraphForm.adoc[] object
 
 
 
+[#_example]
 == Example
 
 

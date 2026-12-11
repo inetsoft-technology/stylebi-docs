@@ -11,11 +11,13 @@ endif::ai[]
 
 Sets the visibility of the secondary (top) X-axis title. The default is `true` (visible) if a value has been provided for xref:ChartX2TitleText.adoc[], otherwise `false`.
 
+[#_type]
 == Type
 Boolean
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.x2Title.visible = false;

@@ -17,12 +17,14 @@ Specifies that the image should be scaled to the Image component dimensions. Sca
 NOTE: The `scaleImage` and xref:ImageTile.adoc[] properties are mutually exclusive.
 
 
+[#_type]
 == Type
 Boolean:: `true`: scale image to container +
 `false`: keep original image size
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.scaleImage = true;

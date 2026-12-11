@@ -18,11 +18,13 @@ NOTE: `expandAll` does not apply to Selection Lists.
 
 
 
+[#_type]
 == Type
 Boolean::	`true`: expand all levels by default +
 `false`: do not expand all levels (default)
 
 
+[#_example]
 == Example
 [source,javascript]
 SelectionTree1.expandAll = true;

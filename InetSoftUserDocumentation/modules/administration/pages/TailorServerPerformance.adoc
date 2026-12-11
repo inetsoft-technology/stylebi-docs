@@ -18,6 +18,7 @@ image::Figure 9.png[alt="select Performance page under General settings"]
 IMPORTANT: In a multi-tenant environment, only the Site Administrator can access the *General* settings.  See xref:EnableMultiTenant.adoc[] for more information about multi-tenancy.
 
 
+[#_performance_options_and_safeguards]
 == Performance Options and Safeguards
 
 [WARNING,caption=See Also]
@@ -51,6 +52,7 @@ Data Cache Timeout:: The ‘Data cache timeout’ controls the persistence (ms) 
 
 
 
+[#_limit_query_size_and_execution_time]
 == Limit Query Size and Execution Time
 Several properties are available to control the size of queries returned during preview and runtime operation. These properties provide important *safeguards* that prevent end-users from erroneously requesting very large amounts of data while designing Data Worksheets.
 

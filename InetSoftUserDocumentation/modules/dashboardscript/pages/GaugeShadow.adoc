@@ -15,6 +15,7 @@ xref:dashboard:GaugeProperties.adoc[] for general information about Output compo
 Adds a drop shadow to the component.
 
 
+[#_type]
 == Type
 Boolean:: `true`: add drop shadow +
 `false`: no drop shadow
@@ -26,6 +27,7 @@ Boolean:: `true`: add drop shadow +
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Gauge1.shadow = true;

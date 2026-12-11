@@ -24,12 +24,14 @@ Specifies whether the Text component displays a tooltip or not.
 
 
 
+[#_type]
 == Type
 Boolean:: `true`: display tooltip (default) +
 `false`: hide tooltip
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Text1.tooltipVisible = false; // hide tooltip

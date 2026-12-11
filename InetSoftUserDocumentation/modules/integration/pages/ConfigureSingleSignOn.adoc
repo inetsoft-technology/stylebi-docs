@@ -16,6 +16,7 @@ You can implement single sign-on (SSO) by injecting a principal object into the 
 
 The following   methods are available for  implementing SSO.
 
+[#_sso_using_openid]
 == SSO Using OpenID
 To implement SSO using OpenID Connect, follow the steps below:
 
@@ -50,6 +51,7 @@ Organization Id Claim:: The name of the claim to be used for the assigned organi
 
 . Restart the InetSoft server.
 
+[#_sso_using_saml]
 == SSO Using SAML
 To implement SSO using SAML, follow the steps below:
 

@@ -23,6 +23,7 @@ To edit the labels and line format of an axis, right-click the axis or axis labe
 
 NOTE: To hide axis line and labels, right-click the axis and choose ‘Hide Axis’ from the context menu. To reveal a hidden axis, right-click the chart and select ‘Show All Axes’ from the context menu. {rightClickOptions}
 
+[#_label_tab]
 == Label Tab
 The *Label* tab offers the following options
 
@@ -33,6 +34,7 @@ Show Axis Labels:: Display text labels on the axis.
 Labels on Opposite Side:: Move axis labels to the opposite side of the Chart. For a Y-axis, labels move from left to right; for an X-axis, labels move from bottom to top.
 Rotation:: The angle of the label text.
 
+[#_line_tab]
 == Line Tab
 The *Line* tab offers the following options
 
@@ -51,6 +53,7 @@ Maximum:: Highest value shown on axis.
 Minor Increment:: The interval between axis tick marks.
 Major Increment:: The interval between axis labels. For a date/time field which is represented as a time-series (e.g., when ‘As time series’ is selected in the ‘Edit Dimension’ panel), the increment is specified in terms of the prevailing time unit (weeks, months, etc.)
 
+[#_alias_tab]
 == Alias Tab
 The *Alias* tab  is available for *dimension* (categorical) axes, and displays a table containing the mapping between original axis labels and new axis labels.
 

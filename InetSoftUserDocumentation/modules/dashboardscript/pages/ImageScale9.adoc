@@ -16,6 +16,7 @@ endif::ai[]
 
 When  xref:ImageScaleImage.adoc[] is enabled and xref:ImageMaintainAspectRatio.adoc[] is disabled, `scale9` specifies the number of pixels on each image boundary that should be left unscaled, in the order `[top left bottom right]`. This permits you to scale only the interior of an image, leaving edge treatments unmodified.
 
+[#_type]
 == Type
 Array::			Pixels: `[top left bottom right]`
 
@@ -23,6 +24,7 @@ Array::			Pixels: `[top left bottom right]`
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Image1.scaleImage = true;

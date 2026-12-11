@@ -11,12 +11,14 @@ endif::ai[]
 
 Returns the inverse of a nonsingular square matrix (two-dimensional `array`). {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 array::			A 2D array representing a nonsingular square matrix
 
 
 
 
+[#_example]
 == Example
 stem:[ [[1,0,1\],[0,1,1\],[0,0,1\]\]^-1=[[1,0,-1\],[0,1,-1\],[0,0,1\]\]]
 [source,javascript]

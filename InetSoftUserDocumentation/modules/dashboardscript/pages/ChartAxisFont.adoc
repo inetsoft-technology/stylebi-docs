@@ -11,9 +11,11 @@ endif::ai[]
 Sets the font of the dimension or measure axis labels.
 include::partial$axisShortcut.adoc[]
 
+[#_type]
 == Type
 {javaawtfont} or font description
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.axis['Company'].font = new java.awt.Font('Serif', java.awt.Font.BOLD, 12);

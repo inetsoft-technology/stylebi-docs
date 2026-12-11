@@ -11,11 +11,13 @@ endif::ai[]
 
 Returns the *effective* annual interest rate, given the nominal annual interest rate and the number of compounding periods per year. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 nominal_rate::			Nominal interest rate
 npery::			Number of compounding periods per year
 
 
+[#_example]
 == Example
 Effective interest rate for a nominal rate of 5.25% with 4 compounding periods per year.
 [source,javascript]

@@ -15,6 +15,7 @@ include::partial$readOnly.adoc[]
 
 Returns the name of the scheduled task currently executing the Dashboard, which can be used together with xref:thisViewsheetScheduleAction.adoc[]. See xref:user:ScheduleDashboard.adoc[] in xref:user:UsePortal.adoc[] and xref:administration:Schedule.adoc[] in xref:administration:ManageServer.adoc[] for more information about scheduled tasks.
 
+[#_example]
 == Example
 .Trigger different emails based on executing task
 [source,javascript]

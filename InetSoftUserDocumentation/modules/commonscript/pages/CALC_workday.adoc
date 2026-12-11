@@ -14,6 +14,7 @@ Returns a date representing the first workday following a period of working days
 
 
 
+[#_parameters]
 == Parameters
 date::			Date object: date on which to begin counting
 days::			Number of working days to count
@@ -22,6 +23,7 @@ holidayArray::			Optional array of dates to exclude from working day count
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

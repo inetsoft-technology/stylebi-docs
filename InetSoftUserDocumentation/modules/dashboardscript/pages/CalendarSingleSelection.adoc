@@ -14,12 +14,14 @@ xref:dashboard:CalendarProperties.adoc[] for more information on user selection 
 
 Prevents the user from selecting multiple date units on the Calendar.
 
+[#_type]
 == Type
 Boolean::	`true`: enable single selection +
 `false`: disable single selection (default)
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Calendar1.singleSelection = true;

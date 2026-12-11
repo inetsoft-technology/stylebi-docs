@@ -23,9 +23,11 @@ include::partial$readOnly.adoc[]
 
 Returns the selected *labels* (not the values) of the component as an array. Applies to multi-value input elements (Check Boxes).
 
+[#_type]
 == Type
 Array:: 				array of selected option labels
 
+[#_example]
 == Example
 [source,javascript]
 var num = CheckBox1.selectedLabels.length;

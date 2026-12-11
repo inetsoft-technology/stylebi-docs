@@ -14,6 +14,7 @@ Specifies whether groups excluded from the ranking should be grouped as ‘Other
 image::commonscript:bindingInfoSetGroupOthers.png[alt="crosstab editor showing Group all others together checkbox option"]
 
 
+[#_parameters]
 == Parameters
 field::			String: Name of a column to rank
 header::			`StyleConstant.ROW_HEADER` or `StyleConstant.COLUMN_HEADER`
@@ -30,6 +31,7 @@ Boolean::			`true`: group others together +
 
 
 
+[#_example]
 == Example
 
 . Create a new Dashboard based on the ‘Sales Explore’ Data Worksheet.

@@ -11,6 +11,7 @@ endif::ai[]
 
 Formats a number according to the format string.
 
+[#_parameters]
 == Parameters
 number::				The number to format
 format::				A number format pattern
@@ -32,6 +33,7 @@ round::				Specifies how the number should be rounded
 include::commonscript:partial$roundingSetting.adoc[]
 ====
 
+[#_examples]
 == Examples
 [source,javascript]
 formatNumber(3, '#,###.00','ROUND_HALF_UP');

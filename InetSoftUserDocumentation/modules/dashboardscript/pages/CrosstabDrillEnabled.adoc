@@ -12,6 +12,7 @@ xref:dashboard:DrillDownIntoData.adoc[] in xref:dashboard:VisualizeYourData.adoc
 
 Specifies whether the automatic drill-down feature is enabled for the Crosstab. If disabled, the ‘+’ and ‘–’ drill operators do not appear on the Crosstab.
 
+[#_type]
 == Type
 Boolean:: `true`: enabled, `false`: disabled
 
@@ -20,6 +21,7 @@ Boolean:: `true`: enabled, `false`: disabled
 
 
 
+[#_example]
 == Example
 [source,javascript]
 Crosstab1.drillEnabled = false;

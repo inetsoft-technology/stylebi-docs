@@ -9,6 +9,7 @@ endif::ai[]
 
 A group is a collection of users, such as a project team, a department, or a geographical location. (You can create and edit groups in Enterprise Manager only when using the ‘Default’ authentication provider.) Groups are generally organizational in nature, while roles are functional in nature.
 
+[#_create_a_new_group]
 == Create a New Group
 To create a new group, follow the steps below:
 
@@ -50,6 +51,7 @@ Users, groups, or roles granted such administrative privileges will be able to u
 
 
 
+[#_edit_an_existing_group]
 == Edit an Existing Group
 To edit a user, follow the steps below:
 
@@ -104,6 +106,7 @@ TIP: The btn:[Paste Identities] button will display numbers in parentheses, such
 
 . Press {buttonEMApply} to save your changes.
 
+[#_rules_for_users_groups_roles]
 == Rules for Users, Groups, Roles
 include::partial$userRoleGroupNote.adoc[]
 

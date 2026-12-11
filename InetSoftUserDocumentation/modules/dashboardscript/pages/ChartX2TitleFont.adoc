@@ -12,9 +12,11 @@ Sets the title font for the secondary (top) X-axis.
 
 
 
+[#_type]
 == Type
 {javaawtfont} or font description
 
+[#_example]
 == Example
 [source,javascript]
 Chart1.x2Title.font = new java.awt.Font('Serif', java.awt.Font.BOLD, 12);

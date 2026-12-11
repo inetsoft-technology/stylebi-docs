@@ -19,6 +19,7 @@ endif::ai[]
 
 Specifies the sorting for items displayed in a Check Box, Radio Button, or ComboBox component.
 
+[#_type]
 == Type
 xref:commonscript:StyleConstant.adoc[] object:: `StyleConstant.SORT_ASC`: Ascending order +
 `StyleConstant.SORT_DESC`: Descending order +
@@ -30,6 +31,7 @@ xref:commonscript:StyleConstant.adoc[] object:: `StyleConstant.SORT_ASC`: Ascend
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ComboBox1.sortType = StyleConstant.SORT_DESC;

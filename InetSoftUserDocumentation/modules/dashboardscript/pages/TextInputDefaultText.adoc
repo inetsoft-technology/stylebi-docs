@@ -18,6 +18,7 @@ endif::ai[]
 Specifies the default text to appear within the TextInput field. If '`Default Text`' is specified,  the xref:TextInputPlaceholderText.adoc[] is  not shown.  If the '`Default Text`' is not subsequently modified by the user, it will be *submitted* as the value of the TextInput component.
 
 
+[#_type]
 == Type
 String or Number
 
@@ -25,6 +26,7 @@ String or Number
 
 
 
+[#_example]
 == Example
 [source,javascript]
 TextInput1.defaultText = 'NJ';

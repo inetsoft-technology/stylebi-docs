@@ -12,6 +12,7 @@ endif::ai[]
 
 Returns a decimal between 0 and 1 representing the specified time as a fraction of the 24-hour day. For example, time 0:00 has value 0.0, while time 12:00 has value 0.5. {CALCExcelFunctionPage}
 
+[#_parameters]
 == Parameters
 hour::			Integer value for hour (24-hour time)
 minute::			Integer value for minute
@@ -24,6 +25,7 @@ second::			Integer value for second
 
 
 
+[#_example]
 == Example
 [source,javascript]
 ----

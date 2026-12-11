@@ -12,6 +12,7 @@ include::ROOT:partial$rightClickOptions.adoc[]
 Instead of creating a data block from database tables or data model fields (see xref:CreateNewWorksheet.adoc[]), you can create a data block by manually entering values into the Data Worksheet. This kind of  data block is called an _Embedded Table_. You can save the entered data into a Data Worksheet to persist across sessions.
 
 
+[#_create_an_embedded_table]
 == Create an Embedded Table
 
 [.videotitle]
@@ -72,6 +73,7 @@ image::EditableEmbeddedTable.png[alt="double-click column header to switch cell 
 image::filledEmbeddedTable.png[alt="embedded table with columns A B C and data values entered in cells"]
 ****
 
+[#_add_rows_to_an_embedded_table]
 == Add Rows to an Embedded Table
 To *add a new row* to an Embedded Table, follow these steps:
 
@@ -85,6 +87,7 @@ image::insertRowEmbedded.png[alt="right-click table row and select Insert Row or
 +
 All cells in the new row can be edited.
 
+[#_remove_rows_from_an_embedded_table]
 == Remove Rows from an Embedded Table
 To *remove an existing row* from an Embedded Table, follow these steps:
 
@@ -136,6 +139,7 @@ image::converttoEmbedded2.png[alt="select Query1 data block and press Change Vie
 image::EmbeddedTableEditable.png[alt="embedded table with all cells now editable after conversion"]
 ****
 
+[#_import_data_into_an_embedded_table]
 == Import Data into an Embedded Table
 
 
@@ -172,6 +176,7 @@ NOTE: You can only unpivot a crosstab that has a single level of column headers.
 == Modify Embedded Data from a Dashboard
 A user can modify the values in an Embedded Table (or the value of a Variable) in the Data Worksheet by using a Dashboard Form component  or Dashboard Embedded Table (a Table with the ‘Embedded Table’ option enabled).
 
+[#_update_from_dashboard_form_component]
 === Update from Dashboard Form Component
 
 [.videotitle]
@@ -216,6 +221,7 @@ NOTE: The ‘Row’ menu displays the format “row: row value.” For example, 
 
 The control is now linked to the Data Worksheet’s Embedded Table or Variable, and changes you make using the control will alter the values in the specified Embedded Table cells or Variable. To set the options displayed by the Form control, see xref:dashboard:RadioCheckBoxComboProperties.adoc[] in  xref:dashboard:DashboardReference.adoc[].
 
+[#_update_from_dashboard_embedded_table]
 === Update from Dashboard Embedded Table
 To configure a Dashboard *Table* to control of a Data Worksheet Embedded Table (or Variable), follow these steps:
 

@@ -20,6 +20,7 @@ endif::ai[]
 Add, remove, or replace items in an array.
 
 
+[#_parameters]
 == Parameters
 begin::  Index at which to begin removing items from array. (Set to a *negative* value to count from the *end* of the array.)
 count:: Number of items to remove. Set  `0` to prevent removal of items.
@@ -35,6 +36,7 @@ item1, item2, ...:: Optional values to be  added to the array at the location sp
 
 
 
+[#_examples]
 == Examples
 .Addition and removal
 [source,javascript]

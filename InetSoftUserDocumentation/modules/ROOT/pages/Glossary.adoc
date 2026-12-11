@@ -6,6 +6,7 @@ endif::ai[]
 
 This page defines StyleBI-specific terms used throughout the documentation.
 
+[#_a]
 == A
 
 Ad Hoc Editing::
@@ -31,6 +32,7 @@ A note or comment attached to a Dashboard component or to a specific data point.
 Asset::
 Any item stored in the StyleBI repository — including Dashboards, Data Worksheets, table styles, and scripts.
 
+[#_b]
 == B
 
 Bookmark::
@@ -39,6 +41,7 @@ A saved snapshot of a Dashboard's current state — including filter selections,
 Brush / Brushing::
 An interaction that highlights related data points across multiple charts simultaneously when a user selects data in one chart, making cross-chart patterns visible. See xref:dashboard:DrillDownIntoData.adoc[].
 
+[#_c]
 == C
 
 Calendar::
@@ -59,6 +62,7 @@ A tabular component that arranges dimensions as rows and columns and displays ag
 Cycle::
 A time-based schedule used for Materialized View generation. See xref:administration:CreateScheduledTask.adoc[].
 
+[#_d]
 == D
 
 Dashboard::
@@ -85,11 +89,13 @@ Navigation from summary data to more detailed data — for example, clicking a c
 Drill-Through::
 In StyleBI, drilling into a date or dimension hierarchy on a chart axis or Crosstab header to view a finer or coarser level of detail *within the same component* — see the "Drill Through a Chart" and "Drill Through a Crosstab" sections of xref:dashboard:DrillDownIntoData.adoc[]. IMPORTANT: This is different from the Power BI meaning of "drill through," which navigates to a *separate* report page filtered to the selected value. The equivalent StyleBI technique for that cross-dashboard, filtered-navigation behavior is drill-down-with-filter or a hyperlink to another Dashboard — also covered in xref:dashboard:DrillDownIntoData.adoc[].
 
+[#_e]
 == E
 
 Enterprise Manager::
 The web-based administration console for StyleBI. Used to configure security, data connections, scheduling, server settings, and performance tuning. See xref:administration:GetStartedWithEnterpriseManager.adoc[].
 
+[#_f]
 == F
 
 Filter Component::
@@ -104,21 +110,25 @@ A Dashboard input component — such as a CheckBox, RadioButton, ComboBox, TextI
 Freehand Table::
 An advanced table component in which individual cells can be bound to different data sources and contain script expressions. See xref:dashboard:AddFreehandTable.adoc[].
 
+[#_g]
 == G
 
 Gauge::
 A Dashboard output component that displays a single summary value (KPI) against a configurable scale with color-coded ranges. See xref:dashboard:GaugeProperties.adoc[].
 
+[#_h]
 == H
 
 Highlight::
 A conditional formatting rule applied to a Dashboard component that changes the visual appearance of data — such as color or font — when a condition is met. Available for tables, charts, text, and images. See xref:dashboard:ConditionalFormat.adoc[].
 
+[#_l]
 == L
 
 Logical Model::
 The business-facing layer of a Data Model that presents database entities and attributes using business-friendly names and structure. Logical Models are built on top of Physical Views. See xref:user:CreateLogicalModel.adoc[].
 
+[#_m]
 == M
 
 Mashup::
@@ -136,6 +146,7 @@ A numeric data field (such as Revenue, Quantity, or Duration) that is typically 
 Mirror Copy::
 A copy of a Data Worksheet data block that remains linked to the source data block and automatically reflects any changes made to the source. Useful for creating multiple processing paths from a single source dataset. See xref:dataworksheet:CopyData.adoc[].
 
+[#_n]
 == N
 
 Named Group::
@@ -144,11 +155,13 @@ A reusable custom grouping that maps individual dimension values to user-defined
 Nested Dashboard::
 A Dashboard embedded inside another Dashboard, typically used in modular design and for drill-downs.
 
+[#_p]
 == P
 
 Physical View::
 The join-layer of a Data Model that specifies tables, columns, and the joins that relate them. Physical Views are the foundation on which Logical Models are built. See xref:user:CreatePhysicalView.adoc[].
 
+[#_r]
 == R
 
 Range Slider::
@@ -160,6 +173,7 @@ StyleBI does not have an asset called a "`report`". What other products call a "
 Repository::
 The central server-side storage for all StyleBI assets — Dashboards, Data Worksheets, data source definitions, table styles, and scripts.
 
+[#_s]
 == S
 
 Scheduled Task::
@@ -177,11 +191,13 @@ A filter component that displays hierarchical dimension values (such as Country 
 Show Details::
 An interaction that displays the underlying detail records behind an aggregated chart or table value in a separate panel. See xref:dashboard:FilterAggregatedData.adoc[].
 
+[#_u]
 == U
 
 User Portal::
 The web interface where end-users access published Dashboards, manage bookmarks, and interact with shared data. See xref:user:UsePortal.adoc[].
 
+[#_v]
 == V
 
 Virtual Private Model (VPM)::
@@ -190,6 +206,7 @@ A server-side security layer that transparently enforces row-level and column-le
 Visual Composer::
 The browser-based design environment used to create and edit both Data Worksheets and Dashboards. Accessed from the User Portal.
 
+[#_z]
 == Z
 
 Zoom::
