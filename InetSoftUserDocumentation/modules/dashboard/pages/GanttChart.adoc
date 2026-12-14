@@ -5,7 +5,7 @@ include::ROOT:partial$buttonSnippets.adoc[]
 
 // metadata for AI
 ifdef::ai[]
-How to create a Gantt chart in Visual Composer, which displays task timelines with start dates, end dates, and optional milestones. Requires date fields converted to measures and bound to Start, End, and Milestone regions, with a task dimension on the Y axis. Task order can be set manually using the Edit Dimension sort option. Milestone appearance (color and size) can be customized via the Color and Size regions. The labels on the time axis are centered between the tick marks; there is no GUI option to change this. To put the labels at the tick marks, use xref:chartAPI:AxisSpecSetLabelBetween.adoc[] in script.
+How to create a Gantt chart in Visual Composer, which displays task timelines with start dates, end dates, and optional milestones. Requires date fields converted to measures and bound to Start, End, and Milestone regions, with a task dimension on the Y axis. Task order can be set manually using the Edit Dimension sort option. Milestone appearance (color and size) can be customized via the Color and Size regions. The labels on the time axis are centered between the tick marks; there is no GUI option to change this. To put the labels at the tick marks, use xref:chartAPI:AxisSpecSetLabelBetween.adoc[] in script. On a Dashboard that uses the modern look (Modern Visualization on), a Gantt chart can also show task progress (a numeric measure from 0 to 1 bound to the Progress region, which fills each bar) and baselines (planned dates bound to the Baseline Start and Baseline End regions, drawn as a thin strip under each bar, with a Baseline color option of Fixed or Same as bar, muted). These regions are not available in a classic chart. Modern charts list the tasks in the row order of the data by default, while classic charts sort them alphabetically. In any Gantt chart, a date dimension dropped on a region that requires a measure is converted to a measure automatically, and a Minimum and Maximum date can be set for the time axis (Axis Properties, Line tab). A Today line is added as a target line on the Time Axis field (chart Properties, Advanced tab, Target Lines, with the value Today). To order tasks by start date, set the task dimension's Sort to By Value (Asc) by the start date. On a modern Dashboard, rows with the same task and the same start and end dates are drawn as one bar with a milestone for each milestone date, a task whose start and end dates are the same is drawn as a thin tick, a row whose start, end, and milestone dates are all the same shows only the milestone, and the Text region labels the milestones.
 endif::ai[]
 
 A Gantt chart displays the timeline of a process, and usually consists of sequential or concurrent tasks arranged from top to bottom by start time.
@@ -17,9 +17,36 @@ To create a Gantt chart, follow the basic steps below.
 .Configure your data
 [IMPORTANT]
 ====
-The data for a Gantt chart should be the start and end times for tasks, as well as any milestones, as shown below. See xref:dataworksheet:PrepareYourData.adoc[] for information on how to manipulate your data, if it is not currently in this form.
+The data for a Gantt chart should be the start and end times for tasks, as well as any milestones, as shown below. To show how far each task has progressed, or to compare the schedule with the original plan, the data can also include a *Progress* column (a fraction from 0 to 1) and *Baseline Start* and *Baseline End* date columns. See xref:dataworksheet:PrepareYourData.adoc[] for information on how to manipulate your data, if it is not currently in this form.
 
-image::commonscript:gantt3.png[alt="gantt chart data structure"]
+[%autowidth]
+|===
+|[.small]#Task# |[.small]#Start# |[.small]#End# |[.small]#Milestone# |[.small]#Progress# |[.small]#Baseline Start# |[.small]#Baseline End#
+
+|[.small]#Requirements# |[.small]#2026-10-05# |[.small]#2026-11-06# |[.small]#2026-11-06# |[.small]#1# |[.small]#2026-10-05# |[.small]#2026-10-30#
+|[.small]#Design# |[.small]#2026-10-26# |[.small]#2026-12-04# |[.small]#2026-12-04# |[.small]#1# |[.small]#2026-10-26# |[.small]#2026-11-20#
+|[.small]#Development# |[.small]#2026-11-16# |[.small]#2027-02-19# |[.small]#2027-01-15# |[.small]#0.55# |[.small]#2026-11-09# |[.small]#2027-02-05#
+|[.small]#Testing# |[.small]#2027-01-11# |[.small]#2027-03-05# |[.small]#2027-03-05# |[.small]#0# |[.small]#2027-01-04# |[.small]#2027-02-19#
+|[.small]#Documentation# |[.small]#2026-12-07# |[.small]#2027-03-12# |[.small]#2027-03-12# |[.small]#0.2# |[.small]#2026-12-07# |[.small]#2027-02-26#
+|[.small]#Release# |[.small]#2027-03-08# |[.small]#2027-03-31# |[.small]#2027-03-31# |[.small]#0# |[.small]#2027-03-01# |[.small]#2027-03-19#
+|===
+
+[%collapsible]
+.To try the steps below yourself, copy this data...
+======
+Save the text below in a file named `gantt-tasks.csv` and import it into a Data Worksheet. See xref:dataworksheet:UploadData.adoc[]. The dates are in the form `yyyy-MM-dd`; make sure the dates are imported as date-type data.
+
+[source]
+----
+Task,Start,End,Milestone,Progress,Baseline Start,Baseline End
+Requirements,2026-10-05,2026-11-06,2026-11-06,1,2026-10-05,2026-10-30
+Design,2026-10-26,2026-12-04,2026-12-04,1,2026-10-26,2026-11-20
+Development,2026-11-16,2027-02-19,2027-01-15,0.55,2026-11-09,2027-02-05
+Testing,2027-01-11,2027-03-05,2027-03-05,0,2027-01-04,2027-02-19
+Documentation,2026-12-07,2027-03-12,2027-03-12,0.2,2026-12-07,2027-02-26
+Release,2027-03-08,2027-03-31,2027-03-31,0,2027-03-01,2027-03-19
+----
+======
 ====
 
 [TIP]
@@ -36,7 +63,7 @@ include::partial$createChartIntro.adoc[]
 image::commonscript:gantt2.png[alt="press Select Chart Style button"]
 
 
-. If the date fields are listed under the ‘Dimensions’ folder in the *Data Source* panel, convert each date field to a *measure*. To do this, right-click each date dimension in the ‘Dimensions’ folder and select ‘Convert to Measure’.
+. *_Optional_*: If the date fields are listed under the ‘Dimensions’ folder in the *Data Source* panel, convert each date field to a *measure*. To do this, right-click each date dimension in the ‘Dimensions’ folder and select ‘Convert to Measure’. Note: If you drop a date dimension on a region that requires a measure, it will be converted automatically.
 +
 include::ROOT:partial$measureTip.adoc[]
 +
@@ -47,13 +74,26 @@ image::commonscript:ganttChartExpVS1.png[alt="select Convert to Measure from men
 +
 image::commonscript:ganttChartExpVS2.png[alt="drag start date to Start region"]
 
-. Drag the end date measure to the ‘End’ region.
+. Drag the end date measure to the ‘End’ region. In a Dashboard that uses the "`modern look`", a task whose end date is the same as its start date is drawn as a thin vertical tick, because it has no duration.
 +
 image::commonscript:ganttChartExpVS3.png[alt="drag end date to End region"]
 
-. Drag the milestone date measure  to the ‘Milestone’ region.
+. Drag the milestone date measure to the ‘Milestone’ region. In a Dashboard that uses the "`modern look`", a row whose start, end, and milestone dates are all the same shows only the milestone, with no bar.
 +
 image::commonscript:ganttChartExpVS4.png[alt="drag milestone to Milestone region"]
+
+. *_Optional:_* To show how far each task has progressed, drag a numeric measure to the ‘Progress’ region. The values should be the fraction of each task that is complete, from 0 to 1. (For example, 0.8 means that the task is 80% complete.) Each bar is filled with color up to the completed fraction, and the rest of the bar is shown in a lighter tint. Values outside the range of 0 to 1 are clamped to that range.
++
+image::commonscript:ganttProgress.png[alt="drag numeric measure to Progress region"]
++
+NOTE: The  ‘Progress’ region is available only in a Dashboard that uses the "`modern look`". See xref:ModernizeDashboard.adoc[].
+
+. *_Optional:_* To compare the current schedule with the original plan, drag the planned start date measure to the ‘Baseline Start’ region and the planned end date measure to the ‘Baseline End’ region. A thin strip is drawn beneath each task’s bar to show the planned dates, and the tooltip shows the baseline dates. A task that has baseline dates but no start and end dates shows only the strip.
++
+image::commonscript:ganttBaseline.png[alt="drag planned dates to Baseline Start and Baseline End regions"]
++
+NOTE: The  ‘Baseline Start’ and ‘Baseline End’ regions are available only in a Dashboard that uses the "`modern look`". See xref:ModernizeDashboard.adoc[].
+
 
 . From the *Data Source* panel, drag a desired *dimension* designating the different tasks to the ‘Y’ region.
 +
@@ -63,17 +103,19 @@ image::commonscript:ganttChartExpVS5.png[alt="drag dimension to Y region"]
 +
 TIP: {convertToDimension}
 +
-Note that the order of the tasks may not be correct. To address this, proceed to the next step.
+In a Dashboard that uses the "`modern look`", rows that have the same task and the same start and end dates are combined into one bar on the row of that task, with one milestone for each milestone date. For example, three rows for the same task, each with a different milestone date, give one bar with three milestones.
++
+The order of the tasks may not be correct. If the Dashboard  uses the "`modern look`", the tasks are listed in the order of the rows in your data; otherwise, they are sorted alphabetically. To change the order, proceed to the next step.
 
-. Press the {buttonEditDimension} next to the dimension.  Select the ‘Manual’ option in the ‘Sort’ menu, and press the {buttonEdit} to open the ‘Manual Ordering’ dialog box. To reorder an item in the ‘Manual Ordering’ dialog box, select the item and press  btn:[Up] or btn:[Down]. Press btn:[OK] to close the dialog box.
+. *_Optional_*: Press the {buttonEditDimension} next to the dimension.  Select the ‘Manual’ option in the ‘Sort’ menu, and press the {buttonEdit} to open the ‘Manual Ordering’ dialog box. To reorder an item in the ‘Manual Ordering’ dialog box, select the item and press  btn:[Up] or btn:[Down]. Press btn:[OK] to close the dialog box.
 +
 image::commonscript:gantt9.png[alt="press Edit Dimension button"]
 +
-See xref:SortData.adoc[] for more information about setting dimension properties.
+To list the tasks by start time instead, select ‘By Value (Asc)’ in the ‘Sort’ menu and select the start date measure in the ‘By’ menu. See xref:SortData.adoc[] for more information about setting dimension properties.
 
 == Refine Chart Appearance
 
-[start=8]
+[start=10]
 . To display the milestones using a different color, select the milestone field from the menu above the ‘Color’ region, press the {buttonEditColor}, and choose the desired color.
 +
 image::commonscript:ganttChartExpVS6.png[alt="press Edit Color button"]
@@ -81,6 +123,20 @@ image::commonscript:ganttChartExpVS6.png[alt="press Edit Color button"]
 . *_Optional:_* To change the size of the milestones, select the milestone field from the menu above the ‘Color’ region, press the ‘Edit Size’ button, and choose the desired size.
 +
 image::commonscript:gantt10.png[alt="press Edit Size button"]
+
+. *_Optional:_* In a  Dashboard that uses the "`modern look`", to label the milestones drag the dimension that holds the milestone names to the ‘Text’ region. The name is shown next to each milestone. When milestones are close together, their labels are placed at different heights so that they do not overlap.
+
+. *_Optional:_* If you added baseline dates, to change the color of the baseline strips, use the baseline color option below the ‘Baseline End’ region. Select ‘Fixed’ and choose a color, or select ‘Same as bar, muted’ to draw each strip in a muted version of the color of its bar. To return to the default gray, press ‘Reset to Default’.
+
+. *_Optional:_* To mark the current date on the time axis, add a target line to the chart. If the date of the line is outside of the range of your data, the time axis is extended to include it. See xref:AddTargetLineTrendLine.adoc[] for more information about target lines.
+.. Right-click the Gantt chart and select ‘Properties’. {rightClickOptions}
+.. Select the *Advanced* tab. In the ‘Target Lines’ panel, press btn:[Add]. This opens the ‘Add Target’ dialog box.
+.. On the *Line* tab, make sure that the ‘Field’ menu shows ‘Time Axis’. In the ‘Value’ menu, select ‘Today’. To mark a different date, select ‘Enter a Value’ and type the date and time in the form `yyyy-MM-dd HH:mm:ss`. The ‘Statistics’ tab is not available for the time axis.
+.. Select a ‘Line Style’ and ‘Line Color’, and press btn:[OK]. Press btn:[OK] to close the ‘Chart Properties’ dialog box.
++
+image::commonscript:ganttTodayTarget.png[alt="Add Target dialog box with Time Axis and Today selected"]
+
+. *_Optional:_* To set the first and last date shown on the time axis, right-click one of the labels on the time axis and select ‘Axis Properties’. On the *Line* tab, in the ‘Scale’ section, select a date in the ‘Minimum’ field and/or the ‘Maximum’ field, and press btn:[OK]. To set the distance between tick marks, enter a value in the ‘Major Increment’ field.
 
 . *_Optional:_* To hide the legend, right-click the legend and select ‘Hide Legend’.
 
