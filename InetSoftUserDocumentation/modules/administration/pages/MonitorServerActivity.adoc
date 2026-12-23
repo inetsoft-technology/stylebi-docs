@@ -38,7 +38,7 @@ TIP: If you see the message ‘The Monitoring page cannot be shown’, the monit
 include::ROOT:partial$siteAdminOnlyMultiTenant.adoc[]
 
 
-Use the *Summary* Monitoring page  to track server performance. To access this page, press the {buttonMonitoring} at the top of Enterprise Manager, then select *Summary* from the left panel. In a clustered environment, select a machine from ‘Cluster Node’ menu to view the monitoring statistics for that machine. Click on a chart to view the detailed information provided by the corresponding ‘Monitoring’ page.
+Use the *Summary* Monitoring page to track server performance and to check the version and build number of the running server. To access this page, press the {buttonMonitoring} at the top of Enterprise Manager, then select *Summary* from the left panel. In a clustered environment, select a machine from ‘Cluster Node’ menu to view the monitoring statistics for that machine. Click on a chart to view the detailed information provided by the corresponding ‘Monitoring’ page.
 
 
 image::Monitoring Summary.png[alt="summary monitoring page with server performance charts"]
@@ -57,6 +57,7 @@ The following information is available. The ‘Level’ column indicates the mon
 |Server Uptime| |LOW, MEDIUM, HIGH
 |Scheduler Uptime| |LOW, MEDIUM, HIGH
 |Version Number|StyleBI server version|None
+|Build Number|Identifies the exact build of the running server, shown as the build timestamp (for example, `202612181530`). Use it together with the version number when reporting an issue to support. A server started from a development environment rather than an installed release shows “Development Build” for both the version and build number.|None
 |Memory cache usage|for  data |MEDIUM, HIGH
 |Execution|for  Dashboards, queries|LOW, MEDIUM, HIGH
 |Disk cache usage|for  data|MEDIUM, HIGH
