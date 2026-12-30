@@ -13,6 +13,8 @@ Dashboards that are configured to use a materialized view will rely on this mate
 
 CAUTION: A materialized view stores an empty string and a *null* as the same value. A Dashboard can therefore show different results with a materialized view than without one. For example, with the condition `[Region][is not][equal to][East]`, rows where Region is an empty string are *excluded* from a Dashboard that uses a materialized view (because they are treated as null), but *included* in one that does not. This affects only data that contains real empty strings.
 
+NOTE: A materialized view is not used for a column that holds whole numbers of 2^53^ (9,007,199,254,740,992) or more, such as very large numeric IDs.
+
 
 [#CreateMaterializedView]
 == Create a Materialized View
