@@ -21,7 +21,7 @@ A Selection List filters the data displayed by data view components (Tables, Cha
 
 To filter data using a Selection List, select the desired item(s) in the list. If an {buttonApply} is visible in the title bar, press the {buttonApply} to submit your selections.
 
-NOTE: *Case and Trailing Spaces*: Some databases ignore case (MySQL, SQL Server) or trailing spaces (SQL Server, Derby, DB2). On these, selecting a value such as `abc` can also return rows for `ABC` or `abc` followed by a space. Other selection lists mark as compatible only the values from exact matches, so a value can appear incompatible even though the table shows its rows.
+NOTE: *Case and Trailing Spaces*: Some databases ignore case (MySQL, SQL Server) or trailing spaces (SQL Server, Derby, DB2). On these, selecting a value such as `abc` can also return rows for `ABC` or `abc` followed by a space.
 
 
 image::SelectionList.png[alt="selection list with selectable items"]

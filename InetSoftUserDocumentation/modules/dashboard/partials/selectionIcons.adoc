@@ -10,5 +10,5 @@ The  list below explains the five icons used in Selection Lists and Selection Tr
 
 {buttonSelectionListEmpty}:: *Data compatible but not included*. You have not explicitly selected this item, and the item remains *compatible* with existing user selections. This item can therefore be selected to add additional records to the returned data set.
 
-{buttonSelectionListExcluded}:: *Data incompatible*. You have not explicitly selected this item, and this item is *incompatible* with existing selections. (It appears listed under ‘Others’). Selecting this _clears_ all other selections and starts fresh.
+{buttonSelectionListExcluded}:: *Data incompatible*. You have not explicitly selected this item, and this item is *incompatible* with existing selections. (It appears listed under ‘Others’). Selecting this _clears_ all other selections and starts fresh. On a database that ignores case or trailing spaces, an item can appear incompatible even though the table shows its rows, because only exact matches are marked as compatible.
 ****
