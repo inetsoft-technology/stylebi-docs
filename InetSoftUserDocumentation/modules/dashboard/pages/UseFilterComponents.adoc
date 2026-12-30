@@ -61,6 +61,8 @@ TIP: If the Selection List or Tree  is not wide enough for the full mini-toolbar
 {buttonApply}:: Press to submit the current selection. If the {buttonApply} is not visible, this means that your selections are submitted automatically.
 ****
 
+NOTE: *Case and Trailing Spaces*: Some databases ignore case (MySQL, SQL Server) or trailing spaces (SQL Server, Derby, DB2). On these, selecting a value such as `abc` can also return rows for `ABC` or `abc` followed by a space. Other selection lists mark as compatible only the values from exact matches, so a value can appear incompatible even though the table shows its rows.
+
 
 == Use a Selection Tree
 A Selection Tree operates the same way as a Selection List but displays values in a hierarchical tree view.  See xref:#UseSelectionList[] above for a description of the selection symbols and mini-toolbar.
