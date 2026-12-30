@@ -671,7 +671,7 @@ Set time-related system properties.  In a multi-tenant environment, these can be
 
 image::TimeSettings.png[alt="time settings page with week start day and schedule options"]
 
-Week Start Day:: The start day of the week for date components such as  Calendars. If not specified, the locale setting for the user determines the start day. (Equivalent property: `week.start`.)
+Week Start Day:: The start day of the week for date components such as  Calendars. If not specified, the locale setting for the user determines the start day. (Equivalent property: `week.start`.) It also sets the first day of the week when dates are grouped by Week of Year. After you change this setting, recreate any materialized views that group by Week of Year.
 
 
 Schedule Time 12 Hours:: Enable to use a 12-hour clock for scheduled task conditions. Disable to use 24-hour clock. (Equivalent property: `schedule.time.12hours`.)
