@@ -112,7 +112,7 @@ The following table lists a variety of limits and safeguards. See xref:TailorSer
 
 
 always.warn.joinMaxRows:: If set to `false` (default), the user will be shown a single warning for the session when the `join.table.maxrows` limit is violated. (See below.) Set to `true` to warn the user for each individual violation.
-asset.max.idle:: Sets the duration (in milliseconds) that a Dashboard remains active in the Portal when no user interactions are detected. Default is 2 hours (7,200,000 milliseconds). There is no timeout for Dashboards that are open for editing in Visual Composer. Dashboards open in the Portal are automatically closed after three minutes if the web browser is closed.
+asset.max.idle:: Sets the duration (in milliseconds) that a Dashboard remains active in the Portal when no user interactions are detected. Default is 7,200,000 (2 hours), but the session timeout (`http.session.timeout`, 30 minutes by default) takes precedence when it is shorter. Dashboards open for editing in Visual Composer can remain inactive for ten times that duration (5 hours by default). Dashboards open in the Portal are automatically closed after three minutes if the web browser is closed (see `viewsheet.heartbeat.timeout`).
 asset.sample.maxrows:: The row limit used for subqueries (inner select queries) performed before aggregation or joining. In some cases, subqueries that return too few results may not possess any rows that match the specified join condition. In these case, a higher subquery limit may be necessary to ensure that the final query returns results.
 crossJoin.maxCellCount:: Sets the limit for number of cells in  the result set  of a cross join.  (Default is 500000000.)
 
@@ -146,6 +146,8 @@ selectionList.maxrow:: The maximum number of items to be displayed in a Selectio
 script.execution.timeout:: A safety-net for script execution time, especially for infinite loops. Times-out the script if execution time exceeds specified value (in seconds).
 table.output.maxrow:: Sets the global maximum row limit for all Tables, Crosstabs, and Freehand Tables during Dashboard runtime execution. This property controls the size of the final displayed table, following any grouping and aggregation.
 table.output.maxcol:: Sets the global maximum column limit for all Tables, Crosstabs, and Freehand Tables during Dashboard runtime execution. Valid range is 1–500. Values outside this range are clamped to the nearest bound. Default is 500.
+viewsheet.heartbeat.timeout:: Sets how long (in milliseconds) the server waits for a signal from the web browser before it closes an open Dashboard. Default is 180000 (3 minutes), which is also the minimum.
+viewsheet.user.instance.limit:: Sets the maximum number of Dashboards that one user can have open at the same time. When the user opens a Dashboard that would exceed the limit, the server closes the user's oldest open Dashboards. A closed Dashboard shows a message that it has expired, with an option to reload it. There is no limit by default, or when the value is zero or negative.
 
 
 == Log Properties
