@@ -71,6 +71,18 @@ include::ROOT:partial$AggregationMethods.adoc[]
 +
 image::grouping2_1.png[alt="Group and Aggregate panel with grouping fields and summary fields selected"]
 +
+[#GroupingInMemory]
+[NOTE]
+====
+
+When the database performs the grouping, its collation decides whether values that differ only in case or trailing spaces, such as `'NJ'`, `'nj'`, and `'NJ '`, fall into the same group. If StyleBI performs the grouping in memory, case comparison follows the `string.compare.casesensitive` server property, which is case-insensitive by default. (See xref:administration:AllProperties.adoc[].) For in-memory grouping:
+[square]
+* Trailing spaces are kept, so `'NJ'` and `'NJ '` form separate groups.
+* Decimal values with more than about 16 significant digits that are very close to each other can fall into the same group.
+
+StyleBI groups in memory when an aggregate cannot be computed by the database (such as Median or Mode), when grouping by a script expression column, or when data cannot be pushed down to one database (such as embedded or uploaded data, or a join across data sources).
+====
++
 TIP: To group dates using a *fiscal calendar*, create Expression Columns  for the desired date ranges (fiscal week, month, etc.) by using the corresponding fiscal functions, such as xref:commonscript:CALC_fiscalweek.adoc[CALC_fiscalweek] and xref:commonscript:CALC_fiscalmonth.adoc[CALC_fiscalmonth], and then use those Expression Columns as the grouping fields.  See  xref:CreateNewDataField.adoc#CreateExpressionColumninDataWorksheet[Create an Expression Column in a Data Worksheet] for more details.
 
 . *_Optional:_*  To display the measure as a percentage, use the ‘Percentage’ menu to specify either ‘Grand Total’ or ‘Subtotal’, to compute the percentages based on global total or group totals, respectively.
@@ -332,38 +344,6 @@ include::ROOT:partial$duplicateNames.adoc[]
 ****
 
 . Press btn:[OK].
-
-[#GroupingCaseAndSpaces]
-== Group Strings That Differ in Case or Trailing Spaces
-When you group a Data Worksheet data block by a string column, whether values such as `'NJ'` and `'nj'`, or `'NJ'` and `'NJ '` (with a trailing space), form one group or two depends on where the grouping runs. This is the same rule that applies to string conditions (see xref:FilterData.adoc[]).
-
-* When the grouping is pushed down to the database, the database's collation decides which values are equal. Databases differ in whether they treat case and trailing spaces as significant.
-* When StyleBI performs the grouping in memory, case follows the `string.compare.casesensitive` server property, which is case-insensitive by default, so `'NJ'` and `'nj'` form one group. Trailing spaces are kept, so `'NJ'` and `'NJ '` form separate groups. See xref:administration:AllProperties.adoc[].
-
-The same data block can therefore return a different number of groups depending on where the grouping runs. In a test with one column that mixes `'NJ'` and `'nj'`, and another that mixes `'NJ'` and `'NJ '`, grouping returned the following numbers of groups:
-
-[cols="2,1,1"]
-|===
-|Where the grouping runs |`'NJ'` and `'nj'` |`'NJ'` and `'NJ '`
-
-|Pushed down to Oracle or PostgreSQL
-|20 (separate groups)
-|20 (separate groups)
-
-|Pushed down to DB2, Derby, or Informix
-|20 (separate groups)
-|14 (one group)
-
-|Pushed down to MySQL or SQL Server (default collation)
-|14 (one group)
-|14 (one group)
-
-|In memory
-|14 (one group), when `string.compare.casesensitive` is `false` (default)
-|20 (separate groups)
-|===
-
-StyleBI groups in memory when the data block has an aggregate that the database cannot compute (such as Median or Mode), when it groups by a script expression column, or when its data source or source table cannot be pushed down, for example embedded or uploaded data, or a join of tables from different data sources.
 
 [id=NamedGrouping]
 == Create a Named Grouping
